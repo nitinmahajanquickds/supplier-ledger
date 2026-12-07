@@ -4,15 +4,15 @@ import re
 BRAND = "Supplier Ledger"
 TAGLINE = "Verified US manufacturing suppliers, with a source and a date on every fact."
 SITE_URL = "https://suppliers.rankcitations.com"
-PUBLISHER = "88 Ventures US, LLC"
+PUBLISHER = "RankCitations"
 CONTACT_EMAIL = "hello@rankcitations.com"
 CTA_URL = "https://b2bleadsfromai.com/scan"
 MIN_LIST = 5            # never publish a list page with fewer suppliers than this
 MIN_PROFILE_FIELDS = 6  # verified fields needed for a full profile page
 STALE_DAYS = 60
 
-DISCLOSURE = ("Published by 88 Ventures US, LLC, which also runs B2B Leads from AI, a paid service "
-              "that helps suppliers get named in AI answers. Listings are free. Order is never paid for.")
+DISCLOSURE = ("Published by RankCitations, a paid SEO and AEO service. Links to B2B Leads from AI go to a partner "
+              "service that helps suppliers get named in AI answers. Listings are free. Order is never paid for.")
 
 # slug -> config. `maps_term` is the Google Maps search used to find candidates.
 # `evidence` must match text on the company's OWN website before it is listed in the category.

@@ -525,7 +525,7 @@ def build(out):
 <h2>Corrections</h2><p>Email <a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a> with the page address. We fix or remove listings on request.</p>"""
     emit("/methodology/", page("/methodology/", "Methodology: how Supplier Ledger verifies suppliers", "How we find, check, source and date every supplier listing.", meth, [("Home", "/"), ("Methodology", "/methodology/")]))
     about = f"""<h1>About Supplier Ledger</h1><p class="lede">{C.BRAND} is a free list of US manufacturing suppliers where every fact links to its source and carries the date it was checked.</p>
-<h2>Who publishes it</h2><p>{E(C.DISCLOSURE)}</p><p>The site is hosted on rankcitations.com, a domain owned by the same company. RankCitations is a paid SEO and AEO service. Neither service affects who is listed here or in what order.</p>
+<h2>Who publishes it</h2><p>{E(C.DISCLOSURE)}</p><p>Neither RankCitations nor B2B Leads from AI affects who is listed here or in what order. Nobody can pay to be listed or to move up.</p>
 <h2>Contact</h2><p><a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a></p>"""
     emit("/about/", page("/about/", "About Supplier Ledger", "Who publishes Supplier Ledger and how it is funded.", about, [("Home", "/"), ("About", "/about/")]))
     feeds = "".join(f'<li><a href="/data/{s}.json">/data/{s}.json</a> ({v["count"]} suppliers)</li>' for s, v in cat_pages.items())
