@@ -1,0 +1,1 @@
+{"website":"http://www.hp-machine.com/","checked":"2026-12-07","live":false,"error":"HTTPSConnectionPool(host='hp-machine.com', port=443): Read timed out. (read timeout=15)"}

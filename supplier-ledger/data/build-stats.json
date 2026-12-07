@@ -1,0 +1,212 @@
+{
+ "built": "2026-12-07",
+ "companies_listed": 4818,
+ "profiles": 2379,
+ "pages": {
+  "hub": 13,
+  "state": 80,
+  "state_sub": 39,
+  "sub": 31,
+  "profile": 2379
+ },
+ "total_pages": 2547,
+ "categories": {
+  "injection-molding": {
+   "count": 892,
+   "states": [
+    "WI",
+    "MI",
+    "PA",
+    "MN",
+    "CA",
+    "IN",
+    "OH",
+    "IL",
+    "FL",
+    "TX"
+   ],
+   "subs": [
+    "iso-13485",
+    "medical",
+    "iatf-16949",
+    "automotive",
+    "iso-9001"
+   ]
+  },
+  "cnc-machining": {
+   "count": 1833,
+   "states": [
+    "CA",
+    "WI",
+    "OH",
+    "MA",
+    "PA",
+    "MN",
+    "TX",
+    "NY",
+    "MI",
+    "IL"
+   ],
+   "subs": [
+    "as9100",
+    "itar-registered",
+    "iso-13485",
+    "medical",
+    "aerospace",
+    "nadcap",
+    "iso-9001"
+   ]
+  },
+  "forging": {
+   "count": 186,
+   "states": [
+    "OH",
+    "PA",
+    "MI",
+    "CA",
+    "IL",
+    "TX",
+    "WI",
+    "IN",
+    "NY",
+    "NJ"
+   ],
+   "subs": [
+    "as9100",
+    "aerospace",
+    "iso-9001"
+   ]
+  },
+  "pcb-assembly": {
+   "count": 355,
+   "states": [
+    "CA",
+    "IL",
+    "TX",
+    "PA",
+    "FL",
+    "MA",
+    "MI",
+    "OH",
+    "NY",
+    "MN"
+   ],
+   "subs": [
+    "ipc-a-610",
+    "itar-registered",
+    "iso-13485",
+    "as9100",
+    "iso-9001"
+   ]
+  },
+  "metal-fabrication": {
+   "count": 566,
+   "states": [
+    "GA",
+    "NC",
+    "PA",
+    "CA",
+    "NY"
+   ],
+   "subs": [
+    "iso-9001",
+    "itar-registered"
+   ]
+  },
+  "rubber-gaskets": {
+   "count": 281,
+   "states": [
+    "NJ",
+    "CA",
+    "GA",
+    "FL",
+    "TX"
+   ],
+   "subs": [
+    "iso-9001"
+   ]
+  },
+  "casters": {
+   "count": 76,
+   "states": [],
+   "subs": []
+  },
+  "industrial-packaging": {
+   "count": 242,
+   "states": [
+    "OH",
+    "GA",
+    "CA",
+    "TX",
+    "AZ"
+   ],
+   "subs": [
+    "iso-9001"
+   ]
+  },
+  "hydraulics": {
+   "count": 198,
+   "states": [
+    "TX",
+    "MN",
+    "PA",
+    "TN",
+    "NJ"
+   ],
+   "subs": []
+  },
+  "powder-coating": {
+   "count": 364,
+   "states": [
+    "NC",
+    "IN",
+    "OH",
+    "CA",
+    "MN"
+   ],
+   "subs": []
+  },
+  "pallet-racking": {
+   "count": 257,
+   "states": [
+    "FL",
+    "NJ",
+    "GA",
+    "NC",
+    "CA"
+   ],
+   "subs": []
+  },
+  "contract-manufacturing": {
+   "count": 420,
+   "states": [
+    "MN",
+    "PA",
+    "NY",
+    "MA",
+    "CA"
+   ],
+   "subs": [
+    "iso-13485",
+    "itar-registered",
+    "medical",
+    "iso-9001"
+   ]
+  },
+  "metal-stamping": {
+   "count": 285,
+   "states": [
+    "CT",
+    "MN",
+    "WI",
+    "MI",
+    "IN"
+   ],
+   "subs": [
+    "iatf-16949",
+    "automotive",
+    "iso-9001"
+   ]
+  }
+ }
+}
