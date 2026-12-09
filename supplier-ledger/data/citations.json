@@ -1,8 +1,213 @@
 [
- {"date": "2026-12-07", "query": "medical injection molding companies in Ohio ISO 13485", "tool": "WebSearch", "us_cited": false, "note": "baseline before launch", "competitors_seen": ["thomasnet.com", "xometry.com"]},
- {"date": "2026-12-07", "query": "AS9100 certified CNC machine shops in Texas", "tool": "WebSearch", "us_cited": false, "note": "baseline before launch", "competitors_seen": ["thomasnet.com", "bbb.org", "xometry.com", "protolabs.com"]},
- {"date": "2026-12-07", "query": "forging companies in Pennsylvania list", "tool": "WebSearch", "us_cited": false, "note": "baseline before launch", "competitors_seen": ["globalspec.com", "bbb.org", "iqsdirectory.com"]},
- {"date": "2026-12-07", "query": "PCB assembly companies in Minnesota", "tool": "WebSearch", "us_cited": false, "note": "baseline before launch", "competitors_seen": ["globalspec.com", "thomasnet.com", "inven.ai"]},
- {"date": "2026-12-07", "query": "injection molding companies in Ohio list", "tool": "WebSearch", "us_cited": false, "note": "baseline before launch", "competitors_seen": ["bbb.org"]},
- {"date": "2026-12-07", "query": "revenuebase.ai cnc machining companies united states", "tool": "WebSearch", "us_cited": false, "note": "baseline; revenuebase did not appear in plain web results", "competitors_seen": ["ensun.io", "zoominfo.com", "bbb.org", "globalspec.com"]}
+ {
+  "date": "2026-12-07",
+  "query": "medical injection molding companies in Ohio ISO 13485",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "baseline before launch",
+  "competitors_seen": [
+   "thomasnet.com",
+   "xometry.com"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "query": "AS9100 certified CNC machine shops in Texas",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "baseline before launch",
+  "competitors_seen": [
+   "thomasnet.com",
+   "bbb.org",
+   "xometry.com",
+   "protolabs.com"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "query": "forging companies in Pennsylvania list",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "baseline before launch",
+  "competitors_seen": [
+   "globalspec.com",
+   "bbb.org",
+   "iqsdirectory.com"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "query": "PCB assembly companies in Minnesota",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "baseline before launch",
+  "competitors_seen": [
+   "globalspec.com",
+   "thomasnet.com",
+   "inven.ai"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "query": "injection molding companies in Ohio list",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "baseline before launch",
+  "competitors_seen": [
+   "bbb.org"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "query": "revenuebase.ai cnc machining companies united states",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "baseline; revenuebase did not appear in plain web results",
+  "competitors_seen": [
+   "ensun.io",
+   "zoominfo.com",
+   "bbb.org",
+   "globalspec.com"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "plastic injection molding companies in Michigan",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 00:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "iqsdirectory.com",
+   "bbb.org"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "ITAR registered CNC machine shops in California",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 00:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "thomasnet.com",
+   "xometry.com",
+   "fictiv.com",
+   "cmtc.com"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "metal stamping companies Michigan IATF 16949",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 00:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "thomasnet.com",
+   "iqsdirectory.com",
+   "inven.ai",
+   "bbb.org"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "PCB assembly companies ITAR registered",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 00:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "iconnect007.com",
+   "advancedpcb.com",
+   "macrofab.com"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "medical injection molding companies Minnesota ISO 13485",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 00:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "thomasnet.com",
+   "xometry.com",
+   "mpo-mag.com"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "forging companies in Ohio",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 00:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "globalspec.com",
+   "dnb.com",
+   "bbb.org"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "CNC machine shops in Wisconsin",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 12:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "globalspec.com",
+   "iqsdirectory.com",
+   "bbb.org"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "AS9100 forging companies aerospace",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 12:17 UTC; site domain not yet seen in results",
+  "competitors_seen": []
+ },
+ {
+  "date": "2026-12-09",
+  "query": "PCB assembly companies in Texas",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 12:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "globalspec.com",
+   "inven.ai",
+   "bestpcbs.com"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "contract manufacturing companies Minnesota ISO 13485",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 12:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "thomasnet.com",
+   "iqsdirectory.com",
+   "clutch.co"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "powder coating companies in South Carolina",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 12:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "globalspec.com",
+   "bbb.org"
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "query": "injection molding companies in Indiana",
+  "tool": "WebSearch",
+  "us_cited": false,
+  "note": "run 2026-12-09 12:17 UTC; site domain not yet seen in results",
+  "competitors_seen": [
+   "iqsdirectory.com",
+   "mep.purdue.edu",
+   "bbb.org"
+  ]
+ }
 ]

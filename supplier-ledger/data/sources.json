@@ -208,5 +208,19 @@
   "pulled": "2026-12-07",
   "rows": 376,
   "new": 280
+ },
+ {
+  "dataset": "mDRGwds1RehmmFOWC",
+  "actor": "compass/crawler-google-places",
+  "pulled": "2026-12-09",
+  "rows": 582,
+  "new": 570
+ },
+ {
+  "dataset": "8CcmSqXy01QQjbfSj",
+  "actor": "compass/crawler-google-places",
+  "pulled": "2026-12-09",
+  "rows": 543,
+  "new": 534
  }
 ]

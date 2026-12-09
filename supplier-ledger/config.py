@@ -186,7 +186,7 @@ MIN_SUB = 8
 # state x sub pages only for these buyer questions
 STATE_SUBS = {("injection-molding", "medical"), ("injection-molding", "iso-13485"), ("cnc-machining", "as9100"),
               ("cnc-machining", "itar-registered"), ("pcb-assembly", "itar-registered"), ("pcb-assembly", "iso-13485")}
-MIN_STATE_SUB = 6
+MIN_STATE_SUB = 8
 # Exclude a company from a category when its home title/description or Google category matches these
 NEGATIVE = {
     "forging": r"blacksmith|knife|knives|class(?:es)?\b|workshop|gift|wedding|experience|axe|jewel|sword",

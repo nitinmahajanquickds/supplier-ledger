@@ -9,5 +9,3 @@ Pipeline:
 4. `python make_preview.py site /tmp/preview` makes a copy with relative links for path-prefixed hosts.
 
 Rules (page thresholds, categories, evidence patterns, disclosure) live in `config.py`. Corrections, removals and client labels go in `data/overrides.json` keyed by domain: `{"example.com": {"remove": true}}`, `{"example.com": {"client": true}}`, `{"example.com": {"name": "Correct Name"}}`.
-
-Public repo for GitHub Pages: nitinmahajanquickds/supplier-ledger (created 7 Dec 2026).

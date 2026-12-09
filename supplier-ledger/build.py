@@ -198,7 +198,7 @@ def date_badge(dates):
         return ""
     if dates[0] == dates[-1]:
         return f'<div class="verified">Data verified on {fmt_date(dates[0])}</div>'
-    return f'<div class="verified">Data verified between {fmt_date(dates[0])} and {fmt_date(dates[-1])}</div>'
+    return f'<div class="verified">Data verified on {fmt_date(dates[0])} to {fmt_date(dates[-1])}</div>'
 
 
 def page(path, title, desc, body, crumbs, schema=(), canonical=None):
@@ -511,7 +511,7 @@ def build(out):
     states_li = ""
     for s, v in cat_pages.items():
         states_li += f'<h2><a href="/{s}/">{C.CATEGORIES[s]["name"]}</a> ({v["count"]})</h2><p>' + " · ".join(f'<a href="/{s}/{slugify(C.STATES[st])}/">{C.STATES[st]}</a>' for st in v["states"]) + (" · " if v["states"] and v["subs"] else "") + " · ".join(f'<a href="/{s}/{x}/">{E(SUB_TITLES.get((s, x), EXTRA_FILTERS[x][0].capitalize()))}</a>' for x in v["subs"]) + "</p>"
-    emit("/categories/", page("/categories/", "All categories and states", "Every category, state and certification list on Supplier Ledger.", "<h1>All categories and states</h1>" + states_li, [("Home", "/"), ("Categories", "/categories/")]))
+    emit("/categories/", page("/categories/", "All categories and states", "Every category, state and certification list on Supplier Ledger.", "<h1>All categories and states</h1>" + date_badge(all_dates) + states_li, [("Home", "/"), ("Categories", "/categories/")]))
 
     # ---- methodology, about, data
     meth = f"""<h1>How Supplier Ledger verifies suppliers</h1>{date_badge(all_dates)}
@@ -524,13 +524,13 @@ def build(out):
 <h2>7. Lists we never publish</h2><p>We do not publish a list with fewer than {C.MIN_LIST} suppliers, and we do not rank suppliers as "best".</p>
 <h2>Corrections</h2><p>Email <a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a> with the page address. We fix or remove listings on request.</p>"""
     emit("/methodology/", page("/methodology/", "Methodology: how Supplier Ledger verifies suppliers", "How we find, check, source and date every supplier listing.", meth, [("Home", "/"), ("Methodology", "/methodology/")]))
-    about = f"""<h1>About Supplier Ledger</h1><p class="lede">{C.BRAND} is a free list of US manufacturing suppliers where every fact links to its source and carries the date it was checked.</p>
+    about = f"""<h1>About Supplier Ledger</h1>{date_badge(all_dates)}<p class="lede">{C.BRAND} is a free list of US manufacturing suppliers where every fact links to its source and carries the date it was checked.</p>
 <h2>Who publishes it</h2><p>{E(C.DISCLOSURE)}</p><p>Neither RankCitations nor B2B Leads from AI affects who is listed here or in what order. Nobody can pay to be listed or to move up.</p>
 <h2>Contact</h2><p><a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a></p>"""
     emit("/about/", page("/about/", "About Supplier Ledger", "Who publishes Supplier Ledger and how it is funded.", about, [("Home", "/"), ("About", "/about/")]))
     feeds = "".join(f'<li><a href="/data/{s}.json">/data/{s}.json</a> ({v["count"]} suppliers)</li>' for s, v in cat_pages.items())
     emit("/data/", page("/data/", "Download the Supplier Ledger data", "JSON feeds for every category, CC BY 4.0.",
-                        f"<h1>Download the data</h1><p>Every category is available as JSON under CC BY 4.0. Please credit {C.BRAND} and link to the list.</p><ul>{feeds}</ul><p>State feeds use the pattern /data/&lt;category&gt;-&lt;state&gt;.json.</p>",
+                        f"<h1>Download the data</h1>{date_badge(all_dates)}<p>Every category is available as JSON under CC BY 4.0. Please credit {C.BRAND} and link to the list.</p><ul>{feeds}</ul><p>State feeds use the pattern /data/&lt;category&gt;-&lt;state&gt;.json.</p>",
                         [("Home", "/"), ("Data", "/data/")]))
 
     # ---- llms.txt, robots, sitemap, 404, CNAME
@@ -547,7 +547,7 @@ def build(out):
     open(os.path.join(out, "robots.txt"), "w").write("\n".join(f"User-agent: {b}\nAllow: /\n" for b in bots) + f"\nSitemap: {C.SITE_URL}/sitemap.xml\n")
     sm = "".join(f"<url><loc>{C.SITE_URL}{p}</loc><lastmod>{today}</lastmod></url>" for p in sitemap)
     open(os.path.join(out, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
-    open(os.path.join(out, "404.html"), "w").write(page("/404.html", "Page not found", "Page not found", '<h1>Page not found</h1><p><a href="/categories/">Browse all categories</a></p>', [("Home", "/")]))
+    open(os.path.join(out, "404.html"), "w").write(page("/404.html", "Page not found", "Page not found", '<h1>Page not found</h1>' + date_badge(all_dates) + '<p><a href="/categories/">Browse all categories</a></p>', [("Home", "/")]))
     open(os.path.join(out, "CNAME"), "w").write(C.SITE_URL.split("//")[1] + "\n")
     open(os.path.join(out, ".nojekyll"), "w").write("")
     stats = {"built": today, "companies_listed": n_listed, "profiles": pages_made["profile"], "pages": dict(pages_made),

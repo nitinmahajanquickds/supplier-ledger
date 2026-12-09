@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "run": "2026-12-09 00:17 UTC",
+  "companies_listed": 4977,
+  "companies_change": 159,
+  "profiles": 2447,
+  "pages": 2608,
+  "pages_change": 61,
+  "added": "South Carolina via Apify run hgCQaAUED2rYWr5b6 (dataset mDRGwds1RehmmFOWC, 582 rows, 570 new places, about $2 at Apify silver pricing); 419 new domains crawled; SC state pages now in powder-coating and industrial-packaging",
+  "reverified": "0 companies older than 60 days",
+  "fixes": "MIN_STATE_SUB raised 6 to 8 (7 state x cert pages under 8 suppliers removed); date badge wording 'Data verified on X to Y'; badge added to about, categories, data and 404 pages",
+  "citations": "0 of 6 queries cited us; thomasnet.com 3, iqsdirectory.com 2, globalspec.com 1, revenuebase.ai 0, ensun.io 0",
+  "deploy": "public repo nitinmahajanquickds/supplier-ledger not enabled for this scheduled session; republished 32-file artifact preview fallback (version 1796776267-f0a1)",
+  "dns": "nitinmahajanquickds.github.io/supplier-ledger 301 to http://suppliers.rankcitations.com/; custom domain returned 502 through the sandbox proxy, so not confirmed",
+  "next_state": "Kentucky"
+ },
+ {
+  "run": "2026-12-09 12:17 UTC",
+  "companies_listed": 5131,
+  "companies_change": 154,
+  "profiles": 2512,
+  "pages": 2673,
+  "pages_change": 65,
+  "added": "Kentucky via Apify run lpULwaSwvvSwoEwv7 (dataset 8CcmSqXy01QQjbfSj, 543 rows, 534 new places, about $1.90 at Apify silver pricing); 380 new domains crawled; KY state page now in industrial-packaging (22 suppliers), replacing SC in that category's top 5",
+  "reverified": "0 companies older than 60 days",
+  "fixes": "none needed; all checks passed",
+  "citations": "0 of 6 queries cited us; globalspec.com 3, iqsdirectory.com 3, thomasnet.com 1, revenuebase.ai 0, ensun.io 0",
+  "deploy": "public repo nitinmahajanquickds/supplier-ledger cannot be attached (add_repo tool not available in this scheduled session); artifact preview fallback republished",
+  "dns": "nitinmahajanquickds.github.io/supplier-ledger 301 (custom domain set); suppliers.rankcitations.com returned 502 through the sandbox proxy, so not confirmed",
+  "next_state": "Alabama"
+ }
+]

@@ -1,18 +1,18 @@
 {
- "built": "2026-12-07",
- "companies_listed": 4818,
- "profiles": 2379,
+ "built": "2026-12-09",
+ "companies_listed": 5131,
+ "profiles": 2512,
  "pages": {
   "hub": 13,
   "state": 80,
-  "state_sub": 39,
+  "state_sub": 32,
   "sub": 31,
-  "profile": 2379
+  "profile": 2512
  },
- "total_pages": 2547,
+ "total_pages": 2673,
  "categories": {
   "injection-molding": {
-   "count": 892,
+   "count": 933,
    "states": [
     "WI",
     "MI",
@@ -34,7 +34,7 @@
    ]
   },
   "cnc-machining": {
-   "count": 1833,
+   "count": 1960,
    "states": [
     "CA",
     "WI",
@@ -58,7 +58,7 @@
    ]
   },
   "forging": {
-   "count": 186,
+   "count": 196,
    "states": [
     "OH",
     "PA",
@@ -78,7 +78,7 @@
    ]
   },
   "pcb-assembly": {
-   "count": 355,
+   "count": 362,
    "states": [
     "CA",
     "IL",
@@ -100,7 +100,7 @@
    ]
   },
   "metal-fabrication": {
-   "count": 566,
+   "count": 628,
    "states": [
     "GA",
     "NC",
@@ -114,7 +114,7 @@
    ]
   },
   "rubber-gaskets": {
-   "count": 281,
+   "count": 293,
    "states": [
     "NJ",
     "CA",
@@ -127,25 +127,25 @@
    ]
   },
   "casters": {
-   "count": 76,
+   "count": 78,
    "states": [],
    "subs": []
   },
   "industrial-packaging": {
-   "count": 242,
+   "count": 269,
    "states": [
     "OH",
     "GA",
     "CA",
-    "TX",
-    "AZ"
+    "KY",
+    "TX"
    ],
    "subs": [
     "iso-9001"
    ]
   },
   "hydraulics": {
-   "count": 198,
+   "count": 210,
    "states": [
     "TX",
     "MN",
@@ -156,18 +156,18 @@
    "subs": []
   },
   "powder-coating": {
-   "count": 364,
+   "count": 403,
    "states": [
+    "SC",
     "NC",
     "IN",
     "OH",
-    "CA",
-    "MN"
+    "CA"
    ],
    "subs": []
   },
   "pallet-racking": {
-   "count": 257,
+   "count": 273,
    "states": [
     "FL",
     "NJ",
@@ -178,7 +178,7 @@
    "subs": []
   },
   "contract-manufacturing": {
-   "count": 420,
+   "count": 436,
    "states": [
     "MN",
     "PA",
@@ -194,7 +194,7 @@
    ]
   },
   "metal-stamping": {
-   "count": 285,
+   "count": 306,
    "states": [
     "CT",
     "MN",
