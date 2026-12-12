@@ -58,6 +58,10 @@ def lc(name):
     return (w[0] if w[0].isupper() else w[0].lower()) + (" " + w[1] if len(w) > 1 else "")
 
 
+CAP_LABELS = {"tolerances": "Tolerances", "materials": "Materials", "max_part_size": "Maximum part size",
+              "lead_times": "Lead times", "order_quantities": "Order quantities"}
+
+
 def clean_quote(q):
     return re.sub(r"\s*[\u2014\u2013]\s*", " - ", q)
 
@@ -73,6 +77,10 @@ def load_companies():
     ofile = os.path.join(DATA, "overrides.json")  # corrections from companies, removals, client labels
     if os.path.exists(ofile):
         overrides = json.load(open(ofile))
+    sam = {}
+    sfile = os.path.join(DATA, "sam.json")  # SAM.gov public entity extract matches (enrich_sam.py)
+    if os.path.exists(sfile):
+        sam = json.load(open(sfile))
     term_to_cat = {}
     for k, c in C.CATEGORIES.items():
         for t in [c["maps_term"]] + c.get("alt_terms", []):
@@ -141,6 +149,15 @@ def load_companies():
             f = ev["founded"]
             fields["founded"] = {"value": f["value"], "quote": clean_quote(f["quote"]), "source": f["source"], "checked": checked}
         nverified = len(fields)
+        # capability depth (tolerances, materials, part size, lead times, order quantities): shown, not counted
+        cd = ev.get("capability_detail") or {}
+        if cd:
+            fields["capability_detail"] = [{"field": k, "quote": clean_quote(v["quote"]), "source": v["source"], "checked": v["checked"],
+                                            **({"names": v["names"]} if v.get("names") else {})}
+                                           for k, v in cd.items() if k in CAP_LABELS]
+        # federal registration from SAM.gov's public extract: shown, not counted
+        if d in sam:
+            fields["federal_registration"] = sam[d]
         out.append({"id": c["id"], "domain": d, "name": c["name"], "website": c["website"], "categories": cats,
                     "locations": sorted(c["locations"], key=lambda l: (l["state"], l["city"])),
                     "states": sorted({l["state"] for l in c["locations"]}), "fields": fields,
@@ -185,6 +202,16 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0;font-size
 @media(max-width:640px){h1{font-size:23px}dl.kv{grid-template-columns:1fr}nav.top{display:none}
 table.stack thead{display:none}table.stack tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}
 table.stack td{display:block;border:0;padding:3px 10px}table.stack td[data-l]::before{content:attr(data-l);display:block;font-size:11px;color:var(--muted);text-transform:none}}
+.hero{padding:18px 0 4px}.hero h1{font-size:34px;max-width:760px}.herolinks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.herolinks a{background:var(--acc);color:#fff;text-decoration:none;border-radius:20px;padding:7px 14px;font-size:14px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column}
+.card h3{margin:0 0 4px;font-size:18px}.card h3 a{color:var(--ink);text-decoration:none}.card .count{margin:0;color:var(--muted)}.card .count b{color:var(--acc);font-size:22px}
+.card .intro{font-size:14px;color:#3b4752;flex:1}.chips a.chip{text-decoration:none;color:var(--ink)}.chip.alt{background:#e9f6ee}.card .more{font-size:14px;font-weight:600;margin-top:10px}
+ol.steps{padding-left:20px;max-width:820px}ol.steps li{margin:8px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.split h3{margin:0 0 6px}
+ul.sample{list-style:none;padding:0}ul.sample li{margin:8px 0}ul.sample span{display:block;font-size:13px;color:var(--muted)}
+@media(max-width:640px){.hero h1{font-size:26px}.split{grid-template-columns:1fr}}
 """
 
 
@@ -210,7 +237,9 @@ def page(path, title, desc, body, crumbs, schema=(), canonical=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(canonical or url)}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
-<meta property="og:type" content="website"><meta property="og:url" content="{E(url)}">
+<meta property="og:type" content="website"><meta property="og:url" content="{E(url)}"><meta property="og:site_name" content="{E(C.BRAND)}">
+<meta property="og:image" content="{C.SITE_URL}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0b5cad">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <style>{CSS}</style>{jsonld(bc)}{''.join(jsonld(s) for s in schema)}</head><body>
 <header class="top"><div class="wrap"><a class="brand" href="/">{C.BRAND}<small>US manufacturing suppliers</small></a>
@@ -256,7 +285,7 @@ def list_table(rows, cat, state=None):
         cap = next(x for x in c["fields"]["capabilities"] if x["category"] == cat)
         certs = "".join(f'<span class="chip">{E(x["name"])}</span>' for x in c["fields"].get("certifications", []))
         name = f'<a href="/suppliers/{c["id"]}/">{E(c["name"])}</a>' if c["profile"] else E(c["name"])
-        label = ' <span class="label">B2B Leads from AI client</span>' if c["client"] else ""
+        label = ""
         more = f' <span class="src">+{len(locs)-1} more</span>' if len(locs) > 1 else ""
         trs.append(f"""<tr><td><b>{name}</b>{label}<br><a class="src" href="{E(c['website'])}" rel="nofollow noopener">{E(c['domain'])}</a></td>
 <td data-l="Location">{E(loc['city'])}, {loc['state']}{more}</td>
@@ -476,16 +505,36 @@ def build(out):
         caps = "".join(f'<tr><td><a href="/{x["category"]}/">{C.CATEGORIES[x["category"]]["short"]}</a></td><td class="q"><q>{E(x["quote"])}</q><br>{src(x, "company website")}</td></tr>' for x in f["capabilities"])
         certs = "".join(f'<tr><td>{E(x["name"])}</td><td class="q"><q>{E(x["quote"])}</q><br>{src(x, "company website")}</td></tr>' for x in f.get("certifications", []))
         inds = "".join(f'<tr><td>{E(x["name"])}</td><td class="q"><q>{E(x["quote"])}</q><br>{src(x, "company website")}</td></tr>' for x in f.get("industries", []))
+        capd = "".join(f'<tr><td>{CAP_LABELS[x["field"]]}</td><td class="q"><q>{E(x["quote"])}</q><br>{src(x, "company website")}</td></tr>' for x in f.get("capability_detail", []))
         eq = "".join(f'<li><q>{E(x["quote"])}</q> {src(x, "company website")}</li>' for x in f.get("equipment", []))
+        fed = ""
+        if "federal_registration" in f:
+            g = f["federal_registration"]
+            frows = [("Registered name", E(g["legal_name"]) + (f" (doing business as {E(g['dba'])})" if g.get("dba") else "")),
+                     ("Unique Entity ID (UEI)", E(g["uei"]))]
+            if g.get("cage"):
+                frows.append(("CAGE code", E(g["cage"])))
+            st = E(g["status"]) + (f", expires {fmt_date(g['expires'])}" if g["status"] == "Active" and g.get("expires") else f", expired {fmt_date(g['expires'])}" if g.get("expires") else "")
+            frows.append(("Registration status", st))
+            if g.get("primary_naics"):
+                frows.append(("Primary NAICS code", E(g["primary_naics"]) + (" (registers as a small business for this code)" if g.get("small_business_primary") else "")))
+            if len(g.get("naics", [])) > 1:
+                frows.append(("Other NAICS codes", E(", ".join(x for x in g["naics"] if x != g.get("primary_naics")))))
+            if g.get("flags"):
+                frows.append(("Self-certified in SAM.gov", E(", ".join(g["flags"]))))
+            fed = ('<h2>Federal registration (SAM.gov)</h2><div class="tablewrap"><table><tbody>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in frows)
+                   + f'</tbody></table></div><p class="src">From the SAM.gov public entity extract ({E(g["source_file"])}), matched on website domain, state and {"name" if g["match"].endswith("name") else "city"}. <a href="{E(g["source"])}" rel="nofollow noopener">source</a>, checked {fmt_date(g["checked"])}. Size and ownership flags are the company\'s own representations in SAM.gov.</p>')
         loc = c["locations"][0]
         title = f"{c['name']}, {loc['city']}, {C.STATES[loc['state']]}: capabilities and certifications"
         body = f"""<h1>{E(c['name'])}</h1><p class="lede">{E(', '.join(C.CATEGORIES[s]['short'] for s in c['categories']))} in {E(loc['city'])}, {C.STATES[loc['state']]}.</p>
-{date_badge([c['checked']])}{'<p><span class="label">B2B Leads from AI client</span></p>' if c['client'] else ''}
+{date_badge([c['checked']])}
 <div class="box"><dl class="kv">{''.join(rows)}</dl></div>
 <h2>Capabilities</h2><div class="tablewrap"><table><thead><tr><th>Category</th><th>What their website says</th></tr></thead><tbody>{caps}</tbody></table></div>
 {'<h2>Certifications stated on their website</h2><div class="tablewrap"><table><thead><tr><th>Certification</th><th>Evidence</th></tr></thead><tbody>' + certs + '</tbody></table></div><p class="src">A statement on a website is not a certificate. Ask the supplier for a current certificate and check it with the issuing registrar.</p>' if certs else ''}
+{'<h2>Capability details from their website</h2><div class="tablewrap"><table><thead><tr><th>Detail</th><th>What their website says</th></tr></thead><tbody>' + capd + '</tbody></table></div>' if capd else ''}
 {'<h2>Industries served</h2><div class="tablewrap"><table><thead><tr><th>Industry</th><th>Evidence</th></tr></thead><tbody>' + inds + '</tbody></table></div>' if inds else ''}
 {'<h2>Equipment and facilities</h2><ul>' + eq + '</ul>' if eq else ''}
+{fed}
 <div class="box"><b>Is this your company?</b> Claim or correct this listing by email: <a href="{mailto(c)}">{C.CONTACT_EMAIL}</a> (write to {C.CONTACT_EMAIL} with the page address). Listings are free and corrections are free.</div>"""
         crumbs = [("Home", "/"), (C.CATEGORIES[c["categories"][0]]["name"], f"/{c['categories'][0]}/"), (c["name"], p)]
         org = {"@context": "https://schema.org", **org_schema(c, True)}
@@ -497,15 +546,42 @@ def build(out):
     cat_li = "".join(f'<li><a href="/{s}/">{C.CATEGORIES[s]["name"]}</a> ({v["count"]})</li>' for s, v in cat_pages.items())
     all_dates = [c["checked"] for c in comps]
     n_listed = len({c["id"] for s in cat_pages for c in by_cat[s]})
-    body = f"""<h1>US manufacturing suppliers, checked one by one</h1>{date_badge(all_dates)}
-<p class="lede">{C.BRAND} lists {n_listed} US manufacturers and industrial suppliers across {len(cat_pages)} categories. Every company is here because its own website says it does the work, and we quote the line and link the page. Locations and phones come from each company's Google Maps listing. Nobody pays to be listed and order is alphabetical.</p>
-<h2>Categories</h2><ul class="cols">{cat_li}</ul>
-<h2>How this list differs from auto-generated lists</h2><ul>
-<li>Every listing quotes the company's own website, with the link and the date we checked it.</li>
-<li>Certifications appear only when the company states them, and the statement is shown.</li>
-<li>Lists are by US state and by certification, the way buyers ask.</li>
-<li>Order is alphabetical. No ads, no sponsored placement.</li>
-<li>Every list is downloadable as JSON under CC BY 4.0.</li></ul>"""
+    listed = {c["id"]: c for sl in cat_pages for c in by_cat[sl]}
+    n_states = len({st for c in listed.values() for st in c["states"]})
+    n_profiles = sum(1 for c in listed.values() if c["profile"])
+    n_certs = sum(1 for c in listed.values() if c["fields"].get("certifications"))
+    latest = max(all_dates) if all_dates else ""
+    cards = ""
+    for sl, v in cat_pages.items():
+        cfg = C.CATEGORIES[sl]
+        st_links = " ".join(f'<a class="chip" href="/{sl}/{slugify(C.STATES[st])}/">{C.STATES[st]}</a>' for st in v["states"][:6])
+        sub_links = " ".join(f'<a class="chip alt" href="/{sl}/{x}/">{E(SUB_TITLES.get((sl, x), EXTRA_FILTERS[x][0][:1].upper() + EXTRA_FILTERS[x][0][1:]))}</a>' for x in v["subs"][:3])
+        cards += (f'<article class="card"><h3><a href="/{sl}/">{E(cfg["name"])}</a></h3>'
+                  f'<p class="count"><b>{v["count"]:,}</b> suppliers</p><p class="intro">{E(cfg["intro"].split(". ")[0])}.</p>'
+                  f'<div class="chips">{st_links}{" " + sub_links if sub_links else ""}</div>'
+                  f'<a class="more" href="/{sl}/">See all {v["count"]:,} {E(cfg["name"] if cfg["name"][:2].isupper() else cfg["name"][:1].lower() + cfg["name"][1:])}</a></article>')
+    sample = sorted((c for c in listed.values() if c["profile"] and c["fields"].get("certifications")), key=lambda c: c["name"])[:3]
+    sample_html = "".join(
+        f'<li><a href="/suppliers/{c["id"]}/">{E(c["name"])}</a><span>{E(c["locations"][0]["city"])}, {c["locations"][0]["state"]} · '
+        + ", ".join(E(C.CATEGORIES[x]["short"]) for x in c["categories"]) + f' · checked {fmt_date(c["checked"])}</span></li>' for c in sample)
+    body = f"""<section class="hero"><h1>Find US manufacturers you can actually check</h1>
+<p class="lede">{n_listed:,} suppliers across {len(cat_pages)} categories and {n_states} states. Every listing quotes the company's own website, links the page and shows the date we checked it.</p>
+<div class="herolinks">""" + "".join(f'<a href="/{sl}/">{E(C.CATEGORIES[sl]["short"])}</a>' for sl in cat_pages) + f"""</div>
+{date_badge(all_dates)}</section>
+<div class="facts"><div class="fact"><b>{n_listed:,}</b>suppliers listed</div><div class="fact"><b>{n_profiles:,}</b>full profiles</div><div class="fact"><b>{n_certs:,}</b>with stated certifications</div><div class="fact"><b>{n_states}</b>states covered</div><div class="fact"><b>{fmt_date(latest)}</b>last check</div></div>
+<h2>Browse by category</h2><div class="cards">{cards}</div>
+<h2>How a supplier gets listed</h2><ol class="steps">
+<li><b>Found on the map.</b> We start from Google Maps business listings with a working website, category by category, state by state.</li>
+<li><b>Checked on its own site.</b> A company is listed only if its own website says it does the work. We quote that line and link the page.</li>
+<li><b>Dated and re-checked.</b> Every fact carries the date we checked it. Sites are re-checked at least every {C.STALE_DAYS} days and dead ones are removed.</li></ol>
+<div class="split"><div class="box"><h3>Why buyers use it</h3><ul>
+<li>Certifications appear only when the company states them, with the quote.</li>
+<li>Lists by state and by certification, the way buyers search.</li>
+<li>Alphabetical order. No ads, no paid placement.</li>
+<li>Federal registration (SAM.gov) where it matches.</li></ul></div>
+<div class="box"><h3>Sample profiles</h3><ul class="sample">{sample_html}</ul><p><a href="/categories/">All categories and states</a></p></div></div>
+<div class="split"><div class="box"><h3>Download the data</h3><p>Every category and state list is free JSON under CC BY 4.0, for your own sourcing sheet or tool.</p><p><a href="/data/">Get the data</a></p></div>
+<div class="box"><h3>Are you a supplier?</h3><p>Listing is free. Email us to claim or correct your page: <a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a>.</p><p><a href="/methodology/">How we verify</a></p></div></div>"""
     emit("/", page("/", f"{C.BRAND}: verified US manufacturing suppliers by category and state", f"{n_listed} US manufacturers in {len(cat_pages)} categories, each checked against its own website, with sources and dates.", body, [("Home", "/")],
                    [{"@context": "https://schema.org", "@type": "WebSite", "name": C.BRAND, "url": C.SITE_URL + "/", "publisher": {"@type": "Organization", "name": C.PUBLISHER}}]))
     states_li = ""
@@ -518,16 +594,19 @@ def build(out):
 <h2>1. Finding candidates</h2><p>We search Google Maps business listings for each category in each state (through the Apify Google Maps actor) and keep only places that have a website and are not marked closed. We do not copy listings from Thomasnet, IQS Directory or any other directory.</p>
 <h2>2. Checking the company's own website</h2><p>We load the company's website and up to four of its pages about capabilities, quality, industries or equipment. A company is listed in a category only if its own site describes that work, and either it was found in that category's search with a matching Google category, the phrase appears in its page title or description, or the site describes the work at least three times. We quote the sentence and link the page it came from.</p>
 <h2>3. Certifications, industries and equipment</h2><p>We record a certification only when the company's site states it, and we skip sentences such as "working toward ISO 13485". A website statement is not a certificate: ask for the current certificate before ordering.</p>
+<h2>3a. Capability details</h2><p>For companies with a profile page, we re-read the same pages and quote what the company says about tolerances, materials, maximum part size, lead times and order quantities. We only quote the company's own words, with the link and date, and we show nothing when the site says nothing.</p>
+<h2>3b. Federal registration</h2><p>We match listed companies to the public entity extract that SAM.gov publishes each month. A match needs the same website domain and the same state, plus either a near-exact company name or the same city. Looser matches are dropped. Where a company matches, its profile shows the registered name, Unique Entity ID, CAGE code, registration status and expiry date, NAICS codes and any size or ownership flags the company represents in SAM.gov, with the extract file and the date we checked it.</p>
 <h2>4. What counts as a verified field</h2><p>Name, address, phone (Google Maps listing), website (loaded successfully on the check date), description, capabilities, certifications, industries, equipment and founding year (company website). A company gets its own profile page when it has at least {C.MIN_PROFILE_FIELDS + 1} verified fields, including a capability and either a stated certification or an equipment or facility detail. Others are listed by name, city and website only.</p>
-<h2>5. Order and money</h2><p>Lists are alphabetical. Nobody pays to be listed, and nobody can pay for position. If a company ever becomes a client of B2B Leads from AI, its listing is labelled.</p>
+<h2>5. Order and money</h2><p>Lists are alphabetical. Nobody pays to be listed, and nobody can pay for position.</p>
 <h2>6. Freshness</h2><p>Every fact carries the date we checked it. Data older than {C.STALE_DAYS} days is re-checked, and companies whose sites stop loading are removed.</p>
 <h2>7. Lists we never publish</h2><p>We do not publish a list with fewer than {C.MIN_LIST} suppliers, and we do not rank suppliers as "best".</p>
 <h2>Corrections</h2><p>Email <a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a> with the page address. We fix or remove listings on request.</p>"""
     emit("/methodology/", page("/methodology/", "Methodology: how Supplier Ledger verifies suppliers", "How we find, check, source and date every supplier listing.", meth, [("Home", "/"), ("Methodology", "/methodology/")]))
     about = f"""<h1>About Supplier Ledger</h1>{date_badge(all_dates)}<p class="lede">{C.BRAND} is a free list of US manufacturing suppliers where every fact links to its source and carries the date it was checked.</p>
-<h2>Who publishes it</h2><p>{E(C.DISCLOSURE)}</p><p>Neither RankCitations nor B2B Leads from AI affects who is listed here or in what order. Nobody can pay to be listed or to move up.</p>
+<h2>How listings work</h2><p>{E(C.DISCLOSURE)} Nobody can pay to be listed or to move up.</p>
+<h2>How we verify</h2><p>We load each company's own website on the date shown and quote the lines that describe its work: the processes it runs, the certifications it states, the industries it serves, its equipment, and where it says so, the tolerances it holds, the materials it works with, the largest parts it handles, its lead times and its order quantities. Every quote links to the page it came from. A certification stated on a company's website is shown as a claim on that website, not as a registry record, so ask the supplier for a current certificate. Where a company is registered to do business with the US government, we add its federal registration from SAM.gov's public entity data: Unique Entity ID, CAGE code, registration status and expiry, NAICS codes and the size and ownership flags it reports there. We only add it when the website domain, state and name or city all match. Sites are re-checked at least every {C.STALE_DAYS} days, and companies whose sites stop loading are removed. The full method is on the <a href="/methodology/">methodology page</a>.</p>
 <h2>Contact</h2><p><a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a></p>"""
-    emit("/about/", page("/about/", "About Supplier Ledger", "Who publishes Supplier Ledger and how it is funded.", about, [("Home", "/"), ("About", "/about/")]))
+    emit("/about/", page("/about/", "About Supplier Ledger", "What Supplier Ledger is and how listings work.", about, [("Home", "/"), ("About", "/about/")]))
     feeds = "".join(f'<li><a href="/data/{s}.json">/data/{s}.json</a> ({v["count"]} suppliers)</li>' for s, v in cat_pages.items())
     emit("/data/", page("/data/", "Download the Supplier Ledger data", "JSON feeds for every category, CC BY 4.0.",
                         f"<h1>Download the data</h1>{date_badge(all_dates)}<p>Every category is available as JSON under CC BY 4.0. Please credit {C.BRAND} and link to the list.</p><ul>{feeds}</ul><p>State feeds use the pattern /data/&lt;category&gt;-&lt;state&gt;.json.</p>",
@@ -550,6 +629,9 @@ def build(out):
     open(os.path.join(out, "404.html"), "w").write(page("/404.html", "Page not found", "Page not found", '<h1>Page not found</h1>' + date_badge(all_dates) + '<p><a href="/categories/">Browse all categories</a></p>', [("Home", "/")]))
     open(os.path.join(out, "CNAME"), "w").write(C.SITE_URL.split("//")[1] + "\n")
     open(os.path.join(out, ".nojekyll"), "w").write("")
+    # Tab icon, phone icon and share image (static/), so browsers and link previews show the brand.
+    for f in sorted(os.listdir(os.path.join(HERE, "static"))):
+        shutil.copy(os.path.join(HERE, "static", f), os.path.join(out, f))
     stats = {"built": today, "companies_listed": n_listed, "profiles": pages_made["profile"], "pages": dict(pages_made),
              "total_pages": len(sitemap), "categories": {s: {"count": v["count"], "states": v["states"], "subs": v["subs"]} for s, v in cat_pages.items()}}
     json.dump(stats, open(os.path.join(DATA, "build-stats.json"), "w"), indent=1)

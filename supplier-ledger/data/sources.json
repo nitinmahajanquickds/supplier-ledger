@@ -222,5 +222,23 @@
   "pulled": "2026-12-09",
   "rows": 543,
   "new": 534
+ },
+ {
+  "source": "company websites (pages already recorded in data/crawl)",
+  "script": "enrich_capability.py",
+  "pulled": "2026-12-10",
+  "domains": 2512,
+  "reached": 2489,
+  "fields": "tolerances, materials, max part size, lead times, order quantities",
+  "note": "capability depth enrichment; no directories, no Apify"
+ },
+ {
+  "source": "SAM.gov public entity extract (FOIA, Public V2)",
+  "file": "SAM_PUBLIC_MONTHLY_V2_20261206.ZIP",
+  "url": "https://sam.gov/data-services/Entity%20Registration/Public%20V2?privacy=Public",
+  "pulled": "2026-12-11",
+  "use": "federal registration fields matched to listed companies (enrich_sam.py)",
+  "matched": 1311,
+  "cost": "free, no key or account"
  }
 ]

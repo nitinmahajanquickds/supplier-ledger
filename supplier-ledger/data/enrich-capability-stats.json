@@ -1,0 +1,10 @@
+{
+ "domains": 2512,
+ "reached": 2489,
+ "with_detail": 946,
+ "tolerances": 283,
+ "materials": 501,
+ "max_part_size": 425,
+ "lead_times": 79,
+ "order_quantities": 75
+}

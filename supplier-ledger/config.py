@@ -11,8 +11,7 @@ MIN_LIST = 5            # never publish a list page with fewer suppliers than th
 MIN_PROFILE_FIELDS = 6  # verified fields needed for a full profile page
 STALE_DAYS = 60
 
-DISCLOSURE = ("Published by RankCitations, a paid SEO and AEO service. Links to B2B Leads from AI go to a partner "
-              "service that helps suppliers get named in AI answers. Listings are free. Order is never paid for.")
+DISCLOSURE = "Listings are free. Order is never paid for."
 
 # slug -> config. `maps_term` is the Google Maps search used to find candidates.
 # `evidence` must match text on the company's OWN website before it is listed in the category.
