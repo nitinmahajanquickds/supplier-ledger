@@ -1,0 +1,31 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+Bharat Forge,bharatforge.com,https://www.bharatforge.com/,2026-12-22,20,20,9,14,not tested,4,0,67,78.8,keep,large rings and open die work
+Varsha Forgings,varshaforgings.com,https://www.varshaforgings.com/,2026-12-22,0,20,14,15,not tested,0,1,50,58.8,keep,machined closed die parts
+Sansera Engineering,sansera.in,https://sansera.in/,2026-12-22,0,19,13,14,not tested,2,0,48,56.5,keep,press forgings with surface preparation
+Happy Forgings,happyforgingsltd.com,https://happyforgingsltd.com/,2026-12-22,0,20,9,15,not tested,2,1,47,55.3,keep,forgings with inspection records
+Ramkrishna Forgings,ramkrishnaforgings.com,https://ramkrishnaforgings.com/,2026-12-22,0,17,13,14,not tested,0,0,44,51.8,keep,trailer axle programs
+Echjay Industries,echjayindustries.com,https://www.echjayindustries.com/,2026-12-22,0,20,9,14,not tested,0,0,43,50.6,keep,comparing hot and cold routes
+Walia Group,waliagroup.in,https://www.waliagroup.in/forging/,2026-12-22,0,19,9,14,not tested,0,0,42,49.4,keep,forged parts needing finish machining
+JVR Forgings,jvrforgings.in,https://jvrforgings.in/,2026-12-22,0,19,9,14,not tested,0,0,42,49.4,keep,normalized rings
+GNA Enterprises,gnaent.com,https://gnaent.com/,2026-12-22,0,19,9,13,not tested,0,0,41,48.2,keep,shaft blanks with secondary operations
+Munish Forge,munishforge.com,https://munishforge.com/,2026-12-22,0,18,9,14,not tested,0,0,41,48.2,keep,heat treated forgings
+Echjay Forgings,echjay.com,https://www.echjay.com/,2026-12-22,0,17,9,11,not tested,0,0,37,43.5,drop,Echjay Forgings was screened separately from Echjay Industries. We did not pool the two companies’ equipment records
+Emerson Forge,emersonforge.in,https://emersonforge.in/,2026-12-22,0,17,8,11,not tested,0,0,36,42.4,drop,The review covered Closed Die and Heat Treatment. Fewer than four capabilities documented in this screening
+Aumworx,aumworx.in,https://aumworx.in/,2026-12-22,0,17,9,10,not tested,0,0,36,42.4,drop,The review covered Hot Forging and Drilling. Fewer than four capabilities documented in this screening
+Western Heat & Forge,westernheatforge.com,https://www.westernheatforge.com/about-us/,2026-12-22,0,17,8,10,not tested,0,0,35,41.2,drop,The review covered HEAT TREATMENT and MACHINING. Fewer than four capabilities documented in this screening
+Somik,somik.in,https://www.somik.in/p/hot_forging,2026-12-22,0,17,8,10,not tested,0,0,35,41.2,drop,The review covered Hot Forging and CNC Machining. Fewer than four capabilities documented in this screening
+Creative Forge,creativeforge.in,https://www.creativeforge.in/,2026-12-22,0,16,9,9,not tested,0,0,34,40.0,drop,The review covered Hot Forging and Drilling. Fewer than four capabilities documented in this screening
+MM Forgings,mmforgings.com,https://www.mmforgings.com/,2026-12-22,0,17,6,10,not tested,0,0,33,38.8,drop,The review covered Heat treatment and Machining. Fewer than four capabilities documented in this screening
+RKS Forgings,rksforgings.com,https://rksforgings.com/,2026-12-22,0,15,9,8,not tested,0,0,32,37.6,drop,The review covered Sheet Metal and Machining. Fewer than four capabilities documented in this screening
+JK Forge India,jkforgeindia.com,https://www.jkforgeindia.com/pages/locations/forging-rajkot.html,2026-12-22,0,13,8,10,not tested,0,0,31,36.5,drop,The review covered Drilling. Fewer than four capabilities documented in this screening
+GNA Axles,gnaaxles.in,https://www.gnaaxles.in/,2026-12-22,0,13,8,9,not tested,0,0,30,35.3,drop,The review covered Heat Treatment and Machining. Fewer than four capabilities documented in this screening
+Golden Autos,goldenautos.in,https://goldenautos.in/,2026-12-22,0,17,0,11,not tested,0,0,28,32.9,drop,The review covered Hot Forging and cold forging. Fewer than four capabilities documented in this screening
+Singh Forging,singhforging.com,https://www.singhforging.com/,2026-12-22,0,17,0,10,not tested,0,0,27,31.8,drop,The review covered closed-die and open-die. Fewer than four capabilities documented in this screening
+Hilton Metal,hiltonmetal.com,https://hiltonmetal.com/,2026-12-22,0,15,0,9,not tested,0,0,24,28.2,drop,The review covered machining and Heat Treatment. Fewer than four capabilities documented in this screening
+Jash Forging,jashforging.com,https://www.jashforging.com/,2026-12-22,0,14,0,8,not tested,0,0,22,25.9,drop,The review covered Open-die and Machining. Fewer than four capabilities documented in this screening
+YK Enterprises,ykent.in,https://ykent.in/,2026-12-22,0,12,3,6,not tested,0,0,21,24.7,drop,The review covered Drop forging and machining. Fewer than four capabilities documented in this screening
+Vanaz,vanaz.com,https://www.vanaz.com/products/forging.html,2026-12-22,0,13,0,6,not tested,0,0,19,22.4,drop,The review covered Die Casting and presses. Fewer than four capabilities documented in this screening
+Ace Forge,aceforge.in,https://www.aceforge.in/,2026-12-22,0,11,0,5,not tested,0,0,16,18.8,drop,The review covered Cold Forging. Fewer than four capabilities documented in this screening
+Mehta Forgings,mehtaforgings.in,https://www.mehtaforgings.in/,2026-12-22,0,10,0,5,not tested,0,0,15,17.6,drop,The review covered cold forging. Fewer than four capabilities documented in this screening
+Rolex Rings,rolexrings.com,https://www.rolexrings.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No usable forging evidence in the retrieved page
+India Crank,indiacrank.com,https://www.indiacrank.com/about,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date

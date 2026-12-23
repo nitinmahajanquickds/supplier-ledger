@@ -1,0 +1,475 @@
+{
+  "id": "SL-001",
+  "url": "https://suppliers.rankcitations.com/cnc-machining-suppliers-ohio/",
+  "title": "Top 10 CNC machining suppliers in Ohio (2027)",
+  "place": "Ohio",
+  "process": "CNC machining",
+  "takeaways": [
+    "Pick the machining sequence first",
+    "Separate roughing from finishing",
+    "Check clearance with fixtures installed"
+  ],
+  "scenario": [
+    "A purchasing team has a 40 mm plate with two deep pockets, a flat sealing face and a pattern of dowel holes. Three Ohio shops could quote that description and return three quite different parts. One estimator might start with plate already cut to size. Another might include rough profiling, a stress relief step and a final grind. A third might leave the sealing face for the buyer to finish.",
+    "Where does the part first become expensive to replace? If a pocket breaks into an adjacent passage near the end of the job, the lost work includes every earlier operation. Start with Prospect for a discussion of reach and electrode access. If the challenge is getting dozens of blanks out of a sheet, Mainstream is a useful second conversation. For a large flat face, move Lange up the list and get its support plan before comparing hourly rates."
+  ],
+  "example": {
+    "item": "plate",
+    "currency": "USD",
+    "quantity": 80,
+    "setup_a": 1200,
+    "unit_a": 46,
+    "setup_b": 400,
+    "unit_b": 60
+  },
+  "faq": [
+    [
+      "Does a waterjet tolerance apply to the finished bore?",
+      "Mainstream lists ±0.001 inch for its abrasive waterjet. That number belongs to the cut it describes. Give the machinist a separate bore tolerance, finish requirement and measurement temperature. Request the actual readings on the first article."
+    ],
+    [
+      "Can a shop quote from a solid model alone?",
+      "Use a model to explain shape. Put thread depth, masked faces and critical fits in a controlled drawing or annotated model. Ask the estimator to identify the exact revision on the quote so a later change cannot slip into the order."
+    ],
+    [
+      "How do I compare a grinding specialist with a machining shop?",
+      "Request a price for the same delivered condition. Include freight between plants, the handling method and the cost of a final flatness report. For a heavy plate, a low grinding charge can disappear into a second truck journey."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "cnc machining ohio",
+    "volume": 150,
+    "kd": 0,
+    "country": "us",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 3,
+        "url": "https://www.partzpro.com/cnc-machining-services/warren-ohio",
+        "dr": 5,
+        "misses": "Warren quote flow omits a statewide shortlist"
+      },
+      {
+        "pos": 5,
+        "url": "https://www.hubs.com/cnc-machining/ohio/mansfield/",
+        "dr": 76,
+        "misses": "Mansfield ordering page does not identify the ten shops by location"
+      },
+      {
+        "pos": 6,
+        "url": "https://www.supplyco.ai/resources/machine-shops/ohio",
+        "dr": 16,
+        "misses": "Shop directory lacks a common scaled evidence score"
+      }
+    ],
+    "ours_better": [
+      "Pick the machining sequence first",
+      "Comparable cost for a plate at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "OGS Industries",
+      "city": "Akron",
+      "fit": "stamped blanks with precision faces",
+      "request": "Put the flatness requirement on the finished component. A blank can sit flat in the fixture and spring back when released. Ask for a free-state check.",
+      "features": [
+        "Stamping",
+        "CNC milling"
+      ],
+      "links": [
+        "https://www.ogsindustries.com/",
+        "https://www.ogsindustries.com/metal-services/cnc-machining/"
+      ],
+      "scale": "since 1959",
+      "work": "Marine",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-ogsindustries.md",
+      "lack": "a flatness allowance after the stamping comes out of the die",
+      "specs": [
+        [
+          "Laser cutting",
+          "https://www.ogsindustries.com/"
+        ],
+        [
+          "Stamping presses from 20 to 500 tons",
+          "https://www.ogsindustries.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Prospect",
+      "city": "Cuyahoga Falls",
+      "fit": "deep pockets in complex components",
+      "request": "Send a section through the deepest corner. Ask which radii need an electrode and whether the tool can reach the adjoining wall without another fixture. For a circular component, dimension the hole pattern from the functional center.",
+      "features": [
+        "5-axis machining centers",
+        "EDM"
+      ],
+      "links": [
+        "https://www.prospectgroup.com/services/parts-machining/",
+        "https://www.prospectgroup.com/services/parts-machining/"
+      ],
+      "scale": "124,000 square foot facility",
+      "work": "Defense",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-1-22-2.jpg",
+          "caption": "A circular component shows the spacing of a perimeter hole pattern",
+          "source": "https://www.prospectgroup.com/services/parts-machining/",
+          "kind": "source",
+          "width": 1200,
+          "height": 889
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-prospectgroup.md",
+      "detail": "Prospect reports more than 20 five-axis machining centers. Ask which machine can take the fixture at full tilt. For a prototype, a single available machine of the right size matters more than the total count.",
+      "lack": "clearance at full tilt with the electrode holder installed",
+      "specs": [
+        [
+          "Three-axis vertical machining",
+          "https://www.prospectgroup.com/services/parts-machining/"
+        ],
+        [
+          "20-ton crane",
+          "https://www.prospectgroup.com/about/"
+        ]
+      ]
+    },
+    {
+      "name": "Metalex",
+      "city": "Blue Ash",
+      "fit": "large rotating components",
+      "request": "Request the usable swing with the fixture installed. A diameter that clears the enclosure can still leave too little room for the spindle at full tilt.",
+      "features": [
+        "5-Axis",
+        "Grinding"
+      ],
+      "links": [
+        "https://metalexmfg.com/",
+        "https://metalexmfg.com/"
+      ],
+      "scale": "415,000 sq ft",
+      "work": "Aerospace",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-1-19-0.jpg",
+          "caption": "A cutter approaches a stepped circular workpiece",
+          "source": "https://metalexmfg.com/services/large-machining",
+          "kind": "in-use",
+          "width": 1280,
+          "height": 853
+        },
+        {
+          "file": "sl-1-19-3.jpg",
+          "caption": "A grinding wheel meets the workpiece",
+          "source": "https://metalexmfg.com/services/large-machining",
+          "kind": "in-use",
+          "width": 1280,
+          "height": 960
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-metalexmfg.md",
+      "lack": "the allowable rotating load at your offset",
+      "specs": [
+        [
+          "Turning",
+          "https://metalexmfg.com/"
+        ],
+        [
+          "200-ton table",
+          "https://metalexmfg.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Mainstream",
+      "city": "Loveland",
+      "fit": "small turned parts with milled features",
+      "request": "Separate the waterjet blank from the finish cut. Which surfaces will the shop machine again after profiling, and how much stock will it leave along each edge?",
+      "features": [
+        "5-Axis CNC Machining",
+        "Swiss turning"
+      ],
+      "links": [
+        "https://www.mainstreamwaterjet.com/",
+        "https://www.mainstreamwaterjet.com/"
+      ],
+      "scale": "35 years",
+      "work": "Aerospace",
+      "standards": [
+        "ITAR registration",
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-1-10-8.jpg",
+          "caption": "The waterjet cuts stock under a spray of water",
+          "source": "https://www.mainstreamwaterjet.com/quality-approvals-certifications/",
+          "kind": "source",
+          "width": 1280,
+          "height": 854
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-mainstreamwaterjet.md",
+      "lack": "a finished bore limit after the waterjet cut",
+      "specs": [
+        [
+          "Milling",
+          "https://www.mainstreamwaterjet.com/"
+        ],
+        [
+          "Waterjet ±0.001 in",
+          "https://www.mainstreamwaterjet.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Ewart-Ohlson",
+      "city": "Cuyahoga Falls",
+      "fit": "boring tough alloy components",
+      "request": "Specify bore depth as well as diameter. Ask for the longest unsupported reach on a comparable alloy and how taper was checked at the far end.",
+      "features": [
+        "Boring",
+        "CNC Turning"
+      ],
+      "links": [
+        "https://www.ewart-ohlson.com/",
+        "https://www.ewart-ohlson.com/"
+      ],
+      "scale": "founded in 1942",
+      "work": "Aviation",
+      "standards": [
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-ewart-ohlson.md",
+      "lack": "the supported length at the required bore finish",
+      "specs": [
+        [
+          "titanium",
+          "https://www.ewart-ohlson.com/"
+        ],
+        [
+          "CMM",
+          "https://www.ewart-ohlson.com/our-equipment/"
+        ]
+      ]
+    },
+    {
+      "name": "Lange Grinding and Machining",
+      "city": "Streetsboro",
+      "fit": "ground machine bases",
+      "request": "Give the weight of the rough blank and the lifting points. Ask how the plate will be supported when checking flatness across its entire length.",
+      "features": [
+        "surface grinding",
+        "CNC Machining"
+      ],
+      "links": [
+        "https://langegrinding.com/?utm_source=google%20my%20business&utm_medium=organic&utm_campaign=gmb%20website",
+        "https://langegrinding.com/?utm_source=google%20my%20business&utm_medium=organic&utm_campaign=gmb%20website"
+      ],
+      "scale": "Since 1989",
+      "work": "Automotive",
+      "standards": [],
+      "tolerance": "0.0005 in, surface grinding",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-1-14-6.jpg",
+          "caption": "A long machine bed supports the work along its length",
+          "source": "https://langegrinding.com/equipment/",
+          "kind": "source",
+          "width": 825,
+          "height": 350
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-langegrinding.md",
+      "lack": "a free-state flatness map for your base",
+      "specs": [
+        [
+          "Boring",
+          "https://langegrinding.com/?utm_source=google%20my%20business&utm_medium=organic&utm_campaign=gmb%20website"
+        ],
+        [
+          "350-ton straightening press",
+          "https://langegrinding.com/?utm_source=google%20my%20business&utm_medium=organic&utm_campaign=gmb%20website"
+        ]
+      ]
+    },
+    {
+      "name": "H & H Machine Shop of Akron",
+      "city": "Akron",
+      "fit": "turned parts with angled holes",
+      "request": "Specify the angular relationship to the nearest keyway. Ask whether that feature will already exist when the operator clocks the part into the fixture.",
+      "features": [
+        "5 axis",
+        "CNC Lathes"
+      ],
+      "links": [
+        "https://www.hhmachine.com/",
+        "https://www.hhmachine.com/services"
+      ],
+      "scale": "53,000 sq ft",
+      "work": "Medical",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-hhmachine.md",
+      "lack": "a probe access plan for intersecting holes",
+      "specs": [
+        [
+          "49 × 34 × 31 in work area",
+          "https://www.hhmachine.com/services"
+        ],
+        [
+          "CMM",
+          "https://www.hhmachine.com/services"
+        ]
+      ]
+    },
+    {
+      "name": "Meta Manufacturing",
+      "city": "Cincinnati",
+      "fit": "repeat lots with inspection records",
+      "request": "Ask for a sample coordinate report with the drawing revision, units and datum alignment visible. Check whether repeat orders will use the same measurement program.",
+      "features": [
+        "Makino",
+        "CMM"
+      ],
+      "links": [
+        "https://www.metamfg.com/capabilities",
+        "https://www.metamfg.com/"
+      ],
+      "scale": "founded in 1988",
+      "work": "Agriculture",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-metamfg.md",
+      "lack": "a sample inspection report tied to the fixture datums",
+      "specs": [
+        [
+          "Horizontal machining 49 × 43 in",
+          "https://www.metamfg.com/capabilities"
+        ],
+        [
+          "Vertical machining 67 × 39 in",
+          "https://www.metamfg.com/capabilities"
+        ]
+      ]
+    },
+    {
+      "name": "SRPM",
+      "city": "Solon",
+      "fit": "parts with bores on several faces",
+      "request": "Identify the face that locates the part during assembly. Ask how the operator will transfer that reference between the lathe and the horizontal mill.",
+      "features": [
+        "Horizontal Machining Centers",
+        "Turning"
+      ],
+      "links": [
+        "https://srpm.com/",
+        "https://srpm.com/"
+      ],
+      "scale": "founded in 1985",
+      "work": "Medical",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-srpm.md",
+      "lack": "a positional tolerance between bores cut from opposite sides",
+      "specs": [
+        [
+          "stainless steel",
+          "https://srpm.com/"
+        ],
+        [
+          "titanium",
+          "https://srpm.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Boyce Machine",
+      "city": "Kent",
+      "fit": "turned blanks needing mill work",
+      "request": "Determine which holes can be machined before the part comes off the lathe. A separate fixture changes the cost of the first ten pieces considerably.",
+      "features": [
+        "CNC Milling",
+        "CNC Lathes"
+      ],
+      "links": [
+        "https://boycemachine.com/",
+        "https://boycemachine.com/"
+      ],
+      "scale": "Established in 1988",
+      "work": "CAGE 0C8Q7 identifies the company, without establishing contract history",
+      "standards": [
+        "ITAR registration"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-boycemachine.md",
+      "lack": "a runout reading after transfer from lathe to mill",
+      "specs": [
+        [
+          "17-4 stainless",
+          "https://boycemachine.com/capabilities/"
+        ],
+        [
+          "7075 aluminum",
+          "https://boycemachine.com/capabilities/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "OGS Industries has two separate Akron credentials. The stamping job still hinges on whether the die leaves enough stock to machine a sealing face. Prospect makes a stronger first call for a cavity that needs an electrode.",
+  "buyer_note": "For a plate, ask for a price through final grinding. A blank priced by weight and a finished part priced by drawing leave very different work on your floor.",
+  "others": "Boyce Machine rounds out the ranked shops. For the other Ohio candidates we could document fewer than four relevant capabilities or could not establish the production route.",
+  "cost_note": "At 80 plates the first offer totals USD 4,880 and the second USD 5,200. A separate trip to the grinder costing more than USD 320 would erase the first offer’s advantage if the second already includes that trip.",
+  "guide_title": "How do you catch a plate that moves after unclamping?",
+  "guide": [
+    "Start with the way the part sits in service. A plate bolted down around the perimeter can pass a check on the machine and rock on a bench. Tell the shop which condition controls acceptance. Send a sketch of the supports and the bolt sequence with the drawing.",
+    "On the first blank, record the face before the pockets are roughed. Measure it again after roughing and release the clamps before taking the third reading. Keep the readings together. If the face moves at release, a tighter tolerance on the cutter will do little to solve the problem.",
+    "Ask for a plan for the second side. One shop may leave equal stock on both faces and come back for a light cut. Another may propose a grind after the last heavy operation. Compare the number of trips between machines and who pays for a replacement blank if the last operation fails."
+  ]
+}

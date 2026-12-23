@@ -1,0 +1,473 @@
+{
+  "id": "SL-006",
+  "url": "https://suppliers.rankcitations.com/ems-companies-india/",
+  "title": "Top 10 EMS suppliers in India (2027)",
+  "place": "India",
+  "process": "EMS",
+  "takeaways": [
+    "Follow a board through testing",
+    "Separate placement from functional test",
+    "Check component ownership first"
+  ],
+  "scenario": [
+    "A team comparing electronics manufacturing companies in India has one working board and three firmware variants. The first factory quotes placement per component. The second includes programming and a powered test. A third wants to buy the complete bill of materials. Before comparing totals, decide which party owns inventory and what evidence must travel with every shipped serial number.",
+    "For electronics manufacturing services in India, a useful pilot is a deliberately mixed lot. Include a known good board, a sample with a documented fault and at least one of each firmware variant. Ask Cyient DLM how inspection survives coating. Compare Digital Circuits for a board with a harness and VVDN when the product also needs a molded shell. Each choice changes the test fixture and the handoff to final assembly."
+  ],
+  "example": {
+    "item": "assembled board",
+    "currency": "INR",
+    "quantity": 250,
+    "setup_a": 225000,
+    "unit_a": 760,
+    "setup_b": 50000,
+    "unit_b": 1500
+  },
+  "faq": [
+    [
+      "What is the difference between PCB assembly and a box build?",
+      "PCB assembly normally ends with a populated board at the agreed inspection stage. A box build can extend through cabling, mechanical assembly, programming and packing. Enumerate the steps in the order because the phrase alone leaves room for different interpretations."
+    ],
+    [
+      "How should I compare EMS companies in India for a short run?",
+      "Start with component availability. Ask which parts are in stock, which can be bought in small lots and which require a full reel. Separate the amount consumed from the value of material left with the assembler after delivery."
+    ],
+    [
+      "Can inspection replace a powered test?",
+      "A placement image can show orientation and visible solder features. A powered test can answer a different question, such as whether a sensor reports the correct value under load. State which failures the customer needs caught and map each one to a check."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "ems companies in india",
+    "volume": 600,
+    "kd": 0,
+    "country": "in",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 2,
+        "url": "https://syrmasgs.com/top-ems/",
+        "dr": 40,
+        "misses": "Supplier list lacks our scored inspection and transfer comparison"
+      },
+      {
+        "pos": 3,
+        "url": "https://www.linkedin.com/posts/kompassindia_kompass-b2bdirectory-businessdirectory-activity-7468515122618036224-k4gG",
+        "dr": 99,
+        "misses": "Social post lacks a comparable board cost calculation"
+      },
+      {
+        "pos": 5,
+        "url": "https://www.screener.in/market/IN02/IN0202/IN020201/IN020201003/",
+        "dr": 72,
+        "misses": "Financial screen omits assembly acceptance tests"
+      }
+    ],
+    "ours_better": [
+      "Follow a board through testing",
+      "Comparable cost for a assembled board at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "SMILE Electronics",
+      "city": "India",
+      "fit": "inspection before protective coating",
+      "request": "Mark the devices that need a retained image. Set an acceptance example for voids and agree on a review path before the line starts.",
+      "features": [
+        "X-ray",
+        "Conformal Coating"
+      ],
+      "links": [
+        "https://www.smileelectronics.com/services/pcb-assembly.html",
+        "https://www.smileelectronics.com/"
+      ],
+      "scale": "50,000 sq ft",
+      "work": "Aerospace",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-smileelectronics.md",
+      "lack": "a masking diagram for test points under the coating",
+      "specs": [
+        [
+          "Potting",
+          "https://www.smileelectronics.com/"
+        ],
+        [
+          "Three-ton press fit machine",
+          "https://www.smileelectronics.com/services/pcb-assembly.html"
+        ]
+      ]
+    },
+    {
+      "name": "Cyient DLM",
+      "city": "India",
+      "fit": "coated boards with inspection records",
+      "request": "Identify the last inspection before coating. Ask for a sample record tying an optical image to a board serial number and the program revision.",
+      "features": [
+        "conformal coating",
+        "Automated Optical Inspection"
+      ],
+      "links": [
+        "https://www.cyientdlm.com/",
+        "https://www.cyientdlm.com/capabilities/electronics-manufacturing-services"
+      ],
+      "scale": "350,000 sq ft",
+      "work": "Aerospace",
+      "standards": [
+        "AS9100",
+        "Nadcap"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-cyientdlm.md",
+      "detail": "Cyient DLM describes a potting section for a project that included conformal coating. For your prototype, photograph the board before anything obscures the connections. Compare that image with the electrical test record when deciding which failures are still repairable.",
+      "lack": "the rework cutoff after the potting compound is mixed",
+      "specs": [
+        [
+          "potting",
+          "https://www.cyientdlm.com/"
+        ],
+        [
+          "in-circuit test",
+          "https://www.cyientdlm.com/capabilities/electronics-manufacturing-services"
+        ]
+      ]
+    },
+    {
+      "name": "Digital Circuits",
+      "city": "India",
+      "fit": "rail electronics with harnesses",
+      "request": "Match the cable schedule to the terminal markings on the board. Specify whether continuity testing includes a check at the final system connector.",
+      "features": [
+        "PCB assembly",
+        "wire harness"
+      ],
+      "links": [
+        "https://www.digitalcircuits.in/electronics-contract-manufacturing-india",
+        "https://www.digitalcircuits.in/electronics-contract-manufacturing-india"
+      ],
+      "scale": "3 plants in India",
+      "work": "Railway",
+      "standards": [
+        "IATF 16949",
+        "ISO 13485"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-digitalcircuits.md",
+      "lack": "a serial number link between each harness and its tested board",
+      "specs": [
+        [
+          "SMT",
+          "https://www.digitalcircuits.in/electronics-contract-manufacturing-india"
+        ],
+        [
+          "functional testing",
+          "https://www.digitalcircuits.in/electronics-contract-manufacturing-india"
+        ]
+      ]
+    },
+    {
+      "name": "VVDN Technologies",
+      "city": "India",
+      "fit": "electronics with custom housings",
+      "request": "Decide when to release steel for the enclosure. A connector move after the tool order could affect both the board and the plastic opening.",
+      "features": [
+        "PCB Assembly",
+        "Injection Molding"
+      ],
+      "links": [
+        "https://www.vvdntech.com/",
+        "https://www.vvdntech.com/"
+      ],
+      "scale": "9 manufacturing plants",
+      "work": "Automotive",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-vvdntech.md",
+      "lack": "a revision record pairing enclosure tooling with the board build",
+      "specs": [
+        [
+          "die casting",
+          "https://www.vvdntech.com/"
+        ],
+        [
+          "AOI",
+          "https://www.vvdntech.com/manufacturing/pcb-assembly"
+        ]
+      ]
+    },
+    {
+      "name": "Syrma SGS",
+      "city": "India",
+      "fit": "communications equipment integration",
+      "request": "Check which antenna, enclosure and board revisions were tested together. Include any regional variants so the final label matches the programmed configuration.",
+      "features": [
+        "SMT",
+        "Box Build"
+      ],
+      "links": [
+        "https://syrmasgs.com/",
+        "https://syrmasgs.com/"
+      ],
+      "scale": "9,000 employees",
+      "work": "Telecom",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-syrmasgs.md",
+      "lack": "a fixture schedule for testing all firmware variants",
+      "specs": [
+        [
+          "Boards up to 534 × 610 mm",
+          "https://syrmasgs.com/industrial/"
+        ],
+        [
+          "Placement accuracy ±25 microns at three sigma",
+          "https://syrmasgs.com/industrial/"
+        ]
+      ]
+    },
+    {
+      "name": "Kaynes Technology",
+      "city": "Mysore",
+      "fit": "a wired box build",
+      "request": "Identify the site assigned to the product and its available line hours. Request the serial number format and a sample final inspection record before a transfer.",
+      "features": [
+        "Box Build",
+        "wire harnesses"
+      ],
+      "links": [
+        "https://www.kaynestechnology.co.in/",
+        "https://www.kaynestechnology.co.in/"
+      ],
+      "scale": "600 million SMT components per annum",
+      "work": "Automotive",
+      "standards": [
+        "Nadcap"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-extra-460.jpg",
+          "source": "https://www.kaynestechnology.co.in/",
+          "caption": "Kaynes shows enclosed production equipment between marked floor aisles",
+          "width": 1250,
+          "height": 835,
+          "kind": "source"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-kaynestechnology.md",
+      "lack": "the test station cycle time behind the placement capacity",
+      "specs": [
+        [
+          "Firmware flashing fixtures",
+          "https://www.kaynestechnology.co.in/"
+        ],
+        [
+          "SMT placement",
+          "https://www.kaynestechnology.co.in/"
+        ]
+      ]
+    },
+    {
+      "name": "Mefron Technologies",
+      "city": "India",
+      "fit": "mixed boards with wiring",
+      "request": "Ask for a split between stock components and parts that need purchasing. Have the supplier identify the longest purchase lead before comparing the assembly dates.",
+      "features": [
+        "Through-Hole",
+        "Wire Harness"
+      ],
+      "links": [
+        "https://www.mefron.com/",
+        "https://www.mefron.com/"
+      ],
+      "scale": "25,000+ sq ft",
+      "work": "Automotive",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "Small orders with stock 1 to 3 days",
+      "images": [
+        {
+          "file": "sl-r2-6-1-0.jpg",
+          "caption": "Operators work at facing benches along an assembly aisle",
+          "source": "https://www.mefron.com/services/pcb-assembly",
+          "kind": "in-use",
+          "width": 1300,
+          "height": 600
+        },
+        {
+          "file": "sl-r2-6-1-9.jpg",
+          "caption": "Operators assemble wiring below illustrated work instructions",
+          "source": "https://www.mefron.com/services/pcb-assembly",
+          "kind": "in-use",
+          "width": 1400,
+          "height": 1050
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-mefron.md",
+      "lack": "a material reservation date for the short delivery window",
+      "specs": [
+        [
+          "AOI",
+          "https://www.mefron.com/"
+        ],
+        [
+          "X-ray",
+          "https://www.mefron.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Avalon Technologies",
+      "city": "India",
+      "fit": "tested equipment in sheet metal",
+      "request": "Ask how the fixture connects after the enclosure closes. If a service port disappears behind the cover, plan a second test before packing.",
+      "features": [
+        "Sheet Metal",
+        "functional testing"
+      ],
+      "links": [
+        "https://www.avalontec.com/",
+        "https://www.avalontec.com/"
+      ],
+      "scale": "Established in 1999",
+      "work": "Railways",
+      "standards": [
+        "IATF 16949",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-extra-552.jpg",
+          "source": "https://www.avalontec.com/",
+          "caption": "An Avalon technician works on a populated equipment rack",
+          "width": 1250,
+          "height": 703,
+          "kind": "in-use"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-avalontec.md",
+      "lack": "the cost of retesting after a sheet metal change",
+      "specs": [
+        [
+          "SMT",
+          "https://www.avalontec.com/"
+        ],
+        [
+          "wire harness",
+          "https://www.avalontec.com/"
+        ]
+      ]
+    },
+    {
+      "name": "DCX Systems",
+      "city": "India",
+      "fit": "controlled assembly environments",
+      "request": "Ask for the sequence of operations that stays in the controlled room. Identify packaging and transit conditions for anything that leaves it between operations.",
+      "features": [
+        "cleanroom",
+        "Electro-Mechanical Assembly"
+      ],
+      "links": [
+        "https://dcxindia.com/electronics-manufacturing/",
+        "https://dcxindia.com/electronics-manufacturing/"
+      ],
+      "scale": "Established in 2011",
+      "work": "Defence",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-dcxindia.md",
+      "lack": "a contamination limit for the proposed assembly area",
+      "specs": [
+        [
+          "conformal coating",
+          "https://dcxindia.com/electronics-manufacturing/"
+        ],
+        [
+          "X-ray",
+          "https://dcxindia.com/electronics-manufacturing/"
+        ]
+      ]
+    },
+    {
+      "name": "Pulraj Electronics",
+      "city": "India",
+      "fit": "surface mount process reviews",
+      "request": "Request the reflow profile for a comparable board thickness. Establish how the team qualifies a change to paste, stencil or component finish.",
+      "features": [
+        "reflow",
+        "AOI"
+      ],
+      "links": [
+        "https://www.pulraj.com/contract-manufacturing-services-and-complete-turnkey-solutions.php",
+        "https://www.pulraj.com/contract-manufacturing-services-and-complete-turnkey-solutions.php"
+      ],
+      "scale": "Founded in 1994",
+      "work": "Medical",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-6-2-4.jpg",
+          "caption": "Enclosed machines line the production aisle",
+          "source": "https://www.pulraj.com/about-us",
+          "kind": "source",
+          "width": 1000,
+          "height": 667
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-pulraj.md",
+      "lack": "a thermal profile for the largest connector on your board",
+      "specs": [
+        [
+          "SMT",
+          "https://www.pulraj.com/contract-manufacturing-services-and-complete-turnkey-solutions.php"
+        ],
+        [
+          "through-hole",
+          "https://www.pulraj.com/contract-manufacturing-services-and-complete-turnkey-solutions.php"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "SMILE Electronics has dated evidence for its automotive quality system. For a coated prototype, Cyient DLM’s published process description may carry more practical weight. Ask to see a failed board before and after coating.",
+  "buyer_note": "Price programming and functional test by accepted board. Component placement alone tells you little about the labor needed to diagnose a failed unit.",
+  "others": "Pulraj Electronics completes the ranked group. The other Indian candidates below had fewer documented production steps or insufficient detail about the proposed manufacturing operation.",
+  "cost_note": "At 250 boards A costs INR 10,000 less. That leaves INR 40 per board for any extra programming charge before the offers meet. Ask whether the test time includes a second attempt after a firmware update.",
+  "guide_title": "Can you trace a failure back to one reel?",
+  "guide": [
+    "Choose one part fitted to every variant and mark a change of reel halfway through the pilot. Ask the manufacturer to retrieve the serial numbers on either side of that change. If the only record is the date of assembly, an investigation could involve the entire day’s production.",
+    "Load the same board with each firmware version in turn. Note which test should behave differently and record its measured result. An identical green light for every version gives little confidence that the tester can detect an incorrect file. Repeat the test with a known fault and keep the failure log.",
+    "Count the unused components when the pilot ends. Separate unopened reels from cut tape and parts that have already been issued to the line. Put a name beside each balance. Before authorizing the next release, reconcile the stock report with the quantity the purchasing team expects to buy."
+  ]
+}

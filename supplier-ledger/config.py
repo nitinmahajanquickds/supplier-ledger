@@ -4,6 +4,8 @@ import re
 BRAND = "Supplier Ledger"
 TAGLINE = "Verified US manufacturing suppliers, with a source and a date on every fact."
 SITE_URL = "https://suppliers.rankcitations.com"
+# IndexNow key (public by design: it is served at /<key>.txt). Separate from b2bleadsfromai.com's key.
+INDEXNOW_KEY = "6d384f10ec5dc1205fcd3605fff6ed7e"
 PUBLISHER = "RankCitations"
 CONTACT_EMAIL = "hello@rankcitations.com"
 CTA_URL = "https://b2bleadsfromai.com/scan"

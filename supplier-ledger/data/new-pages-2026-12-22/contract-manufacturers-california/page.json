@@ -1,0 +1,477 @@
+{
+  "id": "SL-004",
+  "url": "https://suppliers.rankcitations.com/contract-manufacturers-california/",
+  "title": "Top 10 contract manufacturing suppliers in California (2027)",
+  "place": "California",
+  "process": "contract manufacturing",
+  "takeaways": [
+    "Find the owner of final test",
+    "Freeze firmware before the pilot",
+    "Name the actual production site"
+  ],
+  "scenario": [
+    "A California hardware team has a working bench sample and a promise to ship fifty demonstration units. The drawing package contains a board, a harness and a plastic cover. On the bench, the engineer programs the board by hand and adjusts a connector with the cover off. Neither step appears in the manufacturing file. A quote based on component placement alone misses the work that makes the unit usable.",
+    "Start the review at the shipping carton and work backward. If the buyer expects a powered unit with a serial label, Laritech has a useful combination of assembly and test evidence. If the order stops at populated boards with coating, Mer-Mar merits a separate quote. When the problem is a cable snag inside the housing, bring T&T into the comparison with a routing drawing and one assembled sample."
+  ],
+  "example": {
+    "item": "controller",
+    "currency": "USD",
+    "quantity": 150,
+    "setup_a": 3600,
+    "unit_a": 92,
+    "setup_b": 900,
+    "unit_b": 112
+  },
+  "faq": [
+    [
+      "Can one contractor own both the board and the housing?",
+      "BAE lists both board assembly and CNC work. Ask who controls the interface drawing and who signs the fit check. Include tolerances on standoffs and connector openings so a change on one side triggers a review of the other."
+    ],
+    [
+      "What should I ask before shipping a kit?",
+      "Get a written count of reels, cut tape and loose parts by manufacturer number. Identify moisture-sensitive parts, substitution permissions and how unused inventory comes back. Agree on the minimum overage and who buys shortages discovered at receiving."
+    ],
+    [
+      "How do I compare a pilot with a production quote?",
+      "Keep the engineering build, fixture, first article and volume labor separate. If a pilot technician debugs each unit manually, ask what test time and labor rate the estimator assumed after that step becomes automated."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "contract manufacturing california",
+    "volume": 100,
+    "kd": 0,
+    "country": "us",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 1,
+        "url": "https://calicm.com/",
+        "dr": 8,
+        "misses": "Single contractor rather than a cross-plant test handoff"
+      },
+      {
+        "pos": 3,
+        "url": "https://contractmanufacturingcompanies.com/category/california/",
+        "dr": 72,
+        "misses": "Directory lacks a shared board and enclosure pilot calculation"
+      },
+      {
+        "pos": 4,
+        "url": "https://www.ksplastic.com/service/contract-manufacturing/",
+        "dr": 31,
+        "misses": "Molding page does not compare electronics testing responsibilities"
+      }
+    ],
+    "ours_better": [
+      "Find the owner of final test",
+      "Comparable cost for a controller at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "A&M Electronics",
+      "city": "Santa Clarita",
+      "fit": "wired electronic enclosures",
+      "request": "Show every cable exit on the enclosure drawing. Ask how the final tester will detect swapped connectors when two plugs have the same shell.",
+      "features": [
+        "Wire Harnesses",
+        "box build"
+      ],
+      "links": [
+        "https://www.aandmelectronics.com/",
+        "https://www.aandmelectronics.com/"
+      ],
+      "scale": "since 1977",
+      "work": "Military",
+      "standards": [
+        "ITAR registration"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-aandmelectronics.md",
+      "lack": "evidence of Nadcap renewal after the document expired in May 2026",
+      "specs": [
+        [
+          "SMT",
+          "https://www.aandmelectronics.com/"
+        ],
+        [
+          "X-ray",
+          "https://www.aandmelectronics.com/equipment/"
+        ]
+      ]
+    },
+    {
+      "name": "Laritech",
+      "city": "Moorpark",
+      "fit": "pilot builds with a functional test",
+      "request": "Freeze the test software revision with the bill of materials. If the pilot reveals a firmware issue, agree how the team will segregate boards pending rework.",
+      "features": [
+        "SMT",
+        "functional testing"
+      ],
+      "links": [
+        "https://www.laritech.com/facilities",
+        "https://www.laritech.com/facilities"
+      ],
+      "scale": "77,000 sq ft",
+      "work": "Robotics",
+      "standards": [
+        "ITAR registration",
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "Pilot runs 3 to 5 days, production within 2 weeks",
+      "images": [
+        {
+          "file": "sl-4-2-4.jpg",
+          "caption": "An aisle separates the enclosed machines on Laritech’s production line",
+          "source": "https://www.laritech.com/manufacturing",
+          "kind": "source",
+          "width": 1280,
+          "height": 854
+        },
+        {
+          "file": "sl-r2-172.jpg",
+          "caption": "Operators work along a row of benches with overhead services",
+          "source": "https://www.laritech.com/",
+          "kind": "in-use",
+          "width": 1250,
+          "height": 834
+        },
+        {
+          "file": "sl-r2-174.jpg",
+          "caption": "An operator uses a monitor beside enclosed production equipment",
+          "source": "https://www.laritech.com/",
+          "kind": "in-use",
+          "width": 1250,
+          "height": 834
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-laritech.md",
+      "detail": "Laritech puts pilot runs at three to five days. If your engineering team needs the boards powered, programmed and enclosed by Friday, get a written list of exactly which steps fit inside that window.",
+      "lack": "a test duration for a fully enclosed controller",
+      "specs": [
+        [
+          "X-ray",
+          "https://www.laritech.com/"
+        ],
+        [
+          "AOI",
+          "https://www.laritech.com/manufacturing"
+        ]
+      ]
+    },
+    {
+      "name": "InSight Manufacturing Services",
+      "city": "Murphys",
+      "fit": "mechanical subassemblies",
+      "request": "Agree on the point where a machined part becomes an accepted assembly. Include torque records and serial numbers if they belong in the shipment file.",
+      "features": [
+        "CNC Milling",
+        "Electro-Mechanical Assembly"
+      ],
+      "links": [
+        "https://insightmanufacturing.com/",
+        "https://insightmanufacturing.com/capabilities/"
+      ],
+      "scale": "30,000 sq ft",
+      "work": "Medical",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-insightmanufacturing.md",
+      "lack": "a datum transfer plan between machining and final assembly",
+      "specs": [
+        [
+          "Turning",
+          "https://insightmanufacturing.com/"
+        ],
+        [
+          "44 × 64 in inspection plate",
+          "https://insightmanufacturing.com/quality/"
+        ]
+      ]
+    },
+    {
+      "name": "Mer-Mar Electronics",
+      "city": "Hesperia",
+      "fit": "coated mixed technology boards",
+      "request": "Mark the keep-out areas around connectors and test pads. Decide whether the test team signs off before coating and who inspects for material under the masks.",
+      "features": [
+        "SMT",
+        "Conformal Coating"
+      ],
+      "links": [
+        "https://mermarinc.com/",
+        "https://mermarinc.com/"
+      ],
+      "scale": "40 Years",
+      "work": "Medical",
+      "standards": [
+        "ITAR registration",
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "PCB prototypes from 24 hours, standard 2 to 3 business days depending on materials and complexity",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-mermarinc.md",
+      "lack": "a cure time for the specified coating thickness",
+      "specs": [
+        [
+          "Through-hole assembly",
+          "https://mermarinc.com/"
+        ],
+        [
+          "Boards up to 15 × 20 in",
+          "https://mermarinc.com/through-hole-pcb-assembly-services/"
+        ]
+      ]
+    },
+    {
+      "name": "Alcove Electronic Services",
+      "city": "Westlake Village",
+      "fit": "boards with hidden solder joints",
+      "request": "Ask which packages get an X-ray image and what triggers review. Set the retention period if a customer may request evidence after shipment.",
+      "features": [
+        "Automated Optical Inspection",
+        "X-Ray"
+      ],
+      "links": [
+        "https://www.alcoveelectronics.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6131119526616879603",
+        "https://www.alcoveelectronics.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6131119526616879603"
+      ],
+      "scale": "30 years",
+      "work": "Aerospace",
+      "standards": [
+        "ITAR registration",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-alcoveelectronics.md",
+      "lack": "a void acceptance limit under the largest package",
+      "specs": [
+        [
+          "conformal coating",
+          "https://www.alcoveelectronics.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=6131119526616879603"
+        ],
+        [
+          "in-circuit testing",
+          "https://www.alcoveelectronics.com/testing-services"
+        ]
+      ]
+    },
+    {
+      "name": "T&T Quality Electronics",
+      "city": "Garden Grove",
+      "fit": "assemblies with internal cabling",
+      "request": "Ask for a photograph of the first routed harness before the lid goes on. Check bend radius and clearance to fan blades with the cover installed.",
+      "features": [
+        "Box Build",
+        "Cable Assembly"
+      ],
+      "links": [
+        "https://ttquality.com/",
+        "https://ttquality.com/"
+      ],
+      "scale": "15,000 square foot",
+      "work": "Telecom",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-4-26-7.jpg",
+          "caption": "Cables emerge from a row of assembled fan housings",
+          "source": "https://ttquality.com/services.html",
+          "kind": "source",
+          "width": 1280,
+          "height": 824
+        },
+        {
+          "file": "sl-4-26-6.jpg",
+          "caption": "A connector sits between populated areas of the board",
+          "source": "https://ttquality.com/services.html",
+          "kind": "source",
+          "width": 831,
+          "height": 800
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-ttquality.md",
+      "lack": "a pin-by-pin test record after the enclosure closes",
+      "specs": [
+        [
+          "Boards up to 20 × 18 in",
+          "https://ttquality.com/services.html"
+        ],
+        [
+          "PCB assembly",
+          "https://ttquality.com/"
+        ]
+      ]
+    },
+    {
+      "name": "KS Manufacturing",
+      "city": "San Leandro",
+      "fit": "molded housings and assembly",
+      "request": "Name the required plant on the request. Separate mold construction from molding and assembly so the estimate identifies exactly where each step will occur.",
+      "features": [
+        "Injection Molding",
+        "assembly"
+      ],
+      "links": [
+        "https://www.ksplastic.com/",
+        "https://www.ksplastic.com/service/contract-manufacturing/"
+      ],
+      "scale": "50 years",
+      "work": "Medical",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-ksplastic.md",
+      "lack": "a weld strength test for the proposed resin and wall thickness",
+      "specs": [
+        [
+          "ultrasonic welding",
+          "https://www.ksplastic.com/service/contract-manufacturing/"
+        ],
+        [
+          "pad printing",
+          "https://www.ksplastic.com/service/contract-manufacturing/"
+        ]
+      ]
+    },
+    {
+      "name": "Technotronix",
+      "city": "Anaheim",
+      "fit": "mixed component boards",
+      "request": "Get a list of missing parts before starting the clock. Ask whether the stated turn ends at placement, final inspection or dispatch of tested assemblies.",
+      "features": [
+        "SMT",
+        "Through Hole"
+      ],
+      "links": [
+        "https://www.technotronix.us/",
+        "https://www.technotronix.us/"
+      ],
+      "scale": "45 years",
+      "work": "Telecommunications",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "Standard 2 to 3 business days, material dependent",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-technotronix.md",
+      "lack": "a parts shortage allowance in the turnaround estimate",
+      "specs": [
+        [
+          "in-circuit testing",
+          "https://www.technotronix.us/electronics-contract-manufacturer.html"
+        ],
+        [
+          "functional testing",
+          "https://www.technotronix.us/"
+        ]
+      ]
+    },
+    {
+      "name": "H&H Machining Center",
+      "city": "Valencia",
+      "fit": "machined aerospace bushings",
+      "request": "Specify the interference fit and the bore after installation. Ask whether the quoted inspection occurs before or after the bushing enters its housing.",
+      "features": [
+        "CNC Machining",
+        "Bushings"
+      ],
+      "links": [
+        "https://www.hhmachining.com/",
+        "https://www.hhmachining.com/"
+      ],
+      "scale": "40 Years",
+      "work": "Aerospace",
+      "standards": [
+        "ITAR registration",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-hhmachining.md",
+      "lack": "a bore measurement after the bushing is pressed into its housing",
+      "specs": [
+        [
+          "Inconel 718",
+          "https://www.hhmachining.com/"
+        ],
+        [
+          "±0.0002 in on exotic alloys",
+          "https://www.hhmachining.com/"
+        ]
+      ]
+    },
+    {
+      "name": "BAE Manufacturing",
+      "city": "Fresno",
+      "fit": "board and housing prototypes",
+      "request": "List the enclosure and board as separate deliverables with a joint fit check. Check which operations happen in Fresno before relying on a local handoff.",
+      "features": [
+        "PCB assembly",
+        "CNC machining"
+      ],
+      "links": [
+        "https://baemanufacturing.com/",
+        "https://baemanufacturing.com/"
+      ],
+      "scale": "",
+      "work": "Robotics",
+      "standards": [
+        "ITAR registration"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-baemanufacturing.md",
+      "lack": "a plant capacity figure for simultaneous board and housing builds",
+      "specs": [
+        [
+          "wire harnesses",
+          "https://baemanufacturing.com/"
+        ],
+        [
+          "through-hole",
+          "https://baemanufacturing.com/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "A&M Electronics publishes a quality certificate for contract work. The separate Nadcap document has an earlier expiry. For a project requiring a particular accredited operation, request a current scope listing before placing the order.",
+  "buyer_note": "Price the working controller with firmware installed. A bare assembly price leaves the cost of connecting, programming and testing the unit unresolved.",
+  "others": "BAE Manufacturing includes both board work and machining. The additional California candidates did not establish enough documented capabilities or local manufacturing scope for this shortlist.",
+  "cost_note": "At 150 controllers A saves USD 300. A second programming fixture that costs USD 500 would reverse the choice if B already includes one. Find out whether the factory returns the fixture and source files when the program moves.",
+  "guide_title": "Can the factory ship a working controller without your engineer on site?",
+  "guide": [
+    "Give the line supervisor an unprogrammed board, the released firmware file and the work instruction. Have someone who did not write the procedure build one controller. Each time they need to call engineering, add the missing choice to the instruction. A pilot that depends on an engineer remembering a jumper position is difficult to repeat.",
+    "Leave one test point deliberately inaccessible in a sample enclosure. Ask the team to show how a returned unit will be diagnosed. They may need a service cable, a removable cover or a test before the lid closes. Agree on the point at which a unit can still be repaired economically.",
+    "At packing, scan the serial number and retrieve the test result. Check that the number on the carton belongs to the powered unit inside it. Repeat the exercise after a board swap so that the record follows the repaired assembly."
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "id": "SL-008",
+  "url": "https://suppliers.rankcitations.com/forging-companies-india/",
+  "title": "Top 10 forging suppliers in India (2027)",
+  "place": "India",
+  "process": "forging",
+  "takeaways": [
+    "Buy against the finished section",
+    "Check stock after scale removal",
+    "Track heat and die revisions"
+  ],
+  "scenario": [
+    "A buyer needs a forged shaft with two finished bearing seats. The purchasing drawing shows only the machined dimensions. One bidder prices a rough blank by weight and another includes heat treatment, straightening and turning. The second offer can look expensive until the team sees how much metal must come off the first blank and how many pieces can miss cleanup.",
+    "Put the forging sketch beside the finished drawing. Mark the parting line, draft, test coupon and the stock left on each seat. Varsha is a starting point for a closed die route with turning. Compare GNA for shaft work and Bharat Forge for ring geometry. A team shortlisting forging companies in Pune can use Walia to probe where the work moves from the forge to a machining fixture."
+  ],
+  "example": {
+    "item": "shaft",
+    "currency": "INR",
+    "quantity": 1000,
+    "setup_a": 480000,
+    "unit_a": 820,
+    "setup_b": 120000,
+    "unit_b": 1210
+  },
+  "faq": [
+    [
+      "Should aluminium die casting manufacturers in India be in this comparison?",
+      "Keep a casting proposal separate unless engineering has approved that route. Ask the designer to specify alloy, properties, section thickness and test requirements for each alternative. A similar silhouette is insufficient grounds to substitute a cast part for a forging."
+    ],
+    [
+      "How should I compare prices quoted per kilogram?",
+      "Request the charged weight, shipped weight and finished weight on the same drawing revision. Include flash, machining stock and any scrap credit explicitly. Multiply the chargeable kilograms by the material rate before adding conversion, testing and freight."
+    ],
+    [
+      "What should the first article include?",
+      "Ask for a marked drawing, heat number, treatment record and dimensions after the agreed finish step. Identify the sample location for any destructive test and include sacrificial pieces in the lot size. Agree on the evidence needed after a die repair."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "forging companies in india",
+    "volume": 80,
+    "kd": 0,
+    "country": "in",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 1,
+        "url": "https://www.screener.in/market/IN07/IN0702/IN070205/IN070205004/",
+        "dr": 72,
+        "misses": "Financial list mixes casting with forging"
+      },
+      {
+        "pos": 2,
+        "url": "https://happyforgingsltd.com/second-largest-forging-company-in-india/",
+        "dr": 31,
+        "misses": "Single manufacturer, no comparison of competing routes"
+      },
+      {
+        "pos": 4,
+        "url": "https://corporate.moglix.com/blogs/top-10-best-forging-companies-in-india-2026-latest-ranking-features-and-prices",
+        "dr": 73,
+        "misses": "Roundup lacks a common rough and finished shaft cost test"
+      }
+    ],
+    "ours_better": [
+      "Buy against the finished section",
+      "Comparable cost for a shaft at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "Bharat Forge",
+      "city": "India",
+      "fit": "large rings and open die work",
+      "request": "Provide the machined section through the ring as well as the overall diameter. Ask for the quoted rolling envelope after allowances for test material.",
+      "features": [
+        "Open Die",
+        "Ring Rolling"
+      ],
+      "links": [
+        "https://www.bharatforge.com/facilities/forging",
+        "https://www.bharatforge.com/facilities/forging"
+      ],
+      "scale": "60-year milestone",
+      "work": "Oil and Gas",
+      "standards": [
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-bharatforge.md",
+      "lack": "the usable ring diameter after test coupons are removed",
+      "specs": [
+        [
+          "Closed die forging",
+          "https://www.bharatforge.com/facilities/forging"
+        ],
+        [
+          "80 meter-ton hammer",
+          "https://www.bharatforge.com/facilities/forging"
+        ]
+      ]
+    },
+    {
+      "name": "Varsha Forgings",
+      "city": "India",
+      "fit": "machined closed die parts",
+      "request": "Name the intended plant. Ask whether the fixture locates on the raw forging or a turned face and where the operator checks for incomplete cleanup.",
+      "features": [
+        "Closed-Die",
+        "CNC turning"
+      ],
+      "links": [
+        "https://www.varshaforgings.com/",
+        "https://www.varshaforgings.com/forging-manufacturer-pune"
+      ],
+      "scale": "350 people",
+      "work": "Agriculture",
+      "standards": [
+        "IATF 16949",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-varshaforgings.md",
+      "detail": "Varsha attributes its 350 employees to the Waluj plant. Ask for a routing sheet that identifies where the steel is heated, where the forging is turned and which site owns the final dimensional report.",
+      "lack": "the bore allowance before the final cut",
+      "specs": [
+        [
+          "Heat treatment",
+          "https://www.varshaforgings.com/"
+        ],
+        [
+          "Critical bore and shaft diameters ±0.02 mm",
+          "https://www.varshaforgings.com/forging-manufacturer-pune"
+        ]
+      ]
+    },
+    {
+      "name": "Sansera Engineering",
+      "city": "India",
+      "fit": "press forgings with surface preparation",
+      "request": "Separate surface preparation from final finishing on the route sheet. Specify what the receiving inspector should see at the flash line after cleaning.",
+      "features": [
+        "Forging presses",
+        "Shot Blasting"
+      ],
+      "links": [
+        "https://sansera.in/forging",
+        "https://sansera.in/forging"
+      ],
+      "scale": "15 plants",
+      "work": "Automotive",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-sansera.md",
+      "lack": "a minimum batch per die change",
+      "specs": [
+        [
+          "Die milling",
+          "https://sansera.in/forging"
+        ],
+        [
+          "630 to 2,500 ton presses",
+          "https://sansera.in/forging"
+        ]
+      ]
+    },
+    {
+      "name": "Happy Forgings",
+      "city": "Ludhiana",
+      "fit": "forgings with inspection records",
+      "request": "Mark the surfaces requiring crack detection and the drawing datums used for dimensional inspection. Ask whether both results can be traced to the same heat.",
+      "features": [
+        "Magnetic Particle Inspection",
+        "CMM"
+      ],
+      "links": [
+        "https://happyforgingsltd.com/metallurgical-facility/",
+        "https://happyforgingsltd.com/suspension-products/"
+      ],
+      "scale": "since 1979",
+      "work": "Automotive",
+      "standards": [
+        "IATF 16949",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-646.jpg",
+          "caption": "A technician stands beside a vertical test frame in the metallurgical lab",
+          "source": "https://happyforgingsltd.com/metallurgical-facility/",
+          "kind": "in-use",
+          "width": 928,
+          "height": 620
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-happyforgingsltd.md",
+      "lack": "the inspection frequency between die changes",
+      "specs": [
+        [
+          "Heat treatment",
+          "https://happyforgingsltd.com/"
+        ],
+        [
+          "8,000 ton forging press",
+          "https://happyforgingsltd.com/about-us/"
+        ]
+      ]
+    },
+    {
+      "name": "Ramkrishna Forgings",
+      "city": "India",
+      "fit": "trailer axle programs",
+      "request": "Request the process route for the axle family and name the plant responsible for final inspection. Clarify who investigates distortion found after machining.",
+      "features": [
+        "Heat Treatment",
+        "Machining"
+      ],
+      "links": [
+        "https://ramkrishnaforgings.com/",
+        "https://ramkrishnaforgings.com/"
+      ],
+      "scale": "22 plants",
+      "work": "Automotive",
+      "standards": [
+        "IATF 16949"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-ramkrishnaforgings.md",
+      "lack": "the straightness limit after heat treatment of a long axle",
+      "specs": [
+        [
+          "tool & die manufacturing",
+          "https://ramkrishnaforgings.com/"
+        ],
+        [
+          "painting",
+          "https://ramkrishnaforgings.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Echjay Industries",
+      "city": "India",
+      "fit": "comparing hot and cold routes",
+      "request": "Give the alloy condition at the start and the final hardness range. Ask which stages require intermediate treatment and whether die replacement is in the piece price.",
+      "features": [
+        "Cold forging",
+        "Hot forging"
+      ],
+      "links": [
+        "https://www.echjayindustries.com/forging.php",
+        "https://www.echjayindustries.com/forging.php"
+      ],
+      "scale": "50+ years",
+      "work": "Automotive",
+      "standards": [
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-8-11-0.jpg",
+          "caption": "The press stands inside the forging bay",
+          "source": "https://www.echjayindustries.com/forging.php",
+          "kind": "source",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-echjayindustries.md",
+      "lack": "a weight split between flash and delivered blank",
+      "specs": [
+        [
+          "CNC turning",
+          "https://www.echjayindustries.com/other_plants.php"
+        ],
+        [
+          "induction hardening",
+          "https://www.echjayindustries.com/other_plants.php"
+        ],
+        [
+          "Forgings up to 150 kg",
+          "https://www.echjayindustries.com/forging.php"
+        ]
+      ]
+    },
+    {
+      "name": "Walia Group",
+      "city": "Pune",
+      "fit": "forged parts needing finish machining",
+      "request": "Check where the machine will grip the preform. A convenient holding boss might change blank weight enough to affect the bid at annual volume.",
+      "features": [
+        "cold forging",
+        "5-axis"
+      ],
+      "links": [
+        "https://www.waliagroup.in/forging/",
+        "https://www.waliagroup.in/machining/"
+      ],
+      "scale": "since 1979",
+      "work": "Automotive",
+      "standards": [
+        "IATF 16949",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-8-43-1.jpg",
+          "caption": "A machining line runs alongside the marked aisle",
+          "source": "https://www.waliagroup.in/machining/",
+          "kind": "in-use",
+          "width": 1280,
+          "height": 854
+        },
+        {
+          "file": "sl-8-43-3.jpg",
+          "caption": "A machined component shows a bore and raised shoulders",
+          "source": "https://www.waliagroup.in/machining/",
+          "kind": "source",
+          "width": 1200,
+          "height": 1200
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-waliagroup.md",
+      "lack": "a documented handoff from crack inspection to machining",
+      "specs": [
+        [
+          "painting booth",
+          "https://www.waliagroup.in/forging/"
+        ],
+        [
+          "crack detection machine",
+          "https://www.waliagroup.in/forging/"
+        ]
+      ]
+    },
+    {
+      "name": "JVR Forgings",
+      "city": "Ludhiana",
+      "fit": "normalized rings",
+      "request": "State the final dimensions after scale removal. Ask for the inspection stage used for roundness and whether the report covers the whole circumference.",
+      "features": [
+        "Ring Rolling",
+        "Normalizing"
+      ],
+      "links": [
+        "https://jvrforgings.in/",
+        "https://jvrforgings.in/about-us-v1/"
+      ],
+      "scale": "Founded in 1997",
+      "work": "Railway",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-jvrforgings.md",
+      "lack": "a hardness traverse at the specified ring section",
+      "specs": [
+        [
+          "annealing",
+          "https://jvrforgings.in/about-us-v1/"
+        ],
+        [
+          "CNC induction hardening",
+          "https://jvrforgings.in/about-us-v1/"
+        ]
+      ]
+    },
+    {
+      "name": "GNA Enterprises",
+      "city": "India",
+      "fit": "shaft blanks with secondary operations",
+      "request": "Supply a section through the thickest transition. Ask how the shaft is straightened and whether the spline gauge check comes before or after heat treatment.",
+      "features": [
+        "upset forging",
+        "Broaching"
+      ],
+      "links": [
+        "https://gnaent.com/facilities/",
+        "https://gnaent.com/facilities/"
+      ],
+      "scale": "since 1946",
+      "work": "Off-highway",
+      "standards": [
+        "IATF 16949"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-gnaent.md",
+      "lack": "a spline gauge report after hardening",
+      "specs": [
+        [
+          "grinding",
+          "https://gnaent.com/facilities/"
+        ],
+        [
+          "normalizing",
+          "https://gnaent.com/facilities/"
+        ]
+      ]
+    },
+    {
+      "name": "Munish Forge",
+      "city": "Ludhiana",
+      "fit": "heat treated forgings",
+      "request": "Define the sample location for hardness readings. Ask how furnace batches connect to the melt number when forgings from several heats share one load.",
+      "features": [
+        "Hot Forging",
+        "Heat Treatment"
+      ],
+      "links": [
+        "https://munishforge.com/facilities/",
+        "https://munishforge.com/facilities/"
+      ],
+      "scale": "since 1942",
+      "work": "Defence",
+      "standards": [
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-8-3-4.jpg",
+          "caption": "Glowing parts sit together on the heat treatment line",
+          "source": "https://munishforge.com/facilities/",
+          "kind": "in-use",
+          "width": 1280,
+          "height": 704
+        },
+        {
+          "file": "sl-8-3-3.jpg",
+          "caption": "Rows of finished shafts sit together on a pallet",
+          "source": "https://munishforge.com/facilities/",
+          "kind": "source",
+          "width": 1280,
+          "height": 721
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-munishforge.md",
+      "lack": "an allowance for scale loss in the billed weight",
+      "specs": [
+        [
+          "Annealing",
+          "https://munishforge.com/facilities/"
+        ],
+        [
+          "Drop hammers from 1 to 10 tons",
+          "https://munishforge.com/facilities/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Bharat Forge documents several operations across different sites. Varsha gives a useful machining figure for specific diameters. For a small finished shaft, start with the bore and shaft requirements before comparing press size.",
+  "buyer_note": "Ask for charged weight and delivered weight on the same basis. A kilogram rate that includes flash and test coupons will give a different invoice from one applied to a finished shaft.",
+  "others": "Munish Forge completes the comparison. We kept Echjay Forgings separate from ranked supplier Echjay Industries. Equipment shown by one company did not count for the other.",
+  "cost_note": "At 1,000 shafts the saving on A is INR 30,000. An extra INR 30 per accepted shaft for scale removal would absorb it. Ask for the price of the first die correction and how the supplier treats blanks rejected during proving.",
+  "guide_title": "Which weight belongs on a forged shaft order?",
+  "guide": [
+    "Weigh the starting billet, the trimmed blank and the finished shaft from the same run. Ask the forge to explain the difference at each stage. A long flash line may matter more to the invoice than a small difference in the quoted steel rate. Agree who receives credit for the recoverable scrap.",
+    "Cut a trial blank through the thickest shoulder. Lay the finished profile over the section and mark the smallest amount of stock left after heat treatment. If the profile breaks through near one side, more machining time cannot restore the missing metal. Investigate die alignment and straightening before increasing the allowance everywhere.",
+    "Record which die produced each sample and which furnace load treated it. Keep those identifiers on the inspection report through final turning. If a crack appears near the transition, the buyer can then ask for the other parts from the same heat and die combination instead of holding every shipment."
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "SL-007",
+  "url": "https://suppliers.rankcitations.com/contract-manufacturing-companies-india/",
+  "title": "Top 8 contract manufacturing suppliers in India (2027)",
+  "place": "India",
+  "process": "contract manufacturing",
+  "takeaways": [
+    "Split metalwork from system integration",
+    "Test with production connectors",
+    "Keep one revision across plants"
+  ],
+  "scenario": [
+    "A pump controller needs a machined mounting bracket, a sealed enclosure and a populated board. An early sample fits on the bench. On the first installed unit the cable hits the bracket before the connector latches. All three suppliers can show a passing inspection report. Which one has a drawing that controls the clearance between those parts?",
+    "For precision manufacturing in India, compare the route to the finished part. Send a forged bracket to Sansera or Happy Forgings for review. Ask Craftsman to price a cast housing if you plan to buy the electronics separately. For a working controller, give VVDN and Avalon the mating assembly and a real cable. Assign the installed test to one team."
+  ],
+  "example": {
+    "item": "machined mounting bracket",
+    "currency": "INR",
+    "quantity": 500,
+    "setup_a": 95000,
+    "unit_a": 320,
+    "setup_b": 23000,
+    "unit_b": 440
+  },
+  "faq": [
+    [
+      "Which contract manufacturing companies in India can handle an enclosure and electronics?",
+      "VVDN describes die casting and board assembly. Avalon lists sheet metal and PCBA. Send them the same connector location, mounting points and service access requirements. Ask whether the final price includes harness routing and a powered test inside the housing."
+    ],
+    [
+      "Is it worth tooling a bracket for 500 pieces?",
+      "Compare a machined sample against a production blank with the same finish and inspection requirements. At this volume the answer can turn on the second order. Ask for the die price, life and storage terms separately so you know what the next release will cost."
+    ],
+    [
+      "How should I approve two plants on one order?",
+      "Give the receiving plant a bracket from each cavity and a mating housing at each limit of the hole pattern. Keep a record of which pairs fit. A sample that only fits after someone files a slot needs an engineering decision before the next shipment."
+    ],
+    [
+      "How do I compare a separate housing order with a complete controller bid?",
+      "Ask both bidders to price the same number of working units delivered to the same address. In the split bid, include freight between plants and the cost of replacing rejected housings. If the assembler needs 500 good housings and you expect five rejects, price 505 pieces. Agree who pays to remove a working board from a failed enclosure."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "contract manufacturing companies in india",
+    "volume": 100,
+    "kd": 0,
+    "country": "in",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 2,
+        "url": "https://teyro.com/pharmaceutical-contract-manufacturing-india-3/",
+        "dr": 9,
+        "misses": "Pharmaceutical focus leaves precision machining outside scope"
+      },
+      {
+        "pos": 6,
+        "url": "https://pinnaclelifescience.com/pharmaceutical-contract-manufacturers-india-guide/",
+        "dr": 12,
+        "misses": "No comparison of enclosure machining and electronics assembly"
+      },
+      {
+        "pos": 7,
+        "url": "https://forum.valuepickr.com/t/contract-manufacturing-listed-companies-india/33305",
+        "dr": 36,
+        "misses": "Investor discussion lacks a site-by-site check of machining approvals"
+      }
+    ],
+    "ours_better": [
+      "Separate part orders from equipment builds",
+      "Compare costs for two bracket volumes",
+      "Identify acceptance tests at the assembly interface"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "Bharat Forge",
+      "city": "India",
+      "fit": "machined heavy components",
+      "request": "Ask for separate plant addresses on the traveler. A chemical processing approval at Mundhwa cannot tell you where the mounting holes will be bored or which team will inspect them.",
+      "features": [
+        "Machined heavy components",
+        "Closed die forging"
+      ],
+      "links": [
+        "https://www.bharatforge.com/company/about-us",
+        "https://www.bharatforge.com/facilities/forging"
+      ],
+      "scale": "60-year milestone",
+      "work": "Oil and Gas",
+      "standards": [
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-555.jpg",
+          "caption": "A heated workpiece stands between the columns of a forging press",
+          "source": "https://www.bharatforge.com/",
+          "kind": "source",
+          "width": 1250,
+          "height": 938
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-bharatforge.md",
+      "lack": "a routing sheet joining the proposed forging and machining sites",
+      "specs": [
+        [
+          "Open Die",
+          "https://www.bharatforge.com/facilities/forging"
+        ],
+        [
+          "Ring Rolling",
+          "https://www.bharatforge.com/facilities/forging"
+        ]
+      ]
+    },
+    {
+      "name": "Aequs",
+      "city": "Hattargi, Belagavi",
+      "fit": "machined aerospace brackets with a site approval requirement",
+      "request": "Read page two of certificate IN051654. The Hattargi entry for Aequs Limited Unit 2 covers machined components and subassemblies for aerospace and defense. A separate company at Honaga handles assemblies. Ask for the legal name and site on the proposed route before you approve a transfer. For a deep pocket, send the corner radius and depth together. Ask for a section through the fixture showing cutter access and how the inspector will reach the bottom corners.",
+      "features": [
+        "five-axis CNC machining",
+        "mill-turn machines"
+      ],
+      "links": [
+        "https://www.aequs.com/precision-machining/",
+        "https://www.aequs.com/precision-machining/"
+      ],
+      "scale": "over 1.5 million hours of annual machining capacity across the business",
+      "work": "landing systems and engine parts",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r3-milling.jpg",
+          "caption": "Coolant sprays across a clamped part as the vertical cutter reaches its edge",
+          "source": "https://www.aequs.com/aerospace/",
+          "kind": "in-use",
+          "width": 1800,
+          "height": 1200
+        },
+        {
+          "file": "sl-r3-turning.jpg",
+          "caption": "A cutting tool contacts a rotating shaft supported at the right by a pointed centre",
+          "source": "https://www.aequs.com/precision-machining/",
+          "kind": "in-use",
+          "width": 2020,
+          "height": 1200
+        }
+      ],
+      "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturing-companies-india/sl-aequs.md",
+      "lack": "a work envelope for the five-axis machine assigned to your part",
+      "specs": [
+        [
+          "CMM inspection",
+          "https://www.aequs.com/precision-machining/"
+        ],
+        [
+          "titanium and Inconel machining",
+          "https://www.aequs.com/precision-machining/"
+        ]
+      ]
+    },
+    {
+      "name": "Sansera Engineering",
+      "city": "India",
+      "fit": "machined brackets from forged blanks",
+      "request": "Mark the locating holes on the forging sketch. Ask how die wear shifts the available stock at each lug and which face the first fixture uses.",
+      "features": [
+        "Forging presses",
+        "Shot Blasting"
+      ],
+      "links": [
+        "https://sansera.in/forging",
+        "https://sansera.in/forging"
+      ],
+      "scale": "15 plants",
+      "work": "Automotive",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r3-sansera-machining.jpg",
+          "caption": "Sansera shows a Makino F3, a Mazak FJV-250 and an NVD4000 DCG machining centre",
+          "source": "https://sansera.in/forging",
+          "kind": "source",
+          "width": 1920,
+          "height": 596
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-sansera.md",
+      "lack": "a machining allowance for the thinnest lug",
+      "specs": [
+        [
+          "die milling",
+          "https://sansera.in/forging"
+        ],
+        [
+          "controlled cooling",
+          "https://sansera.in/forging"
+        ]
+      ]
+    },
+    {
+      "name": "VVDN Technologies",
+      "city": "India",
+      "fit": "cast electronics housings",
+      "request": "Give the tooling engineer the mating plug and boot. Try the longest boot in the first casting and record the bend radius at the wall.",
+      "features": [
+        "PCB Assembly",
+        "Die Casting"
+      ],
+      "links": [
+        "https://www.vvdntech.com/",
+        "https://www.vvdntech.com/"
+      ],
+      "scale": "9 manufacturing plants",
+      "work": "Automotive",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-vvdntech.md",
+      "lack": "an installed clearance limit at the cable exit",
+      "specs": [
+        [
+          "sheet metal",
+          "https://www.vvdntech.com/"
+        ],
+        [
+          "AOI",
+          "https://www.vvdntech.com/manufacturing/pcb-assembly"
+        ]
+      ]
+    },
+    {
+      "name": "Happy Forgings",
+      "city": "Ludhiana",
+      "fit": "parts needing dimensional and crack checks",
+      "request": "Ask the lab to mark one sample and follow it through machining. The receiving inspector should be able to retrieve the original magnetic particle result from the final serial number.",
+      "features": [
+        "Magnetic Particle Inspection",
+        "CMM"
+      ],
+      "links": [
+        "https://happyforgingsltd.com/metallurgical-facility/",
+        "https://happyforgingsltd.com/suspension-products/"
+      ],
+      "scale": "since 1979",
+      "work": "Automotive",
+      "standards": [
+        "IATF 16949",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r3-lab.jpg",
+          "caption": "A raw material and lab testing flowchart hangs above the station marked Grain Flow",
+          "source": "https://happyforgingsltd.com/metallurgical-facility/",
+          "kind": "source",
+          "width": 928,
+          "height": 620
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-happyforgingsltd.md",
+      "lack": "a common reference number on both inspection records",
+      "specs": [
+        [
+          "machining",
+          "https://happyforgingsltd.com/"
+        ],
+        [
+          "die design",
+          "https://happyforgingsltd.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Azad Engineering",
+      "city": "Hyderabad",
+      "fit": "rotating parts in high-temperature alloys",
+      "request": "Send a sketch of the shaft, key and mating hardware with the rotor drawing. Agree which pieces will be fitted during balancing and where metal may be removed. Ask for a sample report showing the residual imbalance in each correction plane. If the final assembly uses a different arbor, ask the supplier to repeat the measurement after removing and remounting the part. That gives you a check on how much the fixture affects the result.",
+      "features": [
+        "five-axis milling",
+        "high-precision grinding"
+      ],
+      "links": [
+        "https://azad.in/manufacturing-capability/",
+        "https://azad.in/manufacturing-capability/"
+      ],
+      "scale": "about 25,000 square metres across Hyderabad facilities",
+      "work": "turbine blades and rotating airfoils",
+      "standards": [
+        "ISO 9001:2015",
+        "AS 9100:2016"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturing-companies-india/sl-azad.md",
+      "lack": "a balance limit for your rotor at the specified test speed",
+      "specs": [
+        [
+          "fluorescent penetrant inspection",
+          "https://azad.in/manufacturing-capability/"
+        ],
+        [
+          "dynamic balancing",
+          "https://azad.in/manufacturing-capability/"
+        ],
+        [
+          "Inconel processing",
+          "https://azad.in/manufacturing-capability/"
+        ]
+      ]
+    },
+    {
+      "name": "Craftsman Automation",
+      "city": "Coimbatore origin, multiple sites",
+      "fit": "aluminium housings from prototype through production tooling",
+      "request": "Craftsman gives a range from a few grams to 350 kilograms across aluminium casting processes. Ask which process can make your wall thickness at the proposed weight. For a sealed housing, mark the gasket land and connector threads on the coating drawing. Request a leak test on a fully machined housing. A leak found after drilling the ports can change the economics of a casting that looked inexpensive at the foundry gate.",
+      "features": [
+        "sand casting",
+        "high pressure die casting"
+      ],
+      "links": [
+        "https://www.craftsmanautomation.com/capabilities.html",
+        "https://www.craftsmanautomation.com/capabilities.html"
+      ],
+      "scale": "12 manufacturing facilities",
+      "work": "automotive powertrain components",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturing-companies-india/sl-craftsmanautomation.md",
+      "lack": "a separate weight limit for each casting method",
+      "specs": [
+        [
+          "precision machining",
+          "https://www.craftsmanautomation.com/capabilities.html"
+        ],
+        [
+          "powder coating",
+          "https://www.craftsmanautomation.com/capabilities.html"
+        ],
+        [
+          "paint adhesion testing",
+          "https://www.craftsmanautomation.com/capabilities.html"
+        ]
+      ]
+    },
+    {
+      "name": "Avalon Technologies",
+      "city": "India",
+      "fit": "integrated sheet metal cabinets",
+      "request": "Draw the rack rails and the door swing. Ask the integrator to install and remove the heaviest board through the finished opening without disturbing adjacent wiring.",
+      "features": [
+        "PCBA",
+        "Sheet Metal"
+      ],
+      "links": [
+        "https://www.avalontec.com/",
+        "https://www.avalontec.com/"
+      ],
+      "scale": "Established in 1999",
+      "work": "Aerospace",
+      "standards": [
+        "IATF 16949",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-avalontec.md",
+      "lack": "a fit report after the cabinet receives its final coating",
+      "specs": [
+        [
+          "machining",
+          "https://www.avalontec.com/"
+        ],
+        [
+          "system integration",
+          "https://www.avalontec.com/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Bharat Forge has separate documents for different sites. A buyer ordering a machined bracket should examine the Satara scope first. The Mundhwa accreditation covers a particular chemical process. It cannot establish final assembly capability for a controller. Aequs earns ten points for one combined document. For an industrial controller, a higher aerospace evidence score carries less weight in the buying decision than a demonstration that the assembled unit works.",
+  "buyer_note": "The order here is for precision parts or an assembled product. Ask for the cost of the metalwork, tooling, board and installed test separately so a bracket price cannot be mistaken for a complete equipment price.",
+  "others": "Aequs, Azad Engineering and Craftsman Automation cleared the four-capability threshold alongside five other suppliers. We excluded 22 of 35 candidates for unrelated work. Our sources for Zetwerk, Maini, Dynamatic, Kaynes and Dixon documented fewer than four relevant capabilities each.",
+  "cost_note": "The two bracket prices cross at 600 pieces. At 500 pieces B costs INR 243,000 against INR 255,000 for A. At 1,000 pieces A costs INR 415,000 against INR 463,000. If the second batch requires a new tool, recalculate using both tooling invoices before promising the annual quantity.",
+  "guide_title": "What should the controller supplier prove before the first release?",
+  "guide": [
+    "Send one drawing that dimensions the socket and the bracket from the same mounting face. Include the space the plug needs while it slides into place. A drawing of the connected cable alone misses the extra room needed to engage the latch.",
+    "Work through the worst fit. Suppose the nominal gap between the plug and bracket is 3 mm. The socket can shift 1 mm toward the bracket and the bracket can move 0.8 mm toward the socket. That leaves 1.2 mm. If the latch needs 2 mm to open, the design is short by 0.8 mm even when both parts pass inspection.",
+    "Have the integrator demonstrate the change on a bolted assembly with the production harness. Ask the installer to connect and disconnect it with the cover in place. Save the measured gap, a side photograph and both drawing revisions with the approved sample."
+  ]
+}

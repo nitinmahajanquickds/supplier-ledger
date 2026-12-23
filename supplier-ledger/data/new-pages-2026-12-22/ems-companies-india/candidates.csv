@@ -1,0 +1,27 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+SMILE Electronics,smileelectronics.com,https://www.smileelectronics.com/,2026-12-22,10,19,14,13,not tested,0,0,56,65.9,keep,inspection before protective coating
+Cyient DLM,cyientdlm.com,https://www.cyientdlm.com/,2026-12-22,0,20,15,15,not tested,0,1,51,60.0,keep,coated boards with inspection records
+Digital Circuits,digitalcircuits.in,https://www.digitalcircuits.in/electronics-contract-manufacturing-india,2026-12-22,0,19,13,14,not tested,2,0,48,56.5,keep,rail electronics with harnesses
+VVDN Technologies,vvdntech.com,https://www.vvdntech.com/,2026-12-22,0,20,13,14,not tested,0,0,47,55.3,keep,electronics with custom housings
+Syrma SGS,syrmasgs.com,https://syrmasgs.com/,2026-12-22,0,19,13,14,not tested,0,1,47,55.3,keep,communications equipment integration
+Kaynes Technology,kaynestechnology.co.in,https://www.kaynestechnology.co.in/,2026-12-22,0,19,13,14,not tested,0,0,46,54.1,keep,a wired box build
+Mefron Technologies,mefron.com,https://www.mefron.com/,2026-12-22,0,19,13,13,not tested,0,0,45,52.9,keep,mixed boards with wiring
+Avalon Technologies,avalontec.com,https://www.avalontec.com/,2026-12-22,0,19,9,14,not tested,0,0,42,49.4,keep,tested equipment in sheet metal
+DCX Systems,dcxindia.com,https://dcxindia.com/electronics-manufacturing/,2026-12-22,0,19,9,14,not tested,0,0,42,49.4,keep,controlled assembly environments
+Pulraj Electronics,pulraj.com,https://www.pulraj.com/,2026-12-22,0,18,9,13,not tested,0,0,40,47.1,keep,surface mount process reviews
+Centum Electronics,centumelectronics.com,https://www.centumelectronics.com/,2026-12-22,0,12,9,10,not tested,0,0,31,36.5,drop,The review covered turning and packaging. Fewer than four capabilities documented in this screening
+Micron EMS,micronems.com,https://karkhana.io/karkhana-acquires-micron-ems-tech/,2026-12-22,0,13,9,9,not tested,0,0,31,36.5,drop,The review covered PCB Assembly and SMT. Fewer than four capabilities documented in this screening
+PCB Power,pcbpower.com,https://www.pcbpower.com/,2026-12-22,0,14,9,8,not tested,0,0,31,36.5,drop,The review covered Fabrication and Assembly. Fewer than four capabilities documented in this screening
+LionCircuits,lioncircuits.com,https://www.lioncircuits.com/,2026-12-22,0,15,7,9,not tested,0,0,31,36.5,drop,The review covered Fabrication and Assembly. Fewer than four capabilities documented in this screening
+Zetwerk,zetwerk.com,https://www.zetwerk.com/en-us/industries/electronics/,2026-12-22,0,13,9,9,not tested,0,0,31,36.5,drop,The review covered Die Casting and CNC Machining. Fewer than four capabilities documented in this screening
+Aghanta,aghanta.com,https://aghanta.com/,2026-12-22,0,15,8,8,not tested,0,0,31,36.5,drop,The review covered PCB assembly and fabrication. Fewer than four capabilities documented in this screening
+SJS Enterprises,sjsindia.com,https://www.sjsindia.com/,2026-12-22,0,10,9,8,not tested,0,0,27,31.8,drop,The review covered clean room and plating. Fewer than four capabilities documented in this screening
+Incap,incapcorp.com,https://incapcorp.com/,2026-12-22,0,15,0,10,not tested,0,0,25,29.4,drop,The review covered PCB Assembly and Wire Harness. Fewer than four capabilities documented in this screening
+Dixon Technologies,dixoninfo.com,https://www.dixoninfo.com/,2026-12-22,0,9,4,7,not tested,0,0,20,23.5,drop,The review covered Assembly. Fewer than four capabilities documented in this screening
+Apollo Micro Systems,apollo-micro.com,https://www.apollo-micro.com/,2026-12-22,0,12,0,8,not tested,0,0,20,23.5,drop,The review covered ASSEMBLY. Fewer than four capabilities documented in this screening
+PG Electroplast,pgtechnoplast.com,https://www.pgtechnoplast.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+Amber Enterprises India,ambergroupindia.com,https://www.ambergroupindia.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+Elin Electronics,elinindia.com,https://www.elinindia.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+TVS Electronics,tvse.in,https://www.tvse.in/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+Aimtron,aimtron.com,https://www.aimtron.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+VIT EMS,vitems.in,https://www.vitems.in/about-us/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date

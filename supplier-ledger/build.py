@@ -8,6 +8,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(__file__))
 import config as C
+import ranked_lists as RL
 from crawl import domain_of
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -387,6 +388,8 @@ def build(out):
         write(out, path, html_)
         sitemap.append(path)
 
+    ranked = RL.emit_ranked(out, emit)
+
     by_cat = {s: [c for c in comps if s in c["categories"]] for s in C.CATEGORIES}
     cat_pages = {}
     # ---- category hubs, state pages, capability pages
@@ -421,6 +424,7 @@ def build(out):
 {answer_para(slug, rows)}<p class="lede">{E(cat['intro'])}</p>{facts_html(rows)}
 {'<h2>By state</h2><ul class="cols">' + state_links + '</ul>' if states else ''}
 {'<h2>By certification or industry</h2><ul class="cols">' + sub_links + '</ul>' if subs else ''}
+{RL.links_html(ranked, slug)}
 <h2>All {len(rows)} suppliers, A to Z</h2><p class="src">Listed alphabetically. Nobody pays to be listed or to be placed higher. {'The quote from each company site is on the state pages and on each profile. ' if big else ''}Machine-readable copy with every quote and source: <a href="{feed}">{feed}</a></p>
 {compact_table(rows) if big else list_table(rows, slug)}"""
         emit(path, page(path, title, f"{len(rows)} {lc(cat['name'])} in the US, each checked against its own website, with certifications and sources. Updated {fmt_date(max(dates))}.",
@@ -570,6 +574,7 @@ def build(out):
 {date_badge(all_dates)}</section>
 <div class="facts"><div class="fact"><b>{n_listed:,}</b>suppliers listed</div><div class="fact"><b>{n_profiles:,}</b>full profiles</div><div class="fact"><b>{n_certs:,}</b>with stated certifications</div><div class="fact"><b>{n_states}</b>states covered</div><div class="fact"><b>{fmt_date(latest)}</b>last check</div></div>
 <h2>Browse by category</h2><div class="cards">{cards}</div>
+{RL.links_html(ranked)}
 <h2>How a supplier gets listed</h2><ol class="steps">
 <li><b>Found on the map.</b> We start from Google Maps business listings with a working website, category by category, state by state.</li>
 <li><b>Checked on its own site.</b> A company is listed only if its own website says it does the work. We quote that line and link the page.</li>
@@ -587,7 +592,7 @@ def build(out):
     states_li = ""
     for s, v in cat_pages.items():
         states_li += f'<h2><a href="/{s}/">{C.CATEGORIES[s]["name"]}</a> ({v["count"]})</h2><p>' + " · ".join(f'<a href="/{s}/{slugify(C.STATES[st])}/">{C.STATES[st]}</a>' for st in v["states"]) + (" · " if v["states"] and v["subs"] else "") + " · ".join(f'<a href="/{s}/{x}/">{E(SUB_TITLES.get((s, x), EXTRA_FILTERS[x][0].capitalize()))}</a>' for x in v["subs"]) + "</p>"
-    emit("/categories/", page("/categories/", "All categories and states", "Every category, state and certification list on Supplier Ledger.", "<h1>All categories and states</h1>" + date_badge(all_dates) + states_li, [("Home", "/"), ("Categories", "/categories/")]))
+    emit("/categories/", page("/categories/", "All categories and states", "Every category, state and certification list on Supplier Ledger.", "<h1>All categories and states</h1>" + date_badge(all_dates) + RL.links_html(ranked) + states_li, [("Home", "/"), ("Categories", "/categories/")]))
 
     # ---- methodology, about, data
     meth = f"""<h1>How Supplier Ledger verifies suppliers</h1>{date_badge(all_dates)}
@@ -599,7 +604,8 @@ def build(out):
 <h2>4. What counts as a verified field</h2><p>Name, address, phone (Google Maps listing), website (loaded successfully on the check date), description, capabilities, certifications, industries, equipment and founding year (company website). A company gets its own profile page when it has at least {C.MIN_PROFILE_FIELDS + 1} verified fields, including a capability and either a stated certification or an equipment or facility detail. Others are listed by name, city and website only.</p>
 <h2>5. Order and money</h2><p>Lists are alphabetical. Nobody pays to be listed, and nobody can pay for position.</p>
 <h2>6. Freshness</h2><p>Every fact carries the date we checked it. Data older than {C.STALE_DAYS} days is re-checked, and companies whose sites stop loading are removed.</p>
-<h2>7. Lists we never publish</h2><p>We do not publish a list with fewer than {C.MIN_LIST} suppliers, and we do not rank suppliers as "best".</p>
+<h2>7. Lists we never publish</h2><p>We do not publish a directory list with fewer than {C.MIN_LIST} suppliers. Directory lists are alphabetical and never ranked.</p>
+<h2>8. Ranked lists</h2><p>A few pages rank the top suppliers for one process in one place. Each one scores 25 to 40 candidates on documented evidence (certificates, process and equipment, capacity, proof of work, buyer reputation, AI visibility and whether the supplier answered our questions), shows every score and source on the page, and ranks a supplier only when we found at least four dated capability facts for it. Nobody can pay for a spot or a position on these lists.</p>
 <h2>Corrections</h2><p>Email <a href="mailto:{C.CONTACT_EMAIL}">{C.CONTACT_EMAIL}</a> with the page address. We fix or remove listings on request.</p>"""
     emit("/methodology/", page("/methodology/", "Methodology: how Supplier Ledger verifies suppliers", "How we find, check, source and date every supplier listing.", meth, [("Home", "/"), ("Methodology", "/methodology/")]))
     about = f"""<h1>About Supplier Ledger</h1>{date_badge(all_dates)}<p class="lede">{C.BRAND} is a free list of US manufacturing suppliers where every fact links to its source and carries the date it was checked.</p>
@@ -615,6 +621,12 @@ def build(out):
     # ---- llms.txt, robots, sitemap, 404, CNAME
     llms = [f"# {C.BRAND}", "", f"> {C.TAGLINE} Lists of US manufacturers by category, state and certification. Each listing quotes the company's own website with a source link and check date. Alphabetical; nobody pays for placement.", "",
             f"Publisher: {C.PUBLISHER}. {C.DISCLOSURE}", "", "## Methodology", f"- [How we verify]({C.SITE_URL}/methodology/)", "", "## Categories"]
+    if ranked:
+        llms.pop()
+        llms.append("## Ranked lists")
+        for sl, t, _, _ in ranked:
+            llms.append(f"- [{t}]({C.SITE_URL}/{sl}/)")
+        llms.append("## Categories")
     for s, v in cat_pages.items():
         llms.append(f"- [{C.CATEGORIES[s]['name']} in the US ({v['count']})]({C.SITE_URL}/{s}/): JSON {C.SITE_URL}/data/{s}.json")
         for st in v["states"]:
@@ -629,6 +641,7 @@ def build(out):
     open(os.path.join(out, "404.html"), "w").write(page("/404.html", "Page not found", "Page not found", '<h1>Page not found</h1>' + date_badge(all_dates) + '<p><a href="/categories/">Browse all categories</a></p>', [("Home", "/")]))
     open(os.path.join(out, "CNAME"), "w").write(C.SITE_URL.split("//")[1] + "\n")
     open(os.path.join(out, ".nojekyll"), "w").write("")
+    open(os.path.join(out, f"{C.INDEXNOW_KEY}.txt"), "w").write(C.INDEXNOW_KEY)  # IndexNow key file (Bing, Yandex)
     # Tab icon, phone icon and share image (static/), so browsers and link previews show the brand.
     for f in sorted(os.listdir(os.path.join(HERE, "static"))):
         shutil.copy(os.path.join(HERE, "static", f), os.path.join(out, f))

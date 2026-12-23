@@ -1,0 +1,480 @@
+{
+  "id": "SL-005",
+  "url": "https://suppliers.rankcitations.com/contract-manufacturers-mexico/",
+  "title": "Top 10 contract manufacturing suppliers in Mexico (2027)",
+  "place": "Mexico",
+  "process": "contract manufacturing",
+  "takeaways": [
+    "Separate factory work from shelter services",
+    "Trace every border crossing",
+    "Price the return journey"
+  ],
+  "scenario": [
+    "A US buyer wants to transfer an electronic enclosure to Mexico. The incumbent keeps the test rack, an Asian supplier ships connectors directly, and a warehouse in California holds two months of finished inventory. Asking for a lower assembly rate misses the first practical question. Which factory can produce an accepted unit before the warehouse runs out?",
+    "For manufacturing in Tijuana, compare PARPRO for a metal enclosure with electronics and IMA for the cable package. For a board whose test fixture drives the schedule, bring Kimball in Reynosa into the discussion. If a sourcing file also includes CNC machining in Mexico, identify the metal features on a separate print. Give each bidder the same destination and list the fixtures that can actually move."
+  ],
+  "example": {
+    "item": "enclosure",
+    "currency": "USD",
+    "quantity": 500,
+    "setup_a": 8500,
+    "unit_a": 34,
+    "setup_b": 2500,
+    "unit_b": 49
+  },
+  "faq": [
+    [
+      "How do contract manufacturers in Mexico differ from shelter providers?",
+      "Ask who employs the operators, supplies the machines, buys materials and accepts a rejected lot. A proposal to help run your own operation may leave those decisions with you. For this list the buying task is delivery of a finished item or subassembly."
+    ],
+    [
+      "Should I favor Tijuana over an inland facility?",
+      "Compare collection days, the route to your warehouse and the return process for defective units. Run the comparison with a normal weekly release and an emergency replenishment. The site closest to one customer can be the longer route to another."
+    ],
+    [
+      "What goes into a transfer package?",
+      "Photograph the fixtures, record calibration dates and identify the owner of each program and cable. Send a reference sample with known test results. Ask the receiving factory to reproduce those results before the original line is taken out of service."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "contract manufacturers in mexico",
+    "volume": 100,
+    "kd": 3,
+    "country": "us",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 6,
+        "url": "https://sixmexico.com/contract-manufacturing-in-mexico",
+        "dr": 20,
+        "misses": "Sourcing service does not compare plant-specific test routes"
+      },
+      {
+        "pos": 7,
+        "url": "https://calderandvale.com/en/insights/contract-manufacturing-mexico-guide",
+        "dr": 10,
+        "misses": "Model guide lacks our ten factory score breakdowns"
+      },
+      {
+        "pos": 9,
+        "url": "https://discolike.com/company-stats/manufacturing/mexico/contract-manufacturer/",
+        "dr": 29,
+        "misses": "Company count cannot identify who takes a harness transfer"
+      }
+    ],
+    "ours_better": [
+      "Separate factory work from shelter services",
+      "Comparable cost for a enclosure at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "SMTC",
+      "city": "Chihuahua",
+      "fit": "electronics assembly in Chihuahua",
+      "request": "Ask which tests move with the build and which stay at the original site. Specify how serial numbers will link returns to the correct line.",
+      "features": [
+        "PCBA",
+        "box-build"
+      ],
+      "links": [
+        "https://www.smtc.com/",
+        "https://www.smtc.com/services/rf-wireless-technology"
+      ],
+      "scale": "400,000 sq ft",
+      "work": "Medical",
+      "standards": [
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-smtc.md",
+      "lack": "renewal evidence covering the full 2027 production year",
+      "specs": [
+        [
+          "through-hole",
+          "https://www.smtc.com/services"
+        ],
+        [
+          "in-circuit testing",
+          "https://www.smtc.com/about/quality"
+        ]
+      ]
+    },
+    {
+      "name": "Benchmark Electronics",
+      "city": "Tlajomulco de Zúñiga",
+      "features": [
+        "PCB Assembly",
+        "System Build"
+      ],
+      "links": [
+        "https://www.bench.com/guadalajara-mexico",
+        "https://www.bench.com/guadalajara-mexico"
+      ],
+      "specs": [
+        [
+          "SMT",
+          "https://www.bench.com/guadalajara-mexico"
+        ],
+        [
+          "testing of connected devices",
+          "https://www.bench.com/guadalajara-mexico"
+        ],
+        [
+          "configure-to-order",
+          "https://www.bench.com/guadalajara-mexico"
+        ]
+      ],
+      "fit": "connected equipment built to order",
+      "scale": "Medium to high volumes",
+      "work": "Industrial and medical technologies",
+      "standards": [
+        "ISO 9001",
+        "ISO 13485"
+      ],
+      "lead": "",
+      "tolerance": "",
+      "lack": "a renewal covering the next full year at the new site",
+      "request": "Match San Jorge on the order to the site annex. Ask which test development work stays in Mexico and which engineering team owns any changes to the configuration file.",
+      "images": [],
+      "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturers-mexico/benchmark.md"
+    },
+    {
+      "name": "Kimball Electronics",
+      "city": "Reynosa",
+      "fit": "assemblies with two stages of testing",
+      "request": "Separate the faults caught at board level from those that require power and firmware. Ask who will maintain the test fixture at Reynosa.",
+      "features": [
+        "In-Circuit Test",
+        "Functional Test"
+      ],
+      "links": [
+        "https://www.kimballelectronics.com/global-facilities/reynosa-mexico",
+        "https://www.kimballelectronics.com/global-facilities/reynosa-mexico"
+      ],
+      "scale": "470,000 sq ft",
+      "work": "Medical",
+      "standards": [
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-kimballelectronics.md",
+      "lack": "a correlation report between the sending and receiving testers",
+      "specs": [
+        [
+          "overmolding",
+          "https://www.kimballelectronics.com/global-facilities/reynosa-mexico"
+        ],
+        [
+          "complete system assembly",
+          "https://www.kimballelectronics.com/global-facilities/reynosa-mexico"
+        ]
+      ]
+    },
+    {
+      "name": "PARPRO Mexico",
+      "city": "Tijuana",
+      "fit": "board and enclosure transfers",
+      "request": "Bring the chassis print and the board revision to the same review. Resolve mounting hole changes before shipping a fixture across the border.",
+      "features": [
+        "PCB Assembly",
+        "Sheet Metal"
+      ],
+      "links": [
+        "https://parpro.com/parpro-mexico/",
+        "https://parpro.com/parpro-mexico/"
+      ],
+      "scale": "135,000 sq ft",
+      "work": "Aerospace",
+      "standards": [
+        "ITAR registration (electrical division)",
+        "ISO 9001"
+      ],
+      "tolerance": "±0.0001 in, machining",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-5-40-23.jpg",
+          "caption": "Fabrication equipment occupies separate work areas on the plant floor",
+          "source": "https://parpro.com/parpro-mexico/",
+          "kind": "source",
+          "width": 1280,
+          "height": 854
+        },
+        {
+          "file": "sl-r2-5-40-24.jpg",
+          "caption": "Operators sit at adjacent assembly stations in the Tijuana plant",
+          "source": "https://parpro.com/parpro-mexico/",
+          "kind": "in-use",
+          "width": 1400,
+          "height": 835
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-parpro.md",
+      "detail": "PARPRO’s Tijuana page lists 500 or more employees and 135,000 square feet. For a transfer, ask for the staff and workstations available during the changeover week. The plant total cannot tell you how many people will be trained on your fixture.",
+      "lack": "a downtime budget for moving the fixture across the border",
+      "specs": [
+        [
+          "Welding",
+          "https://parpro.com/parpro-mexico/"
+        ],
+        [
+          "3D optical inspection",
+          "https://parpro.com/full-testing-capabilities/"
+        ]
+      ]
+    },
+    {
+      "name": "Coastline International",
+      "city": "Tijuana",
+      "fit": "medical assemblies in controlled rooms",
+      "request": "State where the product can leave the controlled environment. Ask whether pouch sealing and final labeling occur before or after that boundary.",
+      "features": [
+        "Cleanroom",
+        "packaging"
+      ],
+      "links": [
+        "https://www.coastlineintl.com/",
+        "https://www.coastlineintl.com/"
+      ],
+      "scale": "65,000 sq ft",
+      "work": "Medical",
+      "standards": [
+        "ISO 13485"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-coastlineintl.md",
+      "lack": "a validation schedule for the proposed seal geometry",
+      "specs": [
+        [
+          "ultrasonic welding",
+          "https://www.coastlineintl.com/"
+        ],
+        [
+          "RF welding",
+          "https://www.coastlineintl.com/"
+        ]
+      ]
+    },
+    {
+      "name": "GPV",
+      "city": "Guadalajara",
+      "fit": "a pilot moving to serial assembly",
+      "request": "Ask which product revisions can share a stencil and when the new product team transfers the line to production. Include the expected mix of variants.",
+      "features": [
+        "three SMT lines",
+        "serial production"
+      ],
+      "links": [
+        "https://gpv-group.com/locations/gpv-mexico/",
+        "https://gpv-group.com/locations/gpv-mexico/"
+      ],
+      "scale": "500 employees",
+      "work": "Transportation",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-extra-119.jpg",
+          "source": "https://gpv-group.com/locations/gpv-mexico/",
+          "caption": "Production lines flank a central aisle on the Guadalajara assembly floor",
+          "width": 888,
+          "height": 500,
+          "kind": "source"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-gpv-group.md",
+      "lack": "a local cable production allocation for the Guadalajara line",
+      "specs": [
+        [
+          "box-build",
+          "https://gpv-group.com/locations/gpv-mexico/"
+        ],
+        [
+          "cable assembly",
+          "https://gpv-group.com/contact/"
+        ]
+      ]
+    },
+    {
+      "name": "Prince Manufacturing",
+      "city": "Juarez",
+      "fit": "formed metal subassemblies",
+      "request": "Distinguish purchase of a finished assembly from operating your own line under a shelter agreement. Name the party buying coils and the party responsible for scrap.",
+      "features": [
+        "Metal Fabrication",
+        "Stamping"
+      ],
+      "links": [
+        "https://princemanufacturing.com/",
+        "https://princemanufacturing.com/"
+      ],
+      "scale": "50 years",
+      "work": "Automotive",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-princemanufacturing.md",
+      "lack": "a matching Juárez certificate in the material reviewed",
+      "specs": [
+        [
+          "powder coating",
+          "https://princemanufacturing.com/"
+        ],
+        [
+          "laser cutting",
+          "https://princemanufacturing.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Electri-Cord",
+      "city": "Guadalajara",
+      "fit": "connector and harness transfers",
+      "request": "List approved terminal substitutions and specify pull test records. Ask for a sample pin map in the format your receiving team can read.",
+      "features": [
+        "Cable Assembly",
+        "Wire Harness"
+      ],
+      "links": [
+        "https://ecmfg.com/locations/guadalajara-mx",
+        "https://ecmfg.com/locations/guadalajara-mx"
+      ],
+      "scale": "Since 1946",
+      "work": "Medical",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-extra-208.jpg",
+          "source": "https://ecmfg.com/locations/guadalajara-mx",
+          "caption": "Operators work along the Guadalajara assembly line at Electri-Cord",
+          "width": 1014,
+          "height": 1014,
+          "kind": "in-use"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-ecmfg.md",
+      "lack": "a tool transfer cost for the specified connector family",
+      "specs": [
+        [
+          "Overmolding",
+          "https://ecmfg.com/locations/guadalajara-mx"
+        ],
+        [
+          "Packaging",
+          "https://ecmfg.com/locations/guadalajara-mx"
+        ]
+      ]
+    },
+    {
+      "name": "IMA",
+      "city": "Tijuana",
+      "fit": "overmolded cable ends",
+      "request": "Identify the flex point at the connector and the strain relief material. Ask who stores the mold and who controls the insert if a terminal changes.",
+      "features": [
+        "wire harness assembly",
+        "overmolding"
+      ],
+      "links": [
+        "https://www.intmassy.com/",
+        "https://www.intmassy.com/"
+      ],
+      "scale": "31+ years",
+      "work": "Automotive",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-5-41-6.jpg",
+          "caption": "An IMA operator uses a handheld power tool on the assembly floor",
+          "source": "https://www.intmassy.com/wire-harness-and-cable-assembly-capabilities/",
+          "kind": "in-use",
+          "width": 884,
+          "height": 1100
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-intmassy.md",
+      "lack": "a pull strength limit after the strain relief is molded",
+      "specs": [
+        [
+          "soldering",
+          "https://www.intmassy.com/wire-harness-and-cable-assembly-capabilities/"
+        ],
+        [
+          "welding",
+          "https://www.intmassy.com/wire-harness-and-cable-assembly-capabilities/"
+        ]
+      ]
+    },
+    {
+      "name": "VEM Tooling",
+      "city": "Mexico",
+      "fit": "moving an existing plastic mold",
+      "request": "Compare the mold drawing with the receiving press before arranging freight. Ask about locating rings, ejector patterns, water connections and the first trial after delivery.",
+      "features": [
+        "injection molding",
+        "assembly"
+      ],
+      "links": [
+        "https://www.vem-tooling.com/",
+        "https://www.vem-tooling.com/"
+      ],
+      "scale": "30 years",
+      "work": "Medical",
+      "standards": [
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-vem-tooling.md",
+      "lack": "a Mexican press trial date for an incoming mold",
+      "specs": [
+        [
+          "Five-axis Hermle machining",
+          "https://www.vem-tooling.com/"
+        ],
+        [
+          "Laser welding",
+          "https://www.vem-tooling.com/capabilities/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "SMTC’s linked Chihuahua document runs only to the first day of 2027. For longer medical programs, require the replacement certificate and its site schedule. Kimball’s Reynosa plant is a useful comparison when the transfer depends on duplicating two electrical tests. Benchmark’s medical certificate includes the San Jorge site in its annex. Compare that annex with the receiving address on your order before moving fixtures.",
+  "buyer_note": "Ask for delivered cost at your warehouse and the return cost for a failed enclosure. A low assembly rate can hide a second border trip.",
+  "others": "SMTC and Kimball Electronics made the list on documented operations. For USI we found a Guadalajara location and surface mounting, but too few distinct production details for this order. The other candidates include firms offering operating support.",
+  "cost_note": "At 500 enclosures the difference is USD 1,500. Divide the incremental brokerage, packaging and freight on each shipment by the accepted quantity in that shipment. An extra USD 3 per enclosure on A would consume the saving on the first release.",
+  "guide_title": "When is it safe to stop the old line?",
+  "guide": [
+    "Build the transfer schedule backward from the last carton in the warehouse. If a customer takes a hundred units each week and eight hundred remain, the nominal buffer is eight weeks. Reserve time for a failed first run, transit and incoming inspection before allocating the remaining days to the factory move.",
+    "Send a reference enclosure and one with a known wiring fault. Have both plants test them independently. Compare the measured values as well as the pass or fail decision. A loose limit on the receiving tester may let both samples through. Keep the original rack available until the teams resolve every disagreement.",
+    "Pack one complete shipment using the planned returnable containers. Count how many fit on a pallet with corner protection installed. Record the weight after packing. A freight estimate based on empty enclosures will miss the cable set, protective inserts and the space taken by the finished connectors."
+  ]
+}

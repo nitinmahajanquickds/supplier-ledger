@@ -1,0 +1,481 @@
+{
+  "id": "SL-002",
+  "url": "https://suppliers.rankcitations.com/cnc-machining-suppliers-michigan/",
+  "title": "Top 10 CNC machining suppliers in Michigan (2027)",
+  "place": "Michigan",
+  "process": "CNC machining",
+  "takeaways": [
+    "Plan around the first accepted tool",
+    "Separate mold and insert dates",
+    "Check depth against drill reach"
+  ],
+  "scenario": [
+    "An engineer needs two replacement inserts for a Michigan mold and expects another twelve after a design review. A supplier can deliver the inserts on time and still leave the press idle. Cooling holes need to meet, the shutoff needs to seal, and the surface that locates the insert has to match the worn pocket in the existing tool.",
+    "Send a photograph of the open mold with the cavities numbered. Add the measured pocket depth beside the nominal dimension. Precision Mold & Machining is a natural starting point for intersecting passages. For a fit governed by grinding after hardening, start at Precision Advanced Machining. If the buyer also needs trial parts, put Elite on the short list and ask who supplies resin for the trial and who keeps the samples."
+  ],
+  "example": {
+    "item": "insert",
+    "currency": "USD",
+    "quantity": 12,
+    "setup_a": 1800,
+    "unit_a": 320,
+    "setup_b": 600,
+    "unit_b": 440
+  },
+  "faq": [
+    [
+      "Which machine shops in Michigan should see a repair drawing?",
+      "For a repair with a bearing fit, begin with Casemer and include the mating shaft measurements. If the print describes a new mold component, ask Elite about the surrounding tool. The two jobs need different acceptance records."
+    ],
+    [
+      "Is a quote turnaround the same as production time?",
+      "Prosper-Tech separates quoting from new product introduction and production. Work back from the date the plant needs usable parts. Allow for delivery, inspection, sample approval and a revision cycle if the first cut changes the design."
+    ],
+    [
+      "When should I buy a spare insert?",
+      "Estimate the cost of stopping the press and the time to replace the longest operation. If material and programming dominate the first order, request a separate incremental price for a spare while the fixture is set up."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "cnc machining michigan",
+    "volume": 150,
+    "kd": 4,
+    "country": "us",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 3,
+        "url": "https://unitedcncmachining.com/",
+        "dr": 15,
+        "misses": "Auburn Hills shop only, no alternative for a tooling transfer"
+      },
+      {
+        "pos": 5,
+        "url": "https://www.iqsdirectory.com/cnc-machining/michigan/",
+        "dr": 81,
+        "misses": "Directory entries do not share a tooling approval example"
+      },
+      {
+        "pos": 6,
+        "url": "https://www.criterionprecision.com/feeds/service/cnc-machine-shop-mi",
+        "dr": 14,
+        "misses": "Single shop services without a comparison of mold lead times"
+      }
+    ],
+    "ours_better": [
+      "Plan around the first accepted tool",
+      "Comparable cost for a insert at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "Precision Advanced Machining",
+      "city": "Clinton Township",
+      "fit": "ground parts with angled faces",
+      "request": "Check which faces will be finished after heat treatment. Establish where the machinist can put centers and how much stock must remain for grinding.",
+      "features": [
+        "5-Axis",
+        "Grinding"
+      ],
+      "links": [
+        "https://www.precisionadvancedmachining.com/",
+        "https://www.precisionadvancedmachining.com/"
+      ],
+      "scale": "53,000 sq ft",
+      "work": "Aerospace",
+      "standards": [
+        "ITAR registration",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-2-14-2.jpg",
+          "caption": "A robotic arm reaches into a machining center",
+          "source": "https://www.precisionadvancedmachining.com/lrip-5-axis-machining/",
+          "kind": "in-use",
+          "width": 1280,
+          "height": 960
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-precisionadvancedmachining.md",
+      "detail": "Precision Advanced Machining gives a combined area of 53,000 square feet across three buildings. Find out whether a part must travel between buildings for its last grinding and inspection steps.",
+      "lack": "the finish allowance between heat treatment and grinding",
+      "specs": [
+        [
+          "turning",
+          "https://www.precisionadvancedmachining.com/"
+        ],
+        [
+          "CMM",
+          "https://www.precisionadvancedmachining.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Casemer Tool & Machine",
+      "city": "Oxford",
+      "fit": "heavy equipment repair parts",
+      "request": "Measure the worn mating part as well as the replacement. Decide whether the original print or a repair dimension controls the final fit.",
+      "features": [
+        "CNC Milling",
+        "Grinding"
+      ],
+      "links": [
+        "https://www.casemer.com/",
+        "https://www.casemer.com/"
+      ],
+      "scale": "82,000 sq ft",
+      "work": "Heavy Equipment",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-casemer.md",
+      "lack": "a wear map distinguishing damage from original geometry",
+      "specs": [
+        [
+          "Vertical capacity 59 × 119 in",
+          "https://www.casemer.com/"
+        ],
+        [
+          "EDM",
+          "https://www.casemer.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Precision Mold & Machining",
+      "city": "Warren",
+      "fit": "deep passages in complex blocks",
+      "request": "Mark the allowable exit position of the drill. Diameter alone tells you little about drift over a long passage. Ask for the method used to locate the exit.",
+      "features": [
+        "Gun Drilling",
+        "5-Axis"
+      ],
+      "links": [
+        "https://precisionmold.com/?utm_source=GMB&utm_medium=referral&utm_campaign=GMB-listing",
+        "https://precisionmold.com/?utm_source=GMB&utm_medium=referral&utm_campaign=GMB-listing"
+      ],
+      "scale": "since 1984",
+      "work": "Automotive",
+      "standards": [
+        "ITAR registration",
+        "AS9100D"
+      ],
+      "tolerance": "±0.0001 in on key features",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-2-17-6.jpg",
+          "caption": "A slender cutting tool reaches into a recessed metal part",
+          "source": "https://precisionmold.com/services/",
+          "kind": "source",
+          "width": 1280,
+          "height": 854
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-precisionmold.md",
+      "lack": "a drift limit at the far end of a coolant passage",
+      "specs": [
+        [
+          "EDM",
+          "https://precisionmold.com/service/cnc-machining/"
+        ],
+        [
+          "boring",
+          "https://precisionmold.com/?utm_source=GMB&utm_medium=referral&utm_campaign=GMB-listing"
+        ]
+      ]
+    },
+    {
+      "name": "United CNC Machining",
+      "city": "Auburn Hills",
+      "fit": "fine slots and milled surfaces",
+      "request": "Indicate which slots go all the way through. Ask where the wire can start and whether the cut needs a separate surface finish inspection.",
+      "features": [
+        "5-Axis",
+        "wire EDM"
+      ],
+      "links": [
+        "https://unitedcncmachining.com/",
+        "https://unitedcncmachining.com/our-services/"
+      ],
+      "scale": "45 years",
+      "work": "Aerospace",
+      "standards": [
+        "AS9100D"
+      ],
+      "tolerance": "±0.0002 in, five axis",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-2-12-3.jpg",
+          "caption": "A work table stands beside the enclosed machine",
+          "source": "https://unitedcncmachining.com/plant-2/",
+          "kind": "source",
+          "width": 1024,
+          "height": 906
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-unitedcncmachining.md",
+      "lack": "a corner radius limit at the bottom of the slot",
+      "specs": [
+        [
+          "grinding",
+          "https://unitedcncmachining.com/our-services/"
+        ],
+        [
+          "CMM",
+          "https://unitedcncmachining.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Elite Mold and Engineering",
+      "city": "Shelby Township",
+      "fit": "mold inserts with narrow ribs",
+      "request": "Agree on the burn finish and polishing allowance for the rib. Clarify who keeps the electrode files if the insert needs a replacement in a later run.",
+      "features": [
+        "CNC Machining",
+        "EDM"
+      ],
+      "links": [
+        "https://www.teameliteonline.com/",
+        "https://www.teameliteonline.com/"
+      ],
+      "scale": "Since 1982",
+      "work": "Automotive",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "Molds typically 15 to 25 business days",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-teameliteonline.md",
+      "lack": "a first trial date with the specified resin on hand",
+      "specs": [
+        [
+          "3-axis",
+          "https://www.teameliteonline.com/services/cnc-machining/"
+        ],
+        [
+          "overmolding",
+          "https://www.teameliteonline.com/services/"
+        ]
+      ]
+    },
+    {
+      "name": "Dynamic Plastics",
+      "city": "New Baltimore",
+      "fit": "machining within a mold program",
+      "request": "Check whether the shop will accept a loose tooling detail without a molding order. Agree on steel condition and ownership of the finished tool before comparing quotes.",
+      "features": [
+        "CNC machinery",
+        "Tooling"
+      ],
+      "links": [
+        "https://dynamicplastics.com/",
+        "https://dynamicplastics.com/"
+      ],
+      "scale": "founded in 1993",
+      "work": "Automotive",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "Prototype tooling from 2 to 3 weeks",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-dynamicplastics.md",
+      "lack": "the machining time reserved for a replacement insert alone",
+      "specs": [
+        [
+          "CMM",
+          "https://dynamicplastics.com/"
+        ],
+        [
+          "injection molding",
+          "https://dynamicplastics.com/"
+        ]
+      ]
+    },
+    {
+      "name": "NTL Industries",
+      "city": "Sterling Heights",
+      "fit": "turned housings with side ports",
+      "request": "Send the mating fitting envelope along with the housing. A port can be in position and still leave no room to tighten the fitting on assembly.",
+      "features": [
+        "CNC turning",
+        "5-axis"
+      ],
+      "links": [
+        "https://www.ntlindustries.com/",
+        "https://www.ntlindustries.com/equipment/"
+      ],
+      "scale": "founded in 2017",
+      "work": "Defense",
+      "standards": [
+        "ITAR registration",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-2-11-6.jpg",
+          "caption": "An enclosed machining center has access doors along the front",
+          "source": "https://www.ntlindustries.com/equipment/",
+          "kind": "source",
+          "width": 1280,
+          "height": 854
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-ntlindustries.md",
+      "lack": "a deburring method for the intersection of two ports",
+      "specs": [
+        [
+          "Renishaw probing",
+          "https://www.ntlindustries.com/equipment/"
+        ],
+        [
+          "42 × 21 in work area",
+          "https://www.ntlindustries.com/equipment/"
+        ]
+      ]
+    },
+    {
+      "name": "Big Rock Machining",
+      "city": "Chesaning",
+      "fit": "robot joints with fitted shafts",
+      "request": "Specify the bearing arrangement and axial clearance. Ask whether inspection includes a check across the assembled pair or only individual shaft and housing readings.",
+      "features": [
+        "CNC Turning",
+        "CMM"
+      ],
+      "links": [
+        "https://www.bigrockmachining.com/our-capabilities/precision-machining-services",
+        "https://www.bigrockmachining.com/"
+      ],
+      "scale": "since 1963",
+      "work": "Robotics",
+      "standards": [
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-2-4-2.jpg",
+          "caption": "A dial indicator checks a feature on the workpiece",
+          "source": "https://www.bigrockmachining.com/our-capabilities",
+          "kind": "in-use",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-bigrockmachining.md",
+      "lack": "the shaft diameter after final surface treatment",
+      "specs": [
+        [
+          "Boring mills 84 × 69 × 69 in",
+          "https://www.bigrockmachining.com/our-capabilities/precision-machining-services"
+        ],
+        [
+          "grinding",
+          "https://www.bigrockmachining.com/our-capabilities/precision-machining-services"
+        ]
+      ]
+    },
+    {
+      "name": "Prosper-Tech",
+      "city": "Richmond",
+      "fit": "a first run needing dimensional reports",
+      "request": "Ask when the production clock starts if the buyer must approve a sample report. Reserve time for the engineering review before fixing the dock date.",
+      "features": [
+        "CNC machining",
+        "CMM"
+      ],
+      "links": [
+        "https://prosper-tech.net/",
+        "https://prosper-tech.net/"
+      ],
+      "scale": "Since 2007",
+      "work": "Aerospace",
+      "standards": [
+        "ITAR registration",
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "New products within 3 weeks, production within 4 weeks",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-prosper-tech.md",
+      "lack": "the sampling frequency after a tool change",
+      "specs": [
+        [
+          "laser marking",
+          "https://prosper-tech.net/"
+        ],
+        [
+          "in-process sampling",
+          "https://prosper-tech.net/"
+        ]
+      ]
+    },
+    {
+      "name": "Ai Manufacturing",
+      "city": "Macomb",
+      "fit": "indexed parts with multiple flats",
+      "request": "Identify the dimension connecting the first and last indexed faces. Ask for the fixture layout and a reading across those faces after unclamping.",
+      "features": [
+        "4-axis",
+        "CMM"
+      ],
+      "links": [
+        "https://aimfgmi.com/",
+        "https://aimfgmi.com/capabilities/"
+      ],
+      "scale": "Founded in 2019",
+      "work": "Agriculture",
+      "standards": [
+        "ITAR registration"
+      ],
+      "tolerance": "",
+      "lead": "Parts from 1 day",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-aimfgmi.md",
+      "lack": "the error between indexed faces after reclamping",
+      "specs": [
+        [
+          "aluminum",
+          "https://aimfgmi.com/capabilities/"
+        ],
+        [
+          "bronze",
+          "https://aimfgmi.com/capabilities/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Precision Advanced Machining and Casemer both document grinding and machining. To choose between them for a damaged insert, ask which one can measure the pocket in the tool before committing to the repair dimensions.",
+  "buyer_note": "Request a price for one trial insert and a separate price for the balance. Cutting all twelve before the first trial puts every cavity at risk.",
+  "others": "Ai Manufacturing closes the comparison. The additional Michigan shops below did not have four separate capabilities recorded for this job or lacked a clear link to local production.",
+  "cost_note": "At twelve inserts the total difference is only USD 240. If a single trial costs more than that and one shop includes it, compare both bids again with the same trial allowance. Put resin, machine time and the operator on separate lines.",
+  "guide_title": "Which dimensions come from the tool and which come from the drawing?",
+  "guide": [
+    "Number each cavity before the worn insert leaves the mold. Take a photograph with the parting line visible and mark the witness marks on the matching half. A shop that receives a loose block has little basis for deciding whether a polished patch represents intentional clearance or years of wear.",
+    "Give the machinist two dimension sets. The original drawing describes the intended shape. The measured pocket tells the shop what will fit in its worn condition. On each discrepancy, assign the decision to someone who can authorize an offset. Have that person sign the revised print before the shop cuts a second cavity.",
+    "For the trial, keep the first acceptable molded sample with the insert number and resin lot. Check where the gate breaks and whether the ejector leaves a mark. If a correction requires welding, repeat the fit check after the repair and ask what changed on the spare."
+  ]
+}

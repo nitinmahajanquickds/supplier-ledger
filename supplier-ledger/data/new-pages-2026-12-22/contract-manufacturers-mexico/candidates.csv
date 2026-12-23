@@ -1,0 +1,33 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+SMTC,smtc.com,https://www.smtc.com/,2026-12-22,10,18,14,14,not tested,0,0,56,65.9,keep,electronics assembly in Chihuahua
+Benchmark Electronics,bench.com,https://www.bench.com/guadalajara-mexico,2026-12-22,20,17,5,11,not tested,0,0,53,62.4,keep,connected equipment built to order
+Kimball Electronics,kimballelectronics.com,https://www.kimballelectronics.com/global-facilities/reynosa-mexico,2026-12-22,0,20,15,14,not tested,0,1,50,58.8,keep,assemblies with two stages of testing
+PARPRO Mexico,parpro.com,https://parpro.com/parpro-mexico/,2026-12-22,0,20,15,14,not tested,0,0,49,57.6,keep,board and enclosure transfers
+Coastline International,coastlineintl.com,https://www.coastlineintl.com/,2026-12-22,0,19,14,14,not tested,0,1,48,56.5,keep,medical assemblies in controlled rooms
+GPV,gpv-group.com,https://gpv-group.com/locations/gpv-mexico/,2026-12-22,0,19,14,13,not tested,0,0,46,54.1,keep,a pilot moving to serial assembly
+Prince Manufacturing,princemanufacturing.com,https://princemanufacturing.com/,2026-12-22,0,18,9,12,not tested,2,0,41,48.2,keep,formed metal subassemblies
+Electri-Cord,ecmfg.com,https://ecmfg.com/locations/guadalajara-mx,2026-12-22,0,18,9,13,not tested,0,0,40,47.1,keep,connector and harness transfers
+IMA,intmassy.com,https://www.intmassy.com/,2026-12-22,0,17,9,13,not tested,0,0,39,45.9,keep,overmolded cable ends
+VEM Tooling,vem-tooling.com,https://www.vem-tooling.com/,2026-12-22,0,17,9,12,not tested,0,0,38,44.7,keep,moving an existing plastic mold
+USI,usiglobal.com,https://www.usiglobal.com/en/global-locations?location_id=usi-guadalajara-mexico,2026-12-22,0,16,13,12,not tested,0,0,41,48.2,drop,USI lists Guadalajara and surface mounting. The material reviewed did not establish four separate manufacturing capabilities for this comparison
+Creation Technologies,creationtech.com,https://www.creationtech.com/,2026-12-22,0,13,10,11,not tested,0,0,34,40.0,drop,The review covered assembly and PCBA. Fewer than four capabilities documented in this screening
+OSI Electronics,osielectronics.com,https://www.osielectronics.com/,2026-12-22,0,14,8,10,not tested,0,0,32,37.6,drop,The review covered assembly and fabrication. Fewer than four capabilities documented in this screening
+NextGen Mexico,nextgenmx.com,https://www.nextgenmx.com/about.php,2026-12-22,0,11,9,6,not tested,0,0,26,30.6,drop,The review covered assembly and Packaging. Fewer than four capabilities documented in this screening
+TIJ Solutions,tijsolutions.com,https://www.tijsolutions.com/,2026-12-22,0,12,0,5,not tested,0,0,17,20.0,drop,The review covered Assembly and Wire Harness. Fewer than four capabilities documented in this screening
+SigmaTron International,sigmatronintl.com,https://sigmatronintl.com/,2026-12-22,0,9,0,7,not tested,0,0,16,18.8,drop,The review covered PCBA. Fewer than four capabilities documented in this screening
+TACNA,tacna.net,https://www.tacna.net/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+SIX Mexico,sixmexico.com,https://sixmexico.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Sourcing or operating support did not establish a build-to-order factory for this comparison
+Prodensa,prodensa.com,https://www.prodensa.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Sourcing or operating support did not establish a build-to-order factory for this comparison
+IVEMSA,ivemsa.com,https://www.ivemsa.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Sourcing or operating support did not establish a build-to-order factory for this comparison
+NAPS,napsintl.com,https://www.napsintl.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+Tetakawi,tetakawi.com,https://tetakawi.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Sourcing or operating support did not establish a build-to-order factory for this comparison
+Jabil,jabil.com,https://www.jabil.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+Flex,flex.com,https://flex.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+Sanmina,sanmina.com,https://www.sanmina.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+Plexus,plexus.com,https://www.plexus.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+Key Tronic,keytronic.com,https://www.keytronic.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+NEOTech,neotech.com,https://www.neotech.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+Spartronics,spartronics.com,https://www.spartronics.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+Providien Medical,providienmedical.com,https://providienmedical.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Could not establish Mexican production for a customer order in the reviewed pages
+TIMS Mexico,timsmexico.com,https://www.timsmexico.com/who-we-are/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date
+Tornik,tornik.com,https://www.tornik.com,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,No readable supplier page on the check date

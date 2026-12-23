@@ -1,0 +1,482 @@
+{
+  "id": "SL-003",
+  "url": "https://suppliers.rankcitations.com/cnc-machining-suppliers-texas/",
+  "title": "Top 10 CNC machining suppliers in Texas (2027)",
+  "place": "Texas",
+  "process": "CNC machining",
+  "takeaways": [
+    "Split Houston prototypes from production",
+    "Compare orders by release size",
+    "Keep polymer grades explicit"
+  ],
+  "scenario": [
+    "A Houston buyer has a leaking test rig and needs five replacement bodies for a trial. The purchasing system also shows an annual forecast of 2,000. Put those quantities on separate lines. The first five might require a manual leak check and same-day collection. Production might call for a dedicated fixture, lot traceability and scheduled shipments to another Texas plant.",
+    "Multiplex gives a Houston team a starting point for a prototype date. PDQ is worth comparing when the diameter drives workholding. If the trial succeeds and the design changes to small turned fittings, look again at Cox and Swissomation. For a polymer body, take a different route through the table and ask Drake about stock condition. A statewide search earns its keep when the job changes between trial and release."
+  ],
+  "example": {
+    "item": "valve body",
+    "currency": "USD",
+    "quantity": 50,
+    "setup_a": 950,
+    "unit_a": 78,
+    "setup_b": 200,
+    "unit_b": 96
+  },
+  "faq": [
+    [
+      "Which machine shops in Houston list useful numbers?",
+      "Multiplex publishes a prototype window and PDQ discusses part diameter. Start with the constraint most likely to block the job. Check stock, inspection and the receiving address before counting any stated number of days backward from a shutdown."
+    ],
+    [
+      "What should I specify for precision machining in Houston?",
+      "For a valve body, identify sealing surfaces, threads, material heat and allowable burrs at cross holes. Mark the features that need measured results and distinguish a dimensional report from a pressure test. Include a drawing for the test fixture if the buyer supplies one."
+    ],
+    [
+      "Should the first five pieces and the annual order go together?",
+      "Ask for both prices on the same revision. Hold the larger commitment until the pilot passes. If a production machine will change the way the part is held, require a fresh first article before releasing the balance."
+    ]
+  ],
+  "quotes": [],
+  "serp": {
+    "keyword": "cnc machining texas",
+    "volume": 200,
+    "kd": 47,
+    "country": "us",
+    "checked": "2026-12-22",
+    "source": "Ahrefs SERP overview, accessible organic results",
+    "ranking": [
+      {
+        "pos": 3,
+        "url": "https://texascncmachining.com/",
+        "dr": 4,
+        "misses": "Single supplier without a Houston versus statewide shortlist"
+      },
+      {
+        "pos": 5,
+        "url": "https://www.hubs.com/cnc-machining/texas/",
+        "dr": 76,
+        "misses": "Ordering route gives no ten-shop breakdown for prototype and repeat work"
+      },
+      {
+        "pos": 6,
+        "url": "https://www.texas-machining.com/",
+        "dr": 1,
+        "misses": "Custom tooling page lacks a scored comparison with polymer machining"
+      }
+    ],
+    "ours_better": [
+      "Split Houston prototypes from production",
+      "Comparable cost for a valve body at two volumes",
+      "Supplier-level evidence and unverified fields"
+    ],
+    "authority_gap": "Supplier Ledger DR unavailable. Seek links from related directory pages and relevant manufacturing associations.",
+    "neutral": true,
+    "offsite": [
+      "Industry directory profile review",
+      "Manufacturing association resource list"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "Specialty Machine",
+      "city": "Lago Vista",
+      "fit": "close fits after milling",
+      "request": "Ask which operation establishes final size. On a shaft with a ground journal, separate the milled shoulder tolerance from the runout measured between centers.",
+      "features": [
+        "5-axis",
+        "precision grinding"
+      ],
+      "links": [
+        "https://www.specialtymachinelp.com/industries/aerospace-cnc-machining/",
+        "https://www.specialtymachinelp.com/industries/aerospace-cnc-machining/"
+      ],
+      "scale": "60,000+ square foot",
+      "work": "Semiconductor",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001:2015"
+      ],
+      "tolerance": "±0.0005 in, milling and turning",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-r2-39.jpg",
+          "source": "https://www.specialtymachinelp.com/about/",
+          "caption": "A Specialty Machine operator works at a Contura coordinate measuring machine",
+          "width": 1024,
+          "height": 652,
+          "kind": "in-use"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-specialtymachinelp.md",
+      "detail": "Specialty Machine puts its tightest grinding figure at ±0.0002 inch. Its separate milling and turning claim is ±0.0005 inch. Mark the journal that needs the tighter operation before comparing the price of the entire shaft.",
+      "lack": "the allowance needed to grind the journal after turning",
+      "specs": [
+        [
+          "Honing",
+          "https://www.specialtymachinelp.com/"
+        ],
+        [
+          "Cylindrical grinding ±0.0002 in",
+          "https://www.specialtymachinelp.com/industries/aerospace-cnc-machining/"
+        ]
+      ]
+    },
+    {
+      "name": "Cox Manufacturing",
+      "city": "San Antonio",
+      "fit": "repeating small turned parts",
+      "request": "Quote the release lot separately from annual demand. Ask what bar length and remnant allowance the estimator used and who carries excess raw stock.",
+      "features": [
+        "Swiss",
+        "Wire EDM"
+      ],
+      "links": [
+        "https://www.coxmanufacturing.com/",
+        "https://www.coxmanufacturing.com/"
+      ],
+      "scale": "3 shifts",
+      "work": "Automotive",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-coxmanufacturing.md",
+      "lack": "the bar remnant charge per production lot",
+      "specs": [
+        [
+          "brass",
+          "https://www.coxmanufacturing.com/"
+        ],
+        [
+          "stainless steel",
+          "https://www.coxmanufacturing.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Multiplex Machining",
+      "city": "Houston",
+      "fit": "Houston prototype runs",
+      "request": "Get separate dates for material receipt, machining and inspection. Check whether a short prototype slot can lead into the first release without changing fixtures.",
+      "features": [
+        "CNC milling",
+        "CNC Turning"
+      ],
+      "links": [
+        "https://multiplexmachining.com/",
+        "https://multiplexmachining.com/"
+      ],
+      "scale": "10,000 sq ft",
+      "work": "Oil and gas",
+      "standards": [
+        "AS9100D"
+      ],
+      "tolerance": "±0.001 in standard",
+      "lead": "Prototypes often 3 to 5 business days",
+      "images": [
+        {
+          "file": "sl-3-10-4.jpg",
+          "caption": "A circular plate carries a dense array of drilled holes",
+          "source": "https://multiplexmachining.com/about.html",
+          "kind": "source",
+          "width": 1280,
+          "height": 960
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-multiplexmachining.md",
+      "lack": "a repeat production slot after the prototype run",
+      "specs": [
+        [
+          "4-axis",
+          "https://multiplexmachining.com/services.html"
+        ],
+        [
+          "CMM",
+          "https://multiplexmachining.com/services.html"
+        ]
+      ]
+    },
+    {
+      "name": "Merritt Preferred Components",
+      "city": "Kilgore",
+      "fit": "machined and assembled components",
+      "request": "Provide the assembly print with both mating details. Assign responsibility for buying pins and checking the installed height after pressing them into place.",
+      "features": [
+        "CNC Milling",
+        "CMM"
+      ],
+      "links": [
+        "https://www.merrittpreferred.com/",
+        "https://www.merrittpreferred.com/quality/"
+      ],
+      "scale": "since 1928",
+      "work": "Energy",
+      "standards": [
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-3-8-3.jpg",
+          "caption": "A turned shaft has several changes in diameter",
+          "source": "https://www.merrittpreferred.com/key-products/",
+          "kind": "source",
+          "width": 818,
+          "height": 447
+        },
+        {
+          "file": "sl-r2-132.jpg",
+          "caption": "An operator stands beside the chuck of a large horizontal lathe",
+          "source": "https://www.merrittpreferred.com/",
+          "kind": "in-use",
+          "width": 1024,
+          "height": 683
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-merrittpreferred.md",
+      "lack": "the assembly runout after the last fastener is tightened",
+      "specs": [
+        [
+          "turning",
+          "https://www.merrittpreferred.com/"
+        ],
+        [
+          "grinding",
+          "https://www.merrittpreferred.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Drake Plastics",
+      "city": "Cypress",
+      "fit": "machined polymer components",
+      "request": "Specify the polymer grade and conditioning before measurement. Ask whether the quoted blank comes from rod or plate and how the shop controls distortion during roughing.",
+      "features": [
+        "extrusion",
+        "5-axis"
+      ],
+      "links": [
+        "https://drakeplastics.com/machining/",
+        "https://drakeplastics.com/machining/"
+      ],
+      "scale": "140,000 sq ft",
+      "work": "Aerospace",
+      "standards": [
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-drakeplastics.md",
+      "lack": "a conditioning interval before the final polymer inspection",
+      "specs": [
+        [
+          "annealing",
+          "https://drakeplastics.com/"
+        ],
+        [
+          "milling",
+          "https://drakeplastics.com/machining/"
+        ]
+      ]
+    },
+    {
+      "name": "PDQ Machine Shop",
+      "city": "Houston",
+      "fit": "large diameter Houston work",
+      "request": "Show the maximum blank diameter with excess material included. Ask for the chucking length and the final diameter available after the jaws release the part.",
+      "features": [
+        "CNC Turning",
+        "Horizontal machining centers"
+      ],
+      "links": [
+        "https://www.pdqmachine.com/",
+        "https://www.pdqmachine.com/capabilities"
+      ],
+      "scale": "15,000 sq ft",
+      "work": "Oil and gas",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "0.001 in at tightest",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-pdqmachine.md",
+      "lack": "a combined diameter and length limit with the chosen jaws",
+      "specs": [
+        [
+          "Up to 36 in diameter",
+          "https://www.pdqmachine.com/"
+        ],
+        [
+          "Doosan Puma 800 lathes",
+          "https://www.pdqmachine.com/capabilities"
+        ]
+      ]
+    },
+    {
+      "name": "Liberty Precision",
+      "city": "Houston",
+      "fit": "parts with slots and ground faces",
+      "request": "Indicate the smallest internal corner and the permitted edge break. Ask how the operator protects the ground face during wire cutting and deburring.",
+      "features": [
+        "wire EDM",
+        "grinding"
+      ],
+      "links": [
+        "https://www.libertypc.com/",
+        "https://www.libertypc.com/"
+      ],
+      "scale": "Two Shifts",
+      "work": "Aerospace",
+      "standards": [
+        "ISO 9001:2015",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-libertypc.md",
+      "lack": "a burr limit at the point where the slot meets the ground face",
+      "specs": [
+        [
+          "deburring",
+          "https://www.libertypc.com/"
+        ],
+        [
+          "assembly solutions",
+          "https://www.libertypc.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Snapp Tool & Die",
+      "city": "El Paso",
+      "fit": "small parts requiring inspection",
+      "request": "Distinguish inspection resolution from the process spread. Request actual values from a comparable lot before assigning a narrow tolerance to every part in the release.",
+      "features": [
+        "Swiss",
+        "CNC Milling"
+      ],
+      "links": [
+        "https://snapptool.com/",
+        "https://snapptool.com/"
+      ],
+      "scale": "since 1985",
+      "work": "Medical",
+      "standards": [
+        "ISO 9001:2015"
+      ],
+      "tolerance": "0.0001 in inspection only",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-snapptool.md",
+      "lack": "a production tolerance corresponding to the inspection resolution",
+      "specs": [
+        [
+          "turning",
+          "https://snapptool.com/"
+        ],
+        [
+          "stainless steel",
+          "https://snapptool.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Lone Star Circuits",
+      "city": "Wylie",
+      "fit": "hardware alongside circuit boards",
+      "request": "Check whether the shop accepts stand-alone metal work. Give the board outline and mounting pattern so the programmer can check clearance near components.",
+      "features": [
+        "Haas VF3-SS",
+        "CNC machining"
+      ],
+      "links": [
+        "https://www.lonestarcircuits.com/machining",
+        "https://www.lonestarcircuits.com/machining"
+      ],
+      "scale": "Since 1986",
+      "work": "Military",
+      "standards": [
+        "ITAR registration",
+        "ISO 9001:2015",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "24 hours to 15+ days across services",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-lonestarcircuits.md",
+      "lack": "a separate delivery date for hardware without a board order",
+      "specs": [
+        [
+          "Aluminum",
+          "https://www.lonestarcircuits.com/machining"
+        ],
+        [
+          "40 × 20 in mill envelope",
+          "https://www.lonestarcircuits.com/machining"
+        ]
+      ]
+    },
+    {
+      "name": "Swissomation",
+      "city": "Fredericksburg",
+      "fit": "miniature turned parts",
+      "request": "Define burr size at the cross hole and specify a handling tray. A batch of tiny parts can be expensive to sort if they arrive tangled together.",
+      "features": [
+        "Swiss-type",
+        "CMM"
+      ],
+      "links": [
+        "https://www.swissomation.com/micro-machining/",
+        "https://www.swissomation.com/"
+      ],
+      "scale": "70 years",
+      "work": "Micro-Machining",
+      "standards": [
+        "ISO 9001 compliance claim",
+        "ITAR registration"
+      ],
+      "tolerance": "±.0001, units unspecified",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-3-21-1.jpg",
+          "caption": "A palm holds a batch of miniature parts",
+          "source": "https://www.swissomation.com/micro-machining/",
+          "kind": "source",
+          "width": 1280,
+          "height": 1001
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-swissomation.md",
+      "lack": "the measurement units beside the tightest figure we found",
+      "specs": [
+        [
+          "brass",
+          "https://www.swissomation.com/"
+        ],
+        [
+          "milling",
+          "https://www.swissomation.com/"
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Specialty Machine separates its grinding and cutting limits. The expiry dates on its documents also fall early in January. A longer blanket order needs a renewal check before the first production release.",
+  "buyer_note": "Ask for the cost of a pressure test and a dimensional report separately. A close bore can still leak through an intersecting passage.",
+  "others": "Swissomation completes the Texas group. These other shops remained outside the ranking because the available records did not establish enough separate capabilities for the work.",
+  "cost_note": "At fifty valve bodies the difference is USD 150. An omitted fixture seal or test setup worth USD 150 brings the offers level. Find out whether a replacement seal is charged once per campaign or again with every lot.",
+  "guide_title": "How should a Houston pilot transfer to a production machine?",
+  "guide": [
+    "On the five trial pieces, number each body before drilling the first cross passage. Record the fixture orientation so the inspector can relate a burr or an offset to a particular setup. Ask for photographs of the intersections that disappear when the plugs go in.",
+    "Keep the dimensional and leak records for the same serial number together. If the bore passes and the body leaks, the next step might involve the seat, the plug or the test rig. A single pass stamp on the carton gives the production team little to investigate.",
+    "When the larger order moves to a bar feeder or a different horizontal machine, ask for one part from each fixture position. Compare position numbers with the pilot report. Hold the next shipment if only one station produces a recurring mark. That narrows the investigation before the buyer has to sort a full truckload."
+  ]
+}

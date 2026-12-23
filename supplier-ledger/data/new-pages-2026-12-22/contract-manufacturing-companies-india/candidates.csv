@@ -1,0 +1,36 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+Bharat Forge,bharatforge.com,https://www.bharatforge.com/,2026-12-22,20,20,9,14,not tested,4,0,67,78.8,keep,machined heavy components
+Aequs,aequs.com,https://www.aequs.com/precision-machining/,2026-12-22,10,19,12,13,not tested,0,0,54,63.5,keep,machined aerospace brackets with a site approval requirement
+Sansera Engineering,sansera.in,https://sansera.in/,2026-12-22,0,19,13,14,not tested,2,1,49,57.6,keep,machined brackets from forged blanks
+VVDN Technologies,vvdntech.com,https://www.vvdntech.com/,2026-12-22,0,19,13,14,not tested,0,0,46,54.1,keep,cast electronics housings
+Happy Forgings,happyforgingsltd.com,https://happyforgingsltd.com/,2026-12-22,0,20,9,15,not tested,2,0,46,54.1,keep,parts needing dimensional and crack checks
+Azad Engineering,azad.in,https://azad.in/manufacturing-capability/,2026-12-22,0,20,12,14,not tested,0,0,46,54.1,keep,rotating parts in high-temperature alloys
+Craftsman Automation,craftsmanautomation.com,https://www.craftsmanautomation.com/capabilities.html,2026-12-22,0,19,13,13,not tested,0,0,45,52.9,keep,aluminium housings from prototype through production tooling
+Avalon Technologies,avalontec.com,https://www.avalontec.com/,2026-12-22,0,18,9,14,not tested,0,0,41,48.2,keep,integrated sheet metal cabinets
+HCP Wellness,hcpwellness.in,https://www.hcpwellness.in/manufacturing/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+FINN,finnindia.com,https://www.finnindia.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Acticon Life Sciences,acticonlifesciences.com,https://www.acticonlifesciences.com/about.php,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+JVS Healthcare,jvshealthcare.com,https://www.jvshealthcare.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Clarion,clarionindia.in,https://www.clarionindia.in/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Primacy Industries,primacyind.com,https://primacyind.com/about-us-primacy-industries-private-limited/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Pinnacle Life Science,pinnaclelifescience.com,https://pinnaclelifescience.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Hindustan Foods,hindustanfoodslimited.com,https://www.hindustanfoodslimited.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Syngene International,syngeneintl.com,https://www.syngeneintl.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Zetwerk,zetwerk.com,https://www.zetwerk.com/en-us/,2026-12-22,0,15,8,11,not tested,0,0,34,40.0,drop,The review covered Die Casting and CNC Machining. Fewer than four capabilities documented in this screening
+Jack Cosmetics,jackcosmetics.in,https://www.jackcosmetics.in/services/cosmetics-manufacturing/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Enaltec,enaltec.com,https://www.enaltec.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Maini Precision Products,jkmaini.com,https://www.jkmaini.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,The product list includes assemblies. We did not verify four manufacturing capabilities for this order from those examples.
+Windlas,windlas.com,https://windlas.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Suven Pharma,suvenpharm.com,https://www.cohance.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Dabur,dabur.com,https://www.dabur.com/private-labels,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Ambe Group,ambe-group.com,https://www.ambe-group.com/cmpl,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+9M India,9mindia.in,https://www.9mindia.in/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Vive Cosmetics,vivecosmetic.com,https://vivecosmetic.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Dynamatic Technologies,dynamatics.com,https://www.dynamatics.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,The group overview lists robotic machining across a multi-country business. We could not place four relevant capabilities at an Indian operation from that page.
+Kaynes Technology,kaynestechnology.co.in,https://www.kaynestechnology.co.in/,2026-12-22,0,15,0,10,not tested,0,0,25,29.4,drop,The review covered PCBA and Box Build. Fewer than four capabilities documented in this screening
+Cremon Cosmetics,cremoncosmetics.in,https://cremoncosmetics.in/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Divis Laboratories,divislabs.com,https://www.divislabs.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Akums,akums.in,https://www.akums.in/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Dermat India,dermatindia.com,https://dermatindia.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
+Dixon Technologies,dixoninfo.com,https://www.dixoninfo.com/,2026-12-22,0,9,4,7,not tested,0,0,20,23.5,drop,The review covered Assembly. Fewer than four capabilities documented in this screening
+Jubilant Pharmova,jubilantpharmova.com,https://www.jubilantpharmova.com/,2026-12-22,0,0,0,0,not tested,0,0,0,0.0,drop,Outside the industrial parts and equipment scope. Excluded before scoring.
