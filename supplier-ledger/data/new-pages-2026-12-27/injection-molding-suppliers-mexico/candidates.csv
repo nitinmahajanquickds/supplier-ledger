@@ -1,0 +1,32 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+Viant Mexico,viantmedical.com,https://viantmedical.com/company/locations/mexico/,2026-12-27,0,19,9,13,not tested,0,0,41,48.2,keep,finished medical devices molded and assembled in one plant
+Phillips Medisize,phillipsmedisize.com,https://phillipsmedisize.com/location/queretaro-mexico/,2026-12-27,0,16,13,11,not tested,0,0,40,47.1,keep,two- and three-shot parts for medical and automotive
+TIMS Mexico,timsmexico.com,https://www.timsmexico.com/injection-molding/,2026-12-27,0,18,12,9,not tested,0,0,39,45.9,keep,large cosmetic parts and automotive light guides
+Westfall Technik,westfalltechnik.com,https://westfalltechnik.com/tijuana-mex/,2026-12-27,0,18,12,8,not tested,0,0,38,44.7,keep,medical parts molded in a Class 8 cleanroom
+Engineered Plastic Components (EPC),epcmfg.com,https://www.epcmfg.com/reynosa.html,2026-12-27,0,15,11,6,not tested,0,0,32,37.6,keep,appliance parts that need two-shot molding and welding
+Bemis de México,bemisdemexico.com,https://www.bemisdemexico.com/nosotros.html,2026-12-27,0,12,12,7,not tested,0,0,31,36.5,keep,"very large parts up to 3,600-ton presses"
+Liant Technologies,lianttechnologies.com,https://lianttechnologies.com/,2026-12-27,0,16,4,9,not tested,0,0,29,34.1,keep,small automotive overmolded parts with copper inserts
+EVCO Plastics de Mexico,evcoplastics.com,https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico,2026-12-27,0,12,9,4,not tested,0,0,25,29.4,keep,"large parts up to 2,500 tons near Monterrey"
+PDM Plastics,makeitplastic.com,https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/,2026-12-27,0,13,6,5,not tested,0,0,24,28.2,keep,two-shot parts and mold transfers into Juárez
+Mutsutech,mutsutech.com.mx,https://www.mutsutech.com.mx/aboutus.php,2026-12-27,0,10,12,1,not tested,0,0,23,27.1,keep,decorated parts from two border plants
+KS Plastics,ksplastic.com,https://www.ksplastic.com/facilities/injection-molding-mexico/,2026-12-27,0,8,4,3,not tested,0,0,15,17.6,drop,Tijuana plant page names industries but too few press or process facts
+TPM,tpmmfg.com,https://tpmmfg.com/tpm-juarez-large-tonnage-injection-molding-built-for-scale-complexity-and-partnership/,2026-12-27,0,8,4,3,not tested,0,0,15,17.6,drop,"Juárez page gives 1,400-ton+ capability; other plant facts are spread across a 2024 overview"
+Techniplas,techniplas.com,https://www.techniplas.com/locations/monterrey/,2026-12-27,0,7,8,4,not tested,0,0,19,22.4,drop,"Monterrey page cites ISO/TS 16949:2009, an outdated certificate"
+Tutamen,tutamen.com,https://tutamen.com/facilities/tijuana/,2026-12-27,0,6,8,3,not tested,0,0,17,20.0,drop,Plastic injection is one of four plants; press list not found
+DuPont Spectrum Reynosa,spectrumplastics.com,https://www.spectrumplastics.com/about/company/locations/reynosa-mexico/,2026-12-27,0,7,6,4,not tested,0,0,17,20.0,drop,10 molding lines; assembly-led medical site
+ANA Global,ana-global.com,https://ana-global.com/about-ana-global/,2026-12-27,0,8,8,3,not tested,0,0,19,22.4,drop,"120+ machines across five Mexico plants, not broken out by plant"
+Atto,atto.mx,https://atto.mx/en/,2026-12-27,0,6,2,2,not tested,0,0,10,11.8,drop,Monterrey molder up to 400 tons; few dated plant facts
+KB Components Mexico,kbcomponents.com,https://www.kbcomponents.com/locations/mexico/,2026-12-27,0,5,6,4,not tested,0,0,15,17.6,drop,Puebla and Irapuato; press tonnage not published
+Brecher Manufacturing,brechermfg.com,https://brechermfg.com/injection-molding-in-tijuana-mexico/,2026-12-27,0,3,1,2,not tested,0,0,6,7.1,drop,Sourcing office with partners; own presses not shown
+Molded Devices,moldeddevices.com,https://www.moldeddevices.com/our-facilities/mexico/,2026-12-27,0,5,3,3,not tested,0,0,11,12.9,drop,Contract manufacturing facility; molding detail thin
+Groupe JBT,groupejbt.com,https://en.groupejbt.com/_files/ugd/c8d485_b0e98d770f594f0d998b42c9c5136322.pdf,2026-12-27,0,4,2,3,not tested,0,0,9,10.6,drop,Group brochure; Mexico plant not described on its own
+Formula Plastics,formulaplastics.com,https://formulaplastics.com/wp-content/uploads/2021/06/CapabilitiesBrochureFINAL.pdf,2026-12-27,0,7,6,3,not tested,0,0,16,18.8,drop,"Tecate source is a 2021 brochure, too old to rank"
+Cadrex,cadrex.com,https://www.cadrex.com/plastic-injection-molding,2026-12-27,0,5,2,2,not tested,0,0,9,10.6,drop,Molding page does not tie capabilities to a Mexico plant
+Flambeau,flambeau.com,https://www.flambeau.com/facility-locations/saltillo-mexico/,2026-12-27,0,7,6,2,not tested,0,0,15,17.6,drop,Saltillo has 12 injection presses beside 20 blow-molding presses
+Clayens Saltillo,clayens.com,https://www.clayens.com/implantations/clayens-saltillo,2026-12-27,0,6,1,3,not tested,0,0,10,11.8,drop,Thermoset specialist; plant size not published
+IMP México,impmex.com,https://impmex.com/,2026-12-27,0,6,4,1,not tested,0,0,11,12.9,drop,Three Juárez plants; press list not published
+Accudyn,accudyn.com,https://www.accudyn.com/accurate/,2026-12-27,0,4,1,2,not tested,0,0,7,8.2,drop,Chihuahua plant named without press or process detail
+AdvancTEK,advanctek.com,https://www.advanctek.com/plastic-manufacturing-company-in-saltillo-mexico/,2026-12-27,0,6,3,3,not tested,0,0,12,14.1,drop,Saltillo campus is trim and thermoforming-led
+IMSSA,grupoimssa.com,https://grupoimssa.com/ES/services/plastic-injection.html,2026-12-27,0,7,4,1,not tested,0,0,12,14.1,drop,"Juárez press list to 1,250 tons; few named jobs"
+Plásticos e Inyectores de Saltillo,plasticoseinyectores.com,https://www.plasticoseinyectores.com/,2026-12-27,0,5,3,2,not tested,0,0,10,11.8,drop,21 presses to 350 tons; blow molding alongside
+Wattera,wattera.com,https://wattera.com/,2026-12-27,0,9,5,1,not tested,0,0,15,17.6,drop,30 machines and finishing in Juárez; no named work
