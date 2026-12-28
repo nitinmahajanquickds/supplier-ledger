@@ -89,7 +89,7 @@
    "Local sourcing guide citations"
   ]
  },
- "interpretation": "The scores reward what each shop publishes, so a capable shop with a thin website can rank below it deserves. Modern Industries leads on size and range. Powill and Precision Aero lead on documented specialist processes. Nobody earns certificate points: no shop links an issuer's certificate with an expiry date.",
+ "interpretation": "The scores reward what each shop publishes, so a capable shop with a thin website can rank lower than it deserves. Modern Industries leads on size and range. Powill and Precision Aero lead on documented specialist processes. Nobody earns certificate points: no shop links an issuer's certificate with an expiry date.",
  "buyer_note": "Most Phoenix shops on this list serve aerospace and defense first. A commercial job may wait behind a flight part, so ask where yours sits in the queue.",
  "others": "Beyond Modern Industries, Powill and the rest of the top 10, we checked 22 more shops. Most publish too few capability facts, cite an outdated certificate, or have no website beyond LinkedIn.",
  "cost_note": "In this example the higher-setup quote wins above about 340 parts. Ask both shops whether the fixture is yours to keep if you move the job.",
@@ -118,7 +118,24 @@
    "standards": [],
    "tolerance": "",
    "lead": "",
-   "images": [],
+   "images": [
+    {
+     "file": "sl10-modern-vertical-turning-row.jpg",
+     "width": 1600,
+     "height": 1200,
+     "kind": "in-use",
+     "source": "https://www.modinds.com/ModMachining.html",
+     "caption": "A row of vertical turning centers on the shop floor at Modern Industries, with a programming desk beside them"
+    },
+    {
+     "file": "sl10-modern-wire-edm.jpg",
+     "width": 1287,
+     "height": 965,
+     "kind": "in-use",
+     "source": "https://www.modinds.com/ModMachining.html",
+     "caption": "FANUC wire EDM machines in the machining area at Modern Industries"
+    }
+   ],
    "fact_file": "knowledge/competitors/sl-modinds.md",
    "lack": "a certificate or a tolerance figure on its machining page",
    "specs": [
@@ -433,24 +450,7 @@
    "standards": [],
    "tolerance": "",
    "lead": "",
-   "images": [
-    {
-     "file": "sl10-tn-machining-floor.jpg",
-     "width": 483,
-     "height": 293,
-     "kind": "in-use",
-     "source": "https://tnmachining.com/facilities/",
-     "caption": "Haas mills running with parts on the bench at T-N Machining"
-    },
-    {
-     "file": "sl10-tn-haas-vf2-parts.jpg",
-     "width": 483,
-     "height": 293,
-     "kind": "in-use",
-     "source": "https://tnmachining.com/facilities/",
-     "caption": "A Haas VF2 at T-N Machining with a tray of machined parts"
-    }
-   ],
+   "images": [],
    "fact_file": "knowledge/competitors/sl-tnmachining.md",
    "lack": "certificates and part-size limits",
    "specs": [

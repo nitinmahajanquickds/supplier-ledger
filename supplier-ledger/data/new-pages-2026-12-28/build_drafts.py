@@ -184,12 +184,13 @@ def render(folder):
     for t in vendors[0]["features"]:
         other = next(x for x in vendors[1:] if t.lower() not in [s.lower() for s in x["features"]])
         feature_study["ours_unique"].append(dict(feature=t,term=t,vs_gap=f"{other['name']} leads with {' and '.join(other['features'])} on its page ({DAY}); ask both how they run {t} for your part."))
+    rank = {v["name"]: i for i, v in enumerate(vendors)}
     scan = json.loads((folder / "signals.json").read_text()) if (folder / "signals.json").exists() else None
     if scan:
         assert scan["checked"] == DATE, "signals.json must be dated with the batch"
         rows = [[esc(x["name"]), "Named" if x["chatgpt"] else "Not named", "Named" if x["ai_mode"] else "Not named",
                  (f'{x["rating"]} from {x["reviews"]} reviews' if x["rating"] is not None else "No listing matched to its website")]
-                for x in scan["suppliers"]]
+                for x in sorted(scan["suppliers"], key=lambda x: rank.get(x["name"], 99))]
         scan_note = 'The results are under <a href="#ai-scan">AI answers and Google reviews</a>.'
         gpt_names = [x["name"] for x in scan["suppliers"] if x["chatgpt"]]
         aim_names = [x["name"] for x in scan["suppliers"] if x["ai_mode"]]
