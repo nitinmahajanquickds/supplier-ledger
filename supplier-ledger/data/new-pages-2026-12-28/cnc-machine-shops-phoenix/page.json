@@ -15,7 +15,7 @@
  "example": {
   "item": "manifold",
   "currency": "USD",
-  "quantity": 400,
+  "quantity": 200,
   "setup_a": 6500,
   "unit_a": 38.0,
   "setup_b": 1800,
@@ -133,6 +133,51 @@
     [
      "abrasive waterjet, 6 x 12 ft",
      "https://www.modinds.com/ModMachining.html"
+    ]
+   ]
+  },
+  {
+   "name": "Mesa Custom Machining",
+   "city": "Gilbert",
+   "fit": "small turned parts in volume on Swiss lathes",
+   "request": "Ask which certificate covers defense and space work since the 2025 change of owner. Ask for the bar size and length limits on the Swiss lathes that are free.",
+   "features": [
+    "Swiss turning on Citizen lathes",
+    "milling of parts up to 1,300 x 900 mm"
+   ],
+   "links": [
+    "https://mesacustom.com/",
+    "https://mesacustom.com/"
+   ],
+   "scale": "25,000 sq ft production facility",
+   "work": "Paintball, firearm and racing parts; defense and space since 2025",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl10-mesa-custom-housing.jpg",
+     "width": 1600,
+     "height": 1200,
+     "kind": "source",
+     "source": "https://mesacustom.com/",
+     "caption": "A machined housing shown on Mesa Custom Machining's site"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-mesacustom.md",
+   "lack": "a certificate or a tolerance figure",
+   "specs": [
+    [
+     "Swiss capacity 20 to 32 mm, up to 320 mm long",
+     "https://mesacustom.com/"
+    ],
+    [
+     "DMG Mori mill-turn with live tooling",
+     "https://mesacustom.com/"
+    ],
+    [
+     "machining of castings",
+     "https://mesacustom.com/"
     ]
    ]
   },
@@ -258,51 +303,6 @@
    ]
   },
   {
-   "name": "Mesa Custom Machining",
-   "city": "Gilbert",
-   "fit": "small turned parts in volume on Swiss lathes",
-   "request": "Ask which certificate covers defense and space work since the 2025 change of owner. Ask for the bar size and length limits on the Swiss lathes that are free.",
-   "features": [
-    "Swiss turning on Citizen lathes",
-    "milling of parts up to 1,300 x 900 mm"
-   ],
-   "links": [
-    "https://mesacustom.com/",
-    "https://mesacustom.com/"
-   ],
-   "scale": "25,000 sq ft, founded 1987",
-   "work": "Paintball, firearm and racing parts; defense and space since 2025",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [
-    {
-     "file": "sl10-mesa-custom-housing.jpg",
-     "width": 1600,
-     "height": 1200,
-     "kind": "source",
-     "source": "https://mesacustom.com/",
-     "caption": "A machined housing shown on Mesa Custom Machining's site"
-    }
-   ],
-   "fact_file": "knowledge/competitors/sl-mesacustom.md",
-   "lack": "a certificate or a tolerance figure",
-   "specs": [
-    [
-     "Swiss capacity 20 to 32 mm, up to 320 mm long",
-     "https://mesacustom.com/"
-    ],
-    [
-     "DMG Mori mill-turn with live tooling",
-     "https://mesacustom.com/"
-    ],
-    [
-     "machining of castings",
-     "https://mesacustom.com/"
-    ]
-   ]
-  },
-  {
    "name": "Flathers Precision Phoenix",
    "city": "Chandler",
    "fit": "small milled parts with very tight local tolerances",
@@ -378,7 +378,7 @@
   },
   {
    "name": "Innovia Manufacturing",
-   "city": "Phoenix and Chandler",
+   "city": "Chandler",
    "fit": "thin-walled turned and milled parts with kitting and assembly",
    "request": "Ask for its machine list with travels and how it fixtures thin walls. Ask for both certificates with issuer and expiry.",
    "features": [
@@ -416,6 +416,59 @@
    ]
   },
   {
+   "name": "T-N Machining",
+   "city": "Phoenix",
+   "fit": "mixed milling, lathe and Swiss work for small and medium parts",
+   "request": "Ask for its quality certificate before aerospace or medical work. Ask for the largest part the VF4 takes in 5-axis.",
+   "features": [
+    "5-axis milling on Haas VF2 and VF4",
+    "Swiss-type turning"
+   ],
+   "links": [
+    "https://tnmachining.com/facilities/",
+    "https://tnmachining.com/facilities/"
+   ],
+   "scale": "Machining, deburring and tooling services",
+   "work": "Aerospace components, medical devices and tools",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl10-tn-machining-floor.jpg",
+     "width": 483,
+     "height": 293,
+     "kind": "in-use",
+     "source": "https://tnmachining.com/facilities/",
+     "caption": "Haas mills running with parts on the bench at T-N Machining"
+    },
+    {
+     "file": "sl10-tn-haas-vf2-parts.jpg",
+     "width": 483,
+     "height": 293,
+     "kind": "in-use",
+     "source": "https://tnmachining.com/facilities/",
+     "caption": "A Haas VF2 at T-N Machining with a tray of machined parts"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-tnmachining.md",
+   "lack": "certificates and part-size limits",
+   "specs": [
+    [
+     "Mitutoyo CMM",
+     "https://tnmachining.com/facilities/"
+    ],
+    [
+     "Doosan Puma lathes",
+     "https://tnmachining.com/facilities/"
+    ],
+    [
+     "five SMEC lathes",
+     "https://tnmachining.com/facilities/"
+    ]
+   ]
+  },
+  {
    "name": "Liberty Precision Works",
    "city": "Tempe",
    "fit": "5-axis prototypes and short runs from a small certified shop",
@@ -447,59 +500,6 @@
     [
      "high-temperature alloys and composites",
      "https://www.libertyprecisionworks.com/cnc-machining"
-    ]
-   ]
-  },
-  {
-   "name": "T-N Machining",
-   "city": "Phoenix",
-   "fit": "mixed milling, lathe and Swiss work for small and medium parts",
-   "request": "Ask for its quality certificate before aerospace or medical work. Ask for the largest part the VF4 takes in 5-axis.",
-   "features": [
-    "5-axis milling on Haas VF2 and VF4",
-    "Swiss-type turning"
-   ],
-   "links": [
-    "https://tnmachining.com/facilities/",
-    "https://tnmachining.com/facilities/"
-   ],
-   "scale": "Machining, deburring and tooling services",
-   "work": "Aerospace components, medical devices and tools",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [
-    {
-     "file": "sl10-tn-machining-floor.jpg",
-     "width": 483,
-     "height": 293,
-     "kind": "in-use",
-     "source": "https://tnmachining.com/facilities/",
-     "caption": "Lathes and mills running with parts on the bench at T-N Machining"
-    },
-    {
-     "file": "sl10-tn-haas-vf2-parts.jpg",
-     "width": 483,
-     "height": 293,
-     "kind": "in-use",
-     "source": "https://tnmachining.com/facilities/",
-     "caption": "A Haas VF2 at T-N Machining with a tray of machined parts"
-    }
-   ],
-   "fact_file": "knowledge/competitors/sl-tnmachining.md",
-   "lack": "certificates and part-size limits",
-   "specs": [
-    [
-     "Mitutoyo CMM",
-     "https://tnmachining.com/facilities/"
-    ],
-    [
-     "Doosan Puma lathes",
-     "https://tnmachining.com/facilities/"
-    ],
-    [
-     "five SMEC lathes",
-     "https://tnmachining.com/facilities/"
     ]
    ]
   }

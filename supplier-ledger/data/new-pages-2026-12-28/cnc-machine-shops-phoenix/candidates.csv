@@ -1,14 +1,14 @@
 supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
-Modern Industries,modinds.com,https://www.modinds.com/ModMachining.html,2026-12-28,0,20,15,10,not tested,0,0,45,52.9,keep,large aluminum and steel parts that need big horizontal or 5-axis machines
+Modern Industries,modinds.com,https://www.modinds.com/ModMachining.html,2026-12-28,0,20,15,10,not tested,7,0,52,61.2,keep,large aluminum and steel parts that need big horizontal or 5-axis machines
+Mesa Custom Machining,mesacustom.com,https://mesacustom.com/,2026-12-28,0,18,12,9,not tested,4,0,43,50.6,keep,small turned parts in volume on Swiss lathes
 Powill Manufacturing & Engineering,powill.com,https://www.powill.com/about/,2026-12-28,0,19,9,13,not tested,0,0,41,48.2,keep,"hardened shafts and bores that need grinding, honing or hard turning"
-Precision Aero,paeroco.com,https://www.paeroco.com/manufacturing-capabilities/,2026-12-28,0,21,12,8,not tested,0,0,41,48.2,keep,"high-mix prismatic parts on pallet-fed horizontals, plus exotic materials such as sapphire"
+Precision Aero,paeroco.com,https://www.paeroco.com/manufacturing-capabilities/,2026-12-28,0,20,12,8,not tested,0,0,40,47.1,keep,"high-mix prismatic parts on pallet-fed horizontals, plus exotic materials such as sapphire"
 Falcon CNC,falconcncllc.com,https://falconcncllc.com/,2026-12-28,0,17,10,13,not tested,0,0,40,47.1,keep,"flight-critical rocket engine parts in Inconel, Monel and titanium"
-Mesa Custom Machining,mesacustom.com,https://mesacustom.com/,2026-12-28,0,18,12,9,not tested,0,0,39,45.9,keep,small turned parts in volume on Swiss lathes
 Flathers Precision Phoenix,flathersprecisionphoenix.com,https://www.flathersprecisionphoenix.com/cnc-milling-services,2026-12-28,0,17,11,8,not tested,0,0,36,42.4,keep,small milled parts with very tight local tolerances
 Ignova Mechanical,ignovamech.com,https://ignovamech.com/precision-machining,2026-12-28,0,17,9,9,not tested,0,0,35,41.2,keep,aerospace and semiconductor parts with outside special processes managed for you
 Innovia Manufacturing,innoviamanufacturing.com,https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining,2026-12-28,0,15,7,10,not tested,0,0,32,37.6,keep,thin-walled turned and milled parts with kitting and assembly
+T-N Machining,tnmachining.com,https://tnmachining.com/facilities/,2026-12-28,0,14,8,6,not tested,0,3,31,36.5,keep,"mixed milling, lathe and Swiss work for small and medium parts"
 Liberty Precision Works,libertyprecisionworks.com,https://www.libertyprecisionworks.com/cnc-machining,2026-12-28,0,13,5,11,not tested,0,0,29,34.1,keep,5-axis prototypes and short runs from a small certified shop
-T-N Machining,tnmachining.com,https://tnmachining.com/facilities/,2026-12-28,0,14,8,6,not tested,0,0,28,32.9,keep,"mixed milling, lathe and Swiss work for small and medium parts"
 Uni-Tek,uni-tek.com,https://www.uni-tek.com/about-us/,2026-12-28,0,14,8,4,not tested,0,0,26,30.6,drop,About page dated 2016 cites the superseded AS9100 Rev C
 Arcas Machine,arcasmachine.com,https://www.arcasmachine.com/capabilities,2026-12-28,0,10,5,6,not tested,0,0,21,24.7,drop,Fewer than four dated capability facts we could confirm
 Team Engineering,team-engineering.com,https://www.team-engineering.com/,2026-12-28,0,9,5,8,not tested,0,0,22,25.9,drop,Mostly sheet metal; no machine list for CNC work

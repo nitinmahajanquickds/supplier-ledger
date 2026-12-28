@@ -1,16 +1,17 @@
-"""SL-009: Top 10 injection molding suppliers in Mexico (Supplier Ledger), checked 27 Dec 2026.
+"""SL-009: Top 10 injection molding suppliers in Mexico (Supplier Ledger), checked 28 Dec 2026.
 
 Writes injection-molding-suppliers-mexico/{page.json,candidates.csv,evidence.csv}. Every capability quote below was
-read on the supplier's own page on 27 Dec 2026 (Exa page fetch). Scores follow
+read on the supplier's own page on 28 Dec 2026 (Exa page fetch). Scores follow
 88v-brain projects/b2b-leads/marketing/content/supplier-list-method.md. No supplier was contacted.
 """
-import csv
 import json
 from pathlib import Path
 
+from sl_common import write
+
 ROOT = Path(__file__).resolve().parent
 SLUG = "injection-molding-suppliers-mexico"
-D = "2026-12-27"
+D = "2026-12-28"
 OUT = ROOT / SLUG
 
 # name, domain, city, source url, fit, features[(claim, quote)], specs[(claim, quote)], extra evidence rows,
@@ -39,6 +40,7 @@ S = [
       work_quote="finished medical devices across interventional, surgical technologies, diagnostics, and drug delivery applications",
       scale_quote="Known for: 24/7 molding operations, scientific injection molding, automation-heavy production",
       standards=["ISO 13485"], std_quote="Certifications: ISO 13485:2016 Certified; FDA Registered; IMMEX / Maquila compliant",
+      extra=[("scale or history", "Class 8 cleanroom", "Environment: Class 8 cleanroom, white room, 24×7 metrology lab")],
       lack="a press count, tonnage range or floor area for the Tijuana site",
       request="Ask which presses run in the Class 8 cleanroom and their tonnage. Ask for the IQ, OQ and PQ plan for your mold before it ships.",
       scores=(19, 9, 13),
@@ -53,6 +55,9 @@ S = [
              ("needle insertion, gluing and UV curing", "Needle Insertion, Gluing and UV Curing")],
       scale="464,057 sq ft, 600 m² Class 8 cleanroom", work="Infusion sets, sunroof components, key fobs",
       work_quote="Infusion Sets", scale_quote="464,057 ft2 (43,110 m2)",
+      extra=[("scale or history", "600 m² Class 8 cleanroom", "Class 8: 6,458 ft2 (600 m2)"),
+             ("work reference", "Sunroof components", "Sunroof Components"),
+             ("work reference", "Key fobs", "Interior Parts and Key Fobs")],
       standards=["ISO 13485", "IATF 16949", "ISO 14001"], std_quote="ISO 13485 ISO 14001 IATF 16949 UL Clean Industry (PROFEPA)",
       lack="a press count or tonnage range",
       request="Ask how many presses fit your part's clamp force and whether the 2K/3K cells are in the cleanroom. Ask for the FDA registration number for the site.",
@@ -69,6 +74,8 @@ S = [
       work_quote="serving demanding industrial programs in automotive, home appliances, electronics, and industrial sectors",
       scale_quote="With over 60 injection molding machines ranging from 50T to 2,400T, and in-house tooling capability",
       scale_url=TW, work_url=TW,
+      extra=[("scale or history", "160,000 sq ft over two plants", "160K Total Sq Ft", TW),
+             ("scale or history", "Two plants", "Two facilities. One team.", TW)],
       standards=["IATF 16949", "ISO 9001"], std_quote="under IATF 16949 and ISO 9001 certified quality systems", std_url=TW,
       lack="a cleanroom or a medical quality certificate",
       request="Name the plant that will run your tool. Ask which press over 2,000T is free and whether RHCM fits your resin.",
@@ -83,6 +90,7 @@ S = [
       scale="75,000 sq ft, 5,700 sq ft Class 8 cleanroom", work="Medical kit assembly",
       work_quote="Ultrasonic welding; Hot Stamping, Heat Stake, Medical Kit Assembly",
       scale_quote="75,000 Sq.Ft. Manufacturing Site (Including Clean room & Secondary)",
+      extra=[("scale or history", "5,700 sq ft Class 8 cleanroom", "5,700Sq. Ft. is Class 8 Clean Room/ Class 7 tent.")],
       standards=["ISO 13485"], std_quote="ISO 13485: 2016 Registrar Intertek",
       lack="named customer work, part sizes or tolerances",
       request="Ask which of the six cleanroom presses fits your tool. Ask for an RJG process sheet from a similar part.",
@@ -96,6 +104,7 @@ S = [
              ("24 presses from 50 to 850 tons", "24 Presses 50-850 Ton")],
       scale="100,000 sq ft, 24/7 operation", work="Appliance industry",
       work_quote="This plant serves mainly the appliance industry", scale_quote="100,000 sq ft",
+      extra=[("scale or history", "24/7 operation", "24/7 operation")],
       standards=["IATF 16949"], std_quote="IATF 16949 Certified",
       lack="a cleanroom, a tolerance figure or medical work",
       request="Ask for a two-shot sample from the Reynosa presses and the weld test method for your joint.",
@@ -111,6 +120,7 @@ S = [
       scale="More than 34,000 m², opened 1999", work="Toilet seats, medical products, contract molding",
       work_quote="donde se manufacturan productos para las divisiones de Asientos Sanitarios, Productos Médicos y Contract Group",
       scale_quote="ofrece hoy más de 34,000 m2",
+      extra=[("scale or history", "Opened 1999", "EN 1999 SE INAUGURÓ LA PLANTA PRODUCTORA EN MÉXICO")],
       standards=["ISO 9001", "ISO 13485"], std_quote="ISO 9001:2015 ISO 13485:2016",
       lack="a tolerance figure, a tool room or secondary operations on the plant page",
       request="Ask how much contract capacity is left beside the seat and medical divisions, and which press size your part needs.",
@@ -125,6 +135,8 @@ S = [
       scale="9 Arburg presses, 12 industrial robots", work="Shifters, HMI panels, EV power components",
       work_quote="Shifters, paneles HMI, iluminación interior, botones, trim",
       scale_quote="12 robots industriales 3 cobots 11 celdas auto",
+      extra=[("process", "100 to 300 t tonnage range", "100–300 t Rango de tonelaje"),
+             ("work reference", "EV power components", "Integración de cobre, insertos y materiales de ingeniería para aplicaciones ICE, híbridas y EV")],
       standards=["IATF 16949", "ISO 9001", "ISO 14001"], std_quote="IATF 16949 ISO 9001 ISO 14001",
       lack="presses above 300 tons and any non-automotive references beyond a general offer",
       request="Ask for a dielectric test record from a busbar overmold and the cycle time on the 10-ton micro press.",
@@ -137,9 +149,9 @@ S = [
              ("robotics and automation", "Robotics and automation")],
       scale="71,000 sq ft, 21 molding machines", work="Large part molding, contract manufacturing",
       work_quote="Large part molding", scale_quote="71,000 square feet",
+      extra=[("scale or history", "21 molding machines", "21 plastic injection molding machines")],
       standards=["ISO 9001", "TS 16949"], std_quote="Certified to ISO9001/TS 16949",
       lack="named customer work or a cleanroom; the plant page cites TS 16949, a standard replaced by IATF 16949 in 2016",
-      requests=None,
       request="Ask for the current IATF 16949 certificate, since the page still cites TS 16949, and which press runs your part.",
       scores=(12, 9, 4)),
  dict(name="PDM Plastics", domain="makeitplastic.com", city="Juárez", url=PD,
@@ -151,7 +163,9 @@ S = [
       scale="13 presses in Juárez", work="Housings, covers and structural parts",
       work_quote="Representative applications may include housings and covers, structural and mechanical components",
       scale_quote="13 injection molding machines",
-      standards=["ISO 9001", "IATF 16949"], std_quote="our Juárez facility is also IATF 16949 certified",
+      standards=["ISO 9001", "IATF 16949"], std_quote="PDM’s Montana and Juárez facilities are ISO 9001 certified, and our Juárez facility is also IATF 16949 certified",
+      extra=[("process", "Mold transfer support", "PDM also supports established tooling and production transfers"),
+             ("process", "45 to 1,400 ton press range", "45–1,400 ton press range")],
       lack="an in-house tool room in Juárez; the page lists tool repair coordination",
       request="Ask who repairs your mold in Juárez and how long a repair takes. Ask for a transfer plan if you are moving an existing tool.",
       scores=(13, 6, 5),
@@ -200,43 +214,6 @@ DROPS = [
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
-    ev, cand, sup = [], [], []
-    for s in S:
-        n, u = s["name"], s["url"]
-        ev.append([n, "identity", n, u, D, n])
-        ev.append([n, "location", s["city"], u, D, s["city"]])
-        for c, q in s["features"] + s["specs"]:
-            ev.append([n, "process", c, u, D, q])
-        ev.append([n, "scale or history", s["scale"], s.get("scale_url", u), D, s["scale_quote"]])
-        ev.append([n, "work reference", s["work"], s.get("work_url", u), D, s["work_quote"]])
-        for st in s["standards"]:
-            ev.append([n, "standard mentioned", st, s.get("std_url", u), D, s["std_quote"]])
-        ev.append([n, "price review", "No comparable job price located on reviewed pages", u, D, "Review scope: " + u])
-        images = []
-        for im in s.get("images", []):
-            ev.append([n, "illustration", im["caption"], u, D, "Photo on the supplier's own plant page"])
-            images.append(dict(im, source=u))
-        p, c, w = s["scores"]
-        raw = p + c + w
-        cand.append([n, s["domain"], u, D, 0, p, c, w, "not tested", 0, 0, raw, round(raw * 100 / 85, 1), "keep", s["fit"]])
-        sup.append(dict(name=n, city=s["city"], fit=s["fit"], request=s["request"],
-                        features=[f for f, _ in s["features"]], links=[u, u], scale=s["scale"], work=s["work"],
-                        standards=s["standards"], tolerance="", lead="", images=images,
-                        fact_file=f"knowledge/competitors/sl-{s['domain'].split('.')[0]}.md", lack=s["lack"],
-                        specs=[[x, u] for x, _ in s["specs"]]))
-    for n, dom, u, p, c, w, why in DROPS:
-        raw = p + c + w
-        cand.append([n, dom, u, D, 0, p, c, w, "not tested", 0, 0, raw, round(raw * 100 / 85, 1), "drop", why])
-    keep = cand[:len(S)]
-    assert [r[11] for r in keep] == sorted([r[11] for r in keep], reverse=True), [r[11] for r in keep]
-    assert all(r[11] < keep[-1][11] for r in cand[len(S):]), "a dropped candidate outscores the last pick"
-    hdr = ["supplier", "domain", "source_url", "checked", "certifications", "process", "capacity", "proof", "responsiveness",
-           "reputation", "ai_visibility", "raw_85", "score_100", "decision", "reason"]
-    with (OUT / "candidates.csv").open("w", newline="") as f:
-        csv.writer(f).writerows([hdr] + cand)
-    with (OUT / "evidence.csv").open("w", newline="") as f:
-        csv.writer(f).writerows([["supplier", "field", "claim", "url", "checked", "quote"]] + ev)
     page = {
         "id": "SL-009",
         "url": f"https://suppliers.rankcitations.com/{SLUG}/",
@@ -247,11 +224,11 @@ def main():
                       "Cleanroom and medical certificates sit at only a few plants"],
         "scenario": [
             "A US buyer wants to move a glass-filled nylon housing from a molder in Ohio to Mexico. The tool needs a 350-ton press, the part has a brass insert, and the assembly plant that uses it is in Juárez. Asking every molder in the country for a quote wastes three weeks. The first question is which plants run a press that fits the tool, inside a day's drive of the assembly line.",
-            "For that job, start with PDM Plastics and TIMS in Juárez, which both list insert molding. For a medical housing, the field narrows to the Tijuana and Querétaro plants with ISO 13485 and a cleanroom: Viant, Westfall Technik and Phillips Medisize. For a 2,000-ton part, only TIMS, EVCO and Bemis list presses that large."],
+            "For that job, start with PDM Plastics and TIMS in Juárez, which both list insert molding. For a medical housing, the field narrows to the plants with ISO 13485 and a Class 8 cleanroom: Viant, Westfall Technik and Phillips Medisize, plus Bemis de México near Monterrey. For a 2,000-ton part, only TIMS, EVCO and Bemis list presses that large."],
         "example": {"item": "housing", "currency": "USD", "quantity": 5000, "setup_a": 42000, "unit_a": 1.1, "setup_b": 14000, "unit_b": 1.85},
         "faq": [
             ["Where are most injection molders in Mexico?", "The plants on this list sit in three clusters: the border (Tijuana, Juárez, Reynosa), the north-east around Monterrey and Saltillo, and the Bajío around Querétaro. Pick the cluster nearest the plant that uses the part, since that sets freight and how fast a bad lot comes back."],
-            ["Which Mexican molders have a cleanroom?", "On the pages we read on 27 Dec 2026, Viant (Tijuana), Westfall Technik (Tijuana), Phillips Medisize (Querétaro) and Bemis de México (Nuevo León) list a Class 8 cleanroom. Ask which presses sit inside it, since a cleanroom rarely holds the whole press floor."],
+            ["Which Mexican molders have a cleanroom?", "On the pages we read on 28 Dec 2026, Viant (Tijuana), Westfall Technik (Tijuana), Phillips Medisize (Querétaro) and Bemis de México (Nuevo León) list a Class 8 cleanroom. Ask which presses sit inside it, since a cleanroom rarely holds the whole press floor."],
             ["Who can mold very large parts in Mexico?", "Bemis de México lists presses up to 3,600 tons, EVCO up to 2,500 tons and TIMS up to 2,400 tons. Check that the large press is free for your volume before you send the tool."],
             ["Can I move my existing mold to Mexico?", "Yes. PDM Plastics describes a mold transfer process for Juárez. Send the mold with its last process sheet and a sample from the old plant, and ask for a first-article report against your drawing before you stop the old supplier."],
             ["Did these suppliers pay to be listed?", "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any supplier."]],
@@ -268,7 +245,7 @@ def main():
                                  "Tool cost against piece price at two volumes, and where the break-even falls"],
                  "authority_gap": "Supplier Ledger is a new site with no measurable DR against firstmold (52) and revenuebase (55). Plan: link from the Supplier Ledger plastics category and the Mexico contract manufacturing list, and seek listings on manufacturing association resource pages; re-check rank by 26 Jan 2027.",
                  "neutral": True, "offsite": ["Manufacturing association resource list", "Nearshoring guide citations"]},
-        "suppliers": sup,
+        "suppliers": [],
         "interpretation": "The scores reward what each plant publishes, so a molder with a thin website can rank below a better plant. Viant and Phillips Medisize lead on evidence for medical work. TIMS leads for large cosmetic parts. Nobody earns certificate points: no plant links an issuer's certificate with an expiry date, so ask for the certificate and check the site address on it.",
         "buyer_note": "Ask for the tool's shot life and who owns the mold if you leave. A low piece price can hide a tool the molder keeps.",
         "others": "Beyond Viant Mexico, TIMS Mexico and the rest of the top 10, we checked 21 more molders. Most publish too few plant-level facts, cite an outdated certificate, or describe a group rather than one Mexican plant.",
@@ -279,8 +256,7 @@ def main():
             "State where the parts go and who clears customs. A plant under IMMEX can import resin and inserts duty-free, but only if the paperwork names the right importer. Ask each molder who will file it.",
             "Ask for a first-article inspection against your drawing and a capability study on the critical dimensions before full production. Keep the old supplier running until two clean lots arrive."],
     }
-    (OUT / "page.json").write_text(json.dumps(page, indent=1, ensure_ascii=False))
-    print("wrote", OUT)
+    write(SLUG, S, DROPS, page)
 
 
 if __name__ == "__main__":

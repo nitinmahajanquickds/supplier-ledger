@@ -11,7 +11,7 @@
  ],
  "scenario": [
   "A US buyer wants to move a glass-filled nylon housing from a molder in Ohio to Mexico. The tool needs a 350-ton press, the part has a brass insert, and the assembly plant that uses it is in Juárez. Asking every molder in the country for a quote wastes three weeks. The first question is which plants run a press that fits the tool, inside a day's drive of the assembly line.",
-  "For that job, start with PDM Plastics and TIMS in Juárez, which both list insert molding. For a medical housing, the field narrows to the Tijuana and Querétaro plants with ISO 13485 and a cleanroom: Viant, Westfall Technik and Phillips Medisize. For a 2,000-ton part, only TIMS, EVCO and Bemis list presses that large."
+  "For that job, start with PDM Plastics and TIMS in Juárez, which both list insert molding. For a medical housing, the field narrows to the plants with ISO 13485 and a Class 8 cleanroom: Viant, Westfall Technik and Phillips Medisize, plus Bemis de México near Monterrey. For a 2,000-ton part, only TIMS, EVCO and Bemis list presses that large."
  ],
  "example": {
   "item": "housing",
@@ -29,7 +29,7 @@
   ],
   [
    "Which Mexican molders have a cleanroom?",
-   "On the pages we read on 27 Dec 2026, Viant (Tijuana), Westfall Technik (Tijuana), Phillips Medisize (Querétaro) and Bemis de México (Nuevo León) list a Class 8 cleanroom. Ask which presses sit inside it, since a cleanroom rarely holds the whole press floor."
+   "On the pages we read on 28 Dec 2026, Viant (Tijuana), Westfall Technik (Tijuana), Phillips Medisize (Querétaro) and Bemis de México (Nuevo León) list a Class 8 cleanroom. Ask which presses sit inside it, since a cleanroom rarely holds the whole press floor."
   ],
   [
    "Who can mold very large parts in Mexico?",
@@ -50,7 +50,7 @@
   "volume": 150,
   "kd": 0,
   "country": "us",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "source": "Ahrefs SERP overview, US",
   "ranking": [
    {
@@ -179,6 +179,44 @@
    ]
   },
   {
+   "name": "Westfall Technik",
+   "city": "Tijuana",
+   "fit": "medical parts molded in a Class 8 cleanroom",
+   "request": "Ask which of the six cleanroom presses fits your tool. Ask for an RJG process sheet from a similar part.",
+   "features": [
+    "36 presses from 30 to 1,000 tons",
+    "insert molding"
+   ],
+   "links": [
+    "https://westfalltechnik.com/tijuana-mex/",
+    "https://westfalltechnik.com/tijuana-mex/"
+   ],
+   "scale": "75,000 sq ft, 5,700 sq ft Class 8 cleanroom",
+   "work": "Medical kit assembly",
+   "standards": [
+    "ISO 13485"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-westfalltechnik.md",
+   "lack": "named customer work, part sizes or tolerances",
+   "specs": [
+    [
+     "on-site tool room",
+     "https://westfalltechnik.com/tijuana-mex/"
+    ],
+    [
+     "molds from 1 to 64 cavities",
+     "https://westfalltechnik.com/tijuana-mex/"
+    ],
+    [
+     "CMM and Smart Scope inspection",
+     "https://westfalltechnik.com/tijuana-mex/"
+    ]
+   ]
+  },
+  {
    "name": "TIMS Mexico",
    "city": "Juárez and Tijuana",
    "fit": "large cosmetic parts and automotive light guides",
@@ -222,40 +260,37 @@
    ]
   },
   {
-   "name": "Westfall Technik",
-   "city": "Tijuana",
-   "fit": "medical parts molded in a Class 8 cleanroom",
-   "request": "Ask which of the six cleanroom presses fits your tool. Ask for an RJG process sheet from a similar part.",
+   "name": "Bemis de México",
+   "city": "Ciénega de Flores, Nuevo León",
+   "fit": "very large parts up to 3,600-ton presses",
+   "request": "Ask how much contract capacity is left beside the seat and medical divisions, and which press size your part needs.",
    "features": [
-    "36 presses from 30 to 1,000 tons",
-    "insert molding"
+    "presses from 165 to 3,600 tons",
+    "Class 8 cleanroom"
    ],
    "links": [
-    "https://westfalltechnik.com/tijuana-mex/",
-    "https://westfalltechnik.com/tijuana-mex/"
+    "https://www.bemisdemexico.com/nosotros.html",
+    "https://www.bemisdemexico.com/nosotros.html"
    ],
-   "scale": "75,000 sq ft, 5,700 sq ft Class 8 cleanroom",
-   "work": "Medical kit assembly",
+   "scale": "More than 34,000 m², opened 1999",
+   "work": "Toilet seats, medical products, contract molding",
    "standards": [
+    "ISO 9001",
     "ISO 13485"
    ],
    "tolerance": "",
    "lead": "",
    "images": [],
-   "fact_file": "knowledge/competitors/sl-westfalltechnik.md",
-   "lack": "named customer work, part sizes or tolerances",
+   "fact_file": "knowledge/competitors/sl-bemisdemexico.md",
+   "lack": "a tolerance figure, a tool room or secondary operations on the plant page",
    "specs": [
     [
-     "on-site tool room",
-     "https://westfalltechnik.com/tijuana-mex/"
+     "30 molding machines",
+     "https://www.bemisdemexico.com/nosotros.html"
     ],
     [
-     "molds from 1 to 64 cavities",
-     "https://westfalltechnik.com/tijuana-mex/"
-    ],
-    [
-     "CMM and Smart Scope inspection",
-     "https://westfalltechnik.com/tijuana-mex/"
+     "medical products division",
+     "https://www.bemisdemexico.com/nosotros.html"
     ]
    ]
   },
@@ -307,37 +342,69 @@
    ]
   },
   {
-   "name": "Bemis de México",
-   "city": "Ciénega de Flores, Nuevo León",
-   "fit": "very large parts up to 3,600-ton presses",
-   "request": "Ask how much contract capacity is left beside the seat and medical divisions, and which press size your part needs.",
+   "name": "EVCO Plastics de Mexico",
+   "city": "Guadalupe, Nuevo León (Monterrey)",
+   "fit": "large parts up to 2,500 tons near Monterrey",
+   "request": "Ask for the current IATF 16949 certificate, since the page still cites TS 16949, and which press runs your part.",
    "features": [
-    "presses from 165 to 3,600 tons",
-    "Class 8 cleanroom"
+    "presses up to 2,500 tons",
+    "gas assist molding"
    ],
    "links": [
-    "https://www.bemisdemexico.com/nosotros.html",
-    "https://www.bemisdemexico.com/nosotros.html"
+    "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico",
+    "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
    ],
-   "scale": "More than 34,000 m², opened 1999",
-   "work": "Toilet seats, medical products, contract molding",
+   "scale": "71,000 sq ft, 21 molding machines",
+   "work": "Large part molding, contract manufacturing",
    "standards": [
     "ISO 9001",
-    "ISO 13485"
+    "TS 16949"
    ],
    "tolerance": "",
    "lead": "",
    "images": [],
-   "fact_file": "knowledge/competitors/sl-bemisdemexico.md",
-   "lack": "a tolerance figure, a tool room or secondary operations on the plant page",
+   "fact_file": "knowledge/competitors/sl-evcoplastics.md",
+   "lack": "named customer work or a cleanroom; the plant page cites TS 16949, a standard replaced by IATF 16949 in 2016",
    "specs": [
     [
-     "30 molding machines",
-     "https://www.bemisdemexico.com/nosotros.html"
+     "insert molding",
+     "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
     ],
     [
-     "medical products division",
-     "https://www.bemisdemexico.com/nosotros.html"
+     "robotics and automation",
+     "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
+    ]
+   ]
+  },
+  {
+   "name": "Mutsutech",
+   "city": "Tijuana and Monterrey",
+   "fit": "decorated parts from two border plants",
+   "request": "Ask which quality certificates cover each plant and which decoration methods they run in-house.",
+   "features": [
+    "61 machines in Tijuana, 30 to 850 tons",
+    "decoration of molded parts"
+   ],
+   "links": [
+    "https://www.mutsutech.com.mx/aboutus.php",
+    "https://www.mutsutech.com.mx/aboutus.php"
+   ],
+   "scale": "118 machines over two plants",
+   "work": "Custom molding since 1988",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-mutsutech.md",
+   "lack": "certifications, named industries and secondary operations beyond decoration",
+   "specs": [
+    [
+     "57 machines in Monterrey, 30 to 450 tons",
+     "https://www.mutsutech.com.mx/aboutus.php"
+    ],
+    [
+     "molding in Tijuana since 1988",
+     "https://www.mutsutech.com.mx/aboutus.php"
     ]
    ]
   },
@@ -378,41 +445,6 @@
     [
      "end-of-line functional test",
      "https://lianttechnologies.com/"
-    ]
-   ]
-  },
-  {
-   "name": "EVCO Plastics de Mexico",
-   "city": "Guadalupe, Nuevo León (Monterrey)",
-   "fit": "large parts up to 2,500 tons near Monterrey",
-   "request": "Ask for the current IATF 16949 certificate, since the page still cites TS 16949, and which press runs your part.",
-   "features": [
-    "presses up to 2,500 tons",
-    "gas assist molding"
-   ],
-   "links": [
-    "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico",
-    "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
-   ],
-   "scale": "71,000 sq ft, 21 molding machines",
-   "work": "Large part molding, contract manufacturing",
-   "standards": [
-    "ISO 9001",
-    "TS 16949"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-evcoplastics.md",
-   "lack": "named customer work or a cleanroom; the plant page cites TS 16949, a standard replaced by IATF 16949 in 2016",
-   "specs": [
-    [
-     "insert molding",
-     "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
-    ],
-    [
-     "robotics and automation",
-     "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
     ]
    ]
   },
@@ -465,38 +497,6 @@
     [
      "tool maintenance and repair coordination",
      "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
-    ]
-   ]
-  },
-  {
-   "name": "Mutsutech",
-   "city": "Tijuana and Monterrey",
-   "fit": "decorated parts from two border plants",
-   "request": "Ask which quality certificates cover each plant and which decoration methods they run in-house.",
-   "features": [
-    "61 machines in Tijuana, 30 to 850 tons",
-    "decoration of molded parts"
-   ],
-   "links": [
-    "https://www.mutsutech.com.mx/aboutus.php",
-    "https://www.mutsutech.com.mx/aboutus.php"
-   ],
-   "scale": "118 machines over two plants",
-   "work": "Custom molding since 1988",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-mutsutech.md",
-   "lack": "certifications, named industries and secondary operations beyond decoration",
-   "specs": [
-    [
-     "57 machines in Monterrey, 30 to 450 tons",
-     "https://www.mutsutech.com.mx/aboutus.php"
-    ],
-    [
-     "molding in Tijuana since 1988",
-     "https://www.mutsutech.com.mx/aboutus.php"
     ]
    ]
   }

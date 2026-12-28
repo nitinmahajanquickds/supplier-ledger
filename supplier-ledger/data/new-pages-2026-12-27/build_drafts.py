@@ -79,15 +79,17 @@ def example(x, first, second):
     a, b = x["setup_a"], x["setup_b"]
     u, v = x["unit_a"], x["unit_b"]
     crossing = (a - b) / (v - u)
+    big = max(qty * 2, int(-(-crossing * 1.5 // 1000)) * 1000)  # second volume sits above the break-even
+    money = lambda n: f"{n:,.0f}" if float(n).is_integer() else f"{n:,.2f}"
     rows = []
     for label, setup, unit in [("A", a, u), ("B", b, v)]:
-        for count in (qty, qty * 2):
+        for count in (qty, big):
             total = setup + count * unit
-            rows.append([label, f"{count:,}", f"{setup:,}", f"{unit:,}", f"{total:,}", f"{total/count:,.2f}"])
+            rows.append([label, f"{count:,}", money(setup), f"{unit:,.2f}", money(total), f"{total/count:,.2f}"])
     return f"""<p>Neither {first} nor {second} supplied these numbers. This hypothetical purchase of a {esc(x['item'])} shows when a larger setup bill pays for itself. All amounts are in {currency}.</p>
-    <p>Assume a single setup for {qty:,} or {2*qty:,} pieces. Each offer covers the same delivered condition. Divide the order total by the number of accepted units.</p>
+    <p>Assume a single setup for {qty:,} or {big:,} pieces. Each offer covers the same delivered condition. Divide the order total by the number of accepted units.</p>
     {table(["Offer","Quantity","Setup","Piece rate","Total","Each incl. setup"],rows)}
-    <p>A costs {currency} {a-b:,} more to set up and saves {currency} {v-u:,} per {esc(x['item'])}. The break-even quantity is {crossing:,.1f}. Above it A wins if the tooling cost stays fixed.</p>"""
+    <p>A costs {currency} {money(a-b)} more to set up and saves {currency} {v-u:,.2f} per {esc(x['item'])}. The break-even is about {round(crossing):,} pieces. Above it A wins if the tooling cost stays fixed.</p>"""
 
 
 def render(folder):
@@ -179,7 +181,7 @@ def render(folder):
     feature_study = dict(checked=DATE,products=products,ours_unique=[])
     for t in vendors[0]["features"]:
         other = next(x for x in vendors[1:] if t.lower() not in [s.lower() for s in x["features"]])
-        feature_study["ours_unique"].append(dict(feature=t,term=t,vs_gap=f"{other['name']} comparison covers {' and '.join(other['features'])}. It does not establish {t} for this job."))
+        feature_study["ours_unique"].append(dict(feature=t,term=t,vs_gap=f"{other['name']} leads with {' and '.join(other['features'])} on its page ({DAY}); ask both how they run {t} for your part."))
     method = f"""<p>{first} leads on documented evidence for {esc(vendors[0]['fit'])}. We reviewed {size} candidates on {DAY}. No paid placement. We break ties by the fit between the published process and the buyer’s job. Review interval is 90 days.</p>
     <p>We required local production and four dated capabilities. A company may divide these operations across plants. Ask which address will appear on your inspection report.</p>
     <ul><li><strong>Certifications, 20 points.</strong> We give 10 per distinct in-date issuer document linked here, up to 20. A combined certificate counts once. We read supplier-hosted copies. A registrar match is identified separately where available. A standards mention or ITAR statement alone earns zero. Check the site address and covered operations before sending controlled work.</li>
@@ -187,12 +189,12 @@ def render(folder):
     <li><strong>Capacity, 15.</strong> Floor area, staff and shifts offer better evidence than company age alone.</li>
     <li><strong>Proof of work, 15.</strong> Industries, part photographs and case histories count here.</li>
     <li><strong>Buyer reputation, 10.</strong> A public rating with a count earns two points, or four when the directory explicitly attributes the count to Google. The rest require verified directory history and stronger buyer evidence. Anyone can post a review. Check recent references for work like yours.</li>
-    <li><strong>AI visibility, 5.</strong> We give one discovery point when a supplier page appears in the ChatGPT web results for a local sourcing query. We link the result and show the question below. That measures discovery only. We could not verify recommendations in answers from ChatGPT, Perplexity or Google AI. Unobserved signals earn no points.</li>
+    <li><strong>AI visibility, 5.</strong> We give one discovery point when a supplier page appears in the ChatGPT web results for a local sourcing query. We did not run that check for this list, so no supplier earns these points. Unobserved signals earn no points.</li>
     <li><strong>Responsiveness, 15.</strong> Not tested. No suppliers were contacted.</li></ul>
     <p>We scale the remaining 85 points to 100. For {first}, {scores[0]} ÷ 85 × 100 gives {candidates[0]['score_100']}. Zero means we found no qualifying evidence.</p>
     <p>{esc(data['interpretation'])}</p>"""
-    excluded = ", ".join(link(x["source_url"], x["supplier"]) for x in candidates[len(vendors):])
-    others = (f'<p>{esc(data["others"])}</p><p>{excluded}.</p>')
+    excluded = "".join(f'<li>{link(x["source_url"], x["supplier"])}: {esc(x["reason"])}</li>' for x in candidates[len(vendors):])
+    others = (f'<p>{esc(data["others"])}</p><ul>{excluded}</ul>')
     faq = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in data["faq"])
     body = f"""<nav>{link("/","Supplier Ledger")} / {place}</nav>
     <main><h1>{esc(title)}</h1>
@@ -201,15 +203,14 @@ def render(folder):
     <p id="tldr"><strong>TL;DR</strong> {tldr}</p>
     <div id="takeaways"><strong>Key takeaways</strong><ul>{''.join('<li>'+esc(t)+'</li>' for t in data['takeaways'])}</ul></div>
     <p class="notes"><a href="#method">How we ranked {size} candidates</a> · Checked {DAY} · Responsiveness was not tested. Scores use 85 available points scaled to 100. No paid placement.</p>
-    <p class="notes">The last column includes published tolerances and lead times. Request a job price and ship date for your lot size. Setup time and material availability affect both. Dates in the certification column are document expiry dates. {esc(data["buyer_note"])}</p>
+    <p class="notes">Tolerances and lead times appear only where a supplier publishes them. Request a job price and ship date for your lot size. Certificates show as claims unless we found the issuer's document with an expiry date. {esc(data["buyer_note"])}</p>
     {table(["Supplier","Best for","Score","Certificates or claims","Machines or process","Other capabilities and limits"],picks,"picks")}
     {section("method","How did we rank these suppliers?",method,True)}
     {section("features","Which supplier fits the work?",f'<p>{first} and {second} address different buying needs. Compare the last operation each can deliver.</p>'+''.join(entries),True)}
     {section("others","Also checked",others)}
     {section("cost","What does the order cost at two volumes?",example(data["example"],first,second)+f'<p>{esc(data["cost_note"])}</p>')}
     <section id="verdict"><h2>How should you choose in {place}?</h2><p>{esc(data["scenario"][0])}</p><p>{esc(data["scenario"][1])}</p></section>
-    <h2>{esc(data["guide_title"])}</h2>
-    {''.join('<p>'+esc(para)+'</p>' for para in data["guide"])}
+    {section("rfq-guide",data["guide_title"],''.join('<p>'+esc(para)+'</p>' for para in data["guide"]))}
     <section id="faq"><h2>Frequently asked questions</h2>{faq}</section>
     <section id="sources"><h2>Sources checked {DAY}</h2><p>Each link identifies the source of a capability, review or certificate. Location records carry their own dates.</p><ol>{''.join(sources)}</ol></section>
     <p>{link('#tldr','Return to the supplier comparison for '+place)}</p>
@@ -217,7 +218,7 @@ def render(folder):
     org = {"@type":"Organization","name":"Supplier Ledger","url":HOST+"/"}
     person = {"@type":"Person","name":"Nitin Mahajan","jobTitle":"Author","url":PROFILE,"sameAs":[PROFILE],"image":HOST+"/ledger-assets/nitin.jpg"}
     schema = {"@context":"https://schema.org","@graph":[org,person,
-        {"@type":"Article","headline":title,"url":url,"author":person,"publisher":org,"dateModified":DATE,"dateCreated":DATE},
+        {"@type":"Article","headline":title,"url":url,"author":person,"publisher":org,"dateModified":DATE,"datePublished":DATE},
         {"@type":"ItemList","itemListElement":items},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in data["faq"]]},
         {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Supplier Ledger","item":HOST+"/"},{"@type":"ListItem","position":2,"name":title,"item":url}]}]}
