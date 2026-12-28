@@ -18,6 +18,7 @@ APPROVED = os.path.join(DATA, "ranked-lists.json")
 # Which directory category each list belongs to, by slug prefix, for hub links.
 CATEGORY_BY_PREFIX = [
     ("cnc-machining", "cnc-machining"),
+    ("cnc-machine-shops", "cnc-machining"),
     ("forging", "forging"),
     ("contract-manufacturers", "contract-manufacturing"),
     ("ems-", "pcb-assembly"),
