@@ -137,7 +137,7 @@ def render(folder):
         standards = ", ".join(map(esc, v["standards"]))
         quality = " · ".join(citations) or ("Supplier lists " + standards if standards else MISSING)
         score = row["score_100"]
-        limits = [esc(t) for t in (v["tolerance"], v["lead"]) if t]
+        limits = [esc(t) for t in (v["tolerance"], v["lead"]) if t and not any(t in st for st, _ in v["specs"])]
         picks.append([link(f"#pick-{pos}", v["name"]), fit, score, quality,
                       " · ".join(terms), " · ".join(specs + limits)])
         scale = f' Scale or history · {esc(v["scale"])}.' if v["scale"] else ""

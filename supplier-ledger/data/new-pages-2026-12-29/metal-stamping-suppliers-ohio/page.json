@@ -28,7 +28,7 @@
   ],
   [
    "Who in Ohio has the biggest stamping presses?",
-   "Anchor Manufacturing Group and Liberty Steel Industries both list 2,000-ton presses. Anchor lists a 240 in bed on its 1,200-ton transfer press, and Liberty lists bolsters to 156 x 120 in."
+   "Anchor Manufacturing Group lists presses up to 2,000 tons and a 240 in bed on its 1,200-ton transfer press. Liberty Steel Industries lists bolsters to 156 x 120 in but no press tonnage on the page we read, so ask it for the press list."
   ],
   [
    "How much does a progressive stamping die cost?",
@@ -91,8 +91,8 @@
  },
  "interpretation": "The scores reward what each company publishes, so a capable stamper with a thin website can rank lower than it deserves. Pax Machine Works and Anchor Manufacturing Group lead on press range and documented automotive systems. Talan Products and AMG Industries lead on proof such as published tooling prices and tolerances. Nobody earns certificate points: no company links an issuer's certificate with an expiry date.",
  "buyer_note": "Most large Ohio stampers are built around automotive programs. A short industrial run may get a better price from a shop that says it is not automotive-first, such as Westlake Tool & Die.",
- "others": "Beyond Pax Machine Works, Anchor Manufacturing Group and the rest of the top 10, we checked five more Ohio stampers. Most publish too few facts we could check, or only an older capability sheet.",
- "cost_note": "In this example the higher-tooling quote wins above about 56,000 parts. Ask both stampers who owns the die and who pays to repair it.",
+ "others": "Beyond Pax Machine Works, Anchor Manufacturing Group and the rest of the top 10, we checked 15 more Ohio stampers. Most publish too few facts we could check, or only an older capability sheet.",
+ "cost_note": "Ask both stampers who owns the die and who pays to repair it.",
  "guide_title": "What should you send with a stamping RFQ in Ohio?",
  "guide": [
   "Send the 3D model and the flat blank if you have one, the drawing with tolerances, the material grade, thickness and coating, the quantity per release and the yearly volume. Mark any in-die operations you want, such as tapping or nut insertion.",
@@ -231,15 +231,15 @@
    "lack": "presses above 300 tons and IATF 16949",
    "specs": [
     [
-     "tolerances to ±0.001 in",
-     "https://www.amgindustries.com/capabilities/metal-stamping-services/"
-    ],
-    [
      "batches of 2,000 to 50,000+ parts",
      "https://www.amgindustries.com/capabilities/metal-stamping-services/"
     ],
     [
      "98%+ on-time delivery claimed",
+     "https://www.amgindustries.com/capabilities/metal-stamping-services/"
+    ],
+    [
+     "tolerances to ±0.001 in",
      "https://www.amgindustries.com/capabilities/metal-stamping-services/"
     ]
    ]
@@ -303,7 +303,16 @@
    ],
    "tolerance": "",
    "lead": "",
-   "images": [],
+   "images": [
+    {
+     "file": "sl11-talan-weld-cell.jpg",
+     "width": 1800,
+     "height": 872,
+     "kind": "in-use",
+     "source": "https://www.talanproducts.com/metal-stamping-services/",
+     "caption": "A robotic weld cell joining stamped parts at Talan Products"
+    }
+   ],
    "fact_file": "knowledge/competitors/sl-talanproducts.md",
    "lack": "IATF 16949, so automotive Tier work needs a check",
    "specs": [
@@ -342,7 +351,16 @@
    ],
    "tolerance": "",
    "lead": "",
-   "images": [],
+   "images": [
+    {
+     "file": "sl11-liberty-transfer-robot.jpg",
+     "width": 1280,
+     "height": 720,
+     "kind": "in-use",
+     "source": "https://libertysteelind.com/stamping",
+     "caption": "A robot loading a stamping press in the Liberty Steel Industries pressroom in Warren"
+    }
+   ],
    "fact_file": "knowledge/competitors/sl-libertysteelind.md",
    "lack": "tolerance figures; its Google listing has a single review",
    "specs": [
@@ -386,15 +404,15 @@
    "lack": "consistent figures: its pages give 1,000 and 1,100 tons as the top press, and 50+ and 70+ years in business",
    "specs": [
     [
-     "tolerances to ±0.001 in",
-     "https://varbroscorp.com/capabilities/"
-    ],
-    [
      "material from 0.015 to 0.315 in",
      "https://varbroscorp.com/capabilities/"
     ],
     [
      "pre-coated steel, aluminum and tin plate",
+     "https://varbroscorp.com/capabilities/"
+    ],
+    [
+     "tolerances to ±0.001 in",
      "https://varbroscorp.com/capabilities/"
     ]
    ]
