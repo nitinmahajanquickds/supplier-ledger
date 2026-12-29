@@ -1,0 +1,519 @@
+{
+ "id": "SL-011",
+ "title": "Top 10 metal stamping companies in Ohio (2027)",
+ "place": "Ohio",
+ "process": "metal stamping",
+ "takeaways": [
+  "Match press tonnage and bed size to the part before you compare prices",
+  "Six of the ten name IATF 16949, one with a typo, so check the certificate before automotive work",
+  "Ask who owns and maintains the die: it is often the biggest cost"
+ ],
+ "scenario": [
+  "A buyer in Dayton needs 60,000 galvanized brackets a year, 4 mm thick, with two tapped holes. Half the stampers on a map run 100-ton presses that cannot take the part, and the other half only want automotive programs. The useful first question is which Ohio stampers publish the tonnage, bed size and in-die options the part needs.",
+  "For that bracket, start with Pax Machine Works (in-die tapping, 100 to 1,200 tons) and Talan Products, which publishes its tooling prices. For a 2 m cross member, look at Anchor Manufacturing Group and Liberty Steel Industries. For a thin clip in spring steel, Ampex Metal Products is the closer fit."
+ ],
+ "example": {
+  "item": "bracket",
+  "currency": "USD",
+  "quantity": 25000,
+  "setup_a": 60000,
+  "unit_a": 0.45,
+  "setup_b": 12000,
+  "unit_b": 1.3
+ },
+ "faq": [
+  [
+   "Which Ohio stampers are IATF 16949 certified?",
+   "On the pages we read on 29 Dec 2026, Anchor Manufacturing Group, Pax Machine Works, Liberty Steel Industries, Automation Tool & Die and Varbros name IATF 16949. Die-Matic names it as IATF 6949, a typo. None links a certificate with an expiry date, so ask for it."
+  ],
+  [
+   "Who in Ohio has the biggest stamping presses?",
+   "Anchor Manufacturing Group and Liberty Steel Industries both list 2,000-ton presses. Anchor lists a 240 in bed on its 1,200-ton transfer press, and Liberty lists bolsters to 156 x 120 in."
+  ],
+  [
+   "How much does a progressive stamping die cost?",
+   "Talan Products publishes a range of $10,000 for a simple progressive die to $350,000 for a complex multi-station tool. Your price depends on stations, material and part size."
+  ],
+  [
+   "Which stamper holds the tightest tolerance?",
+   "AMG Industries and Varbros both publish ±0.001 in on stamped parts. The others do not publish a figure, so ask each for a capability study on a feature like yours."
+  ],
+  [
+   "Did these companies pay to be listed?",
+   "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any company."
+  ]
+ ],
+ "quotes": [],
+ "serp": {
+  "keyword": "metal stamping ohio",
+  "volume": 70,
+  "kd": 1,
+  "country": "us",
+  "checked": "2026-12-29",
+  "source": "Ahrefs SERP overview, US",
+  "ranking": [
+   {
+    "pos": 2,
+    "url": "https://metalstamper.net/category/ohio/",
+    "dr": 73,
+    "misses": "A directory of names and addresses; no tonnage, bed sizes or certificates per company"
+   },
+   {
+    "pos": 5,
+    "url": "https://www.iqsdirectory.com/stainless-steel-stampings/ohio/",
+    "dr": 81,
+    "misses": "Paid-listing directory focused on stainless; no comparison or dates"
+   },
+   {
+    "pos": 3,
+    "url": "https://www.amgindustries.com/columbus-metal-stamping/",
+    "dr": 16,
+    "misses": "One stamper's own page; no other options"
+   },
+   {
+    "pos": 10,
+    "url": "https://www.yellowpages.com/lorain-oh/metal-stamping",
+    "dr": 89,
+    "misses": "Local listings for one town; no capability data"
+   }
+  ],
+  "ours_better": [
+   "Press tonnage, bed size and certificates per company, each linked to the company's own page and dated",
+   "Best-for and what-it-lacks per company, with the question to ask before you send a drawing",
+   "Die cost against piece price at two quotes, and where the break-even falls"
+  ],
+  "authority_gap": "Supplier Ledger is a new site with no measurable DR against IQS Directory (81) and Yellow Pages (89). Plan: link from the Supplier Ledger stamping category and the Ohio CNC list, and seek listings on Ohio manufacturing association resource pages; re-check rank by 28 Jan 2027.",
+  "neutral": true,
+  "offsite": [
+   "Ohio manufacturing association resource list",
+   "Local sourcing guide citations"
+  ]
+ },
+ "interpretation": "The scores reward what each company publishes, so a capable stamper with a thin website can rank lower than it deserves. Pax Machine Works and Anchor Manufacturing Group lead on press range and documented automotive systems. Talan Products and AMG Industries lead on proof such as published tooling prices and tolerances. Nobody earns certificate points: no company links an issuer's certificate with an expiry date.",
+ "buyer_note": "Most large Ohio stampers are built around automotive programs. A short industrial run may get a better price from a shop that says it is not automotive-first, such as Westlake Tool & Die.",
+ "others": "Beyond Pax Machine Works, Anchor Manufacturing Group and the rest of the top 10, we checked five more Ohio stampers. Most publish too few facts we could check, or only an older capability sheet.",
+ "cost_note": "In this example the higher-tooling quote wins above about 56,000 parts. Ask both stampers who owns the die and who pays to repair it.",
+ "guide_title": "What should you send with a stamping RFQ in Ohio?",
+ "guide": [
+  "Send the 3D model and the flat blank if you have one, the drawing with tolerances, the material grade, thickness and coating, the quantity per release and the yearly volume. Mark any in-die operations you want, such as tapping or nut insertion.",
+  "Say whether the job needs IATF 16949, PPAP and at what level. Each adds cost, and automotive stampers often price it by default.",
+  "Ask for the press your die would run on, the die price, who owns the die and who maintains it. Run a first lot before you move the whole program."
+ ],
+ "suppliers": [
+  {
+   "name": "Pax Machine Works",
+   "city": "Celina",
+   "fit": "automotive progressive and transfer stampings with PPAP and in-die tapping or staking",
+   "request": "Ask for a PPAP sample of a part close to yours and its current IATF certificate. Ask which of the 1,000 to 1,200-ton presses has time for a new die.",
+   "features": [
+    "28+ presses from 100 to 1,200 tons",
+    "in-die staking, tapping and bushing insertion"
+   ],
+   "links": [
+    "https://paxmachine.com/capabilities/progressive-die-stamping/",
+    "https://paxmachine.com/capabilities/progressive-die-stamping/"
+   ],
+   "scale": "A fourth-generation stamper in business since 1948",
+   "work": "Body, chassis, seat-frame and airbag parts for automotive OEMs and Tier 1 to 3 suppliers",
+   "standards": [
+    "IATF 16949:2016",
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl11-pax-progressive-line.jpg",
+     "width": 1536,
+     "height": 1024,
+     "kind": "in-use",
+     "source": "https://paxmachine.com/capabilities/progressive-die-stamping/",
+     "caption": "A Minster progressive die press line on the Pax Machine Works floor in Celina"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-paxmachine.md",
+   "lack": "tolerance figures and a link to its certificates",
+   "specs": [
+    [
+     "1,200-ton Minster presses with 204 x 54 in beds",
+     "https://paxmachine.com/industries/automotive/"
+    ],
+    [
+     "700-ton Aida servo press",
+     "https://paxmachine.com/capabilities/progressive-die-stamping/"
+    ],
+    [
+     "PPAP levels 1 to 5 with IMDS",
+     "https://paxmachine.com/capabilities/progressive-die-stamping/"
+    ]
+   ]
+  },
+  {
+   "name": "Anchor Manufacturing Group",
+   "city": "Cleveland",
+   "fit": "large structural and safety stampings that need 800 to 2,000 tons or very wide beds",
+   "request": "Ask for the IATF 16949 certificate under the new owner and its expiry date. Ask which press your die would run on and the open hours on it this quarter.",
+   "features": [
+    "41 presses from 110 to 2,000 tons",
+    "transfer presses with beds up to 240 x 70 in"
+   ],
+   "links": [
+    "https://www.anchor-mfg.com/",
+    "https://www.anchor-mfg.com/"
+   ],
+   "scale": "350,000 sq ft plant with a stand-alone tool and die shop",
+   "work": "Steering, safety and structural stampings and assemblies for OEMs and Tier 1s",
+   "standards": [
+    "IATF 16949",
+    "ISO 9001",
+    "ISO 14001"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl11-anchor-press-line.jpg",
+     "width": 1800,
+     "height": 1155,
+     "kind": "in-use",
+     "source": "https://www.anchor-mfg.com/",
+     "caption": "Straight-side stamping presses on the Anchor Manufacturing Group press floor in Cleveland"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-anchor-mfg.md",
+   "lack": "tolerance figures, and a dated certificate since the change of owner",
+   "specs": [
+    [
+     "advanced high-strength steel up to DP900",
+     "https://www.anchor-mfg.com/"
+    ],
+    [
+     "coil widths to 72 in",
+     "https://www.anchor-mfg.com/"
+    ],
+    [
+     "about 80% open capacity on its automatic presses",
+     "https://www.anchor-mfg.com/"
+    ]
+   ]
+  },
+  {
+   "name": "AMG Industries",
+   "city": "Mount Vernon",
+   "fit": "precision and deep-drawn parts up to 0.250 in thick for truck, agriculture and solar",
+   "request": "Ask for its on-time record for the last 12 months behind the 98% claim. Ask for a CMM report on a part held to ±0.001 in.",
+   "features": [
+    "18 presses from 50 to 300 tons",
+    "deep draw stamping up to 0.250 in thick"
+   ],
+   "links": [
+    "https://www.amgindustries.com/capabilities/metal-stamping-services/",
+    "https://www.amgindustries.com/capabilities/metal-stamping-services/"
+   ],
+   "scale": "A 65,000 sq ft plant, stamping since 1904",
+   "work": "Stampings for Ford, Volvo, Stellantis, Toyota, Mack Trucks, Kenworth and John Deere",
+   "standards": [
+    "ISO 9001:2015"
+   ],
+   "tolerance": "±0.001 in",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl11-amg-stamped-brackets.jpg",
+     "width": 2560,
+     "height": 1301,
+     "kind": "source",
+     "source": "https://www.amgindustries.com/capabilities/metal-stamping-services/",
+     "caption": "Zinc-plated precision stamped brackets from the AMG Industries presses in Mount Vernon, Ohio"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-amgindustries.md",
+   "lack": "presses above 300 tons and IATF 16949",
+   "specs": [
+    [
+     "tolerances to ±0.001 in",
+     "https://www.amgindustries.com/capabilities/metal-stamping-services/"
+    ],
+    [
+     "batches of 2,000 to 50,000+ parts",
+     "https://www.amgindustries.com/capabilities/metal-stamping-services/"
+    ],
+    [
+     "98%+ on-time delivery claimed",
+     "https://www.amgindustries.com/capabilities/metal-stamping-services/"
+    ]
+   ]
+  },
+  {
+   "name": "Automation Tool & Die",
+   "city": "Valley City",
+   "fit": "automotive and appliance stampings up to six feet long on servo presses",
+   "request": "Ask whether your part fits the 700-ton servo press and its transfer unit. Ask for its IATF certificate with the expiry date.",
+   "features": [
+    "32 to 700-ton presses, including Aida servo presses",
+    "parts up to six feet long"
+   ],
+   "links": [
+    "https://www.automationtd.com/capabilities/equipment",
+    "https://www.automationtd.com/services/metal-stamping"
+   ],
+   "scale": "A purpose-built plant with an underground scrap system",
+   "work": "Safety-critical automotive parts plus HVAC, plumbing, appliance and electronics stampings",
+   "standards": [
+    "IATF 16949",
+    "ISO 14001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-automationtd.md",
+   "lack": "plant size and tolerance figures",
+   "specs": [
+    [
+     "700-ton Aida servo press with a 167 x 59 in bolster",
+     "https://www.automationtd.com/capabilities/equipment"
+    ],
+    [
+     "coils up to 48 in wide and 30,000 lb",
+     "https://www.automationtd.com/capabilities/equipment"
+    ],
+    [
+     "stainless 304, 409 and 410 and DFARS material on request",
+     "https://www.automationtd.com/services/metal-stamping"
+    ]
+   ]
+  },
+  {
+   "name": "Talan Products",
+   "city": "Cleveland",
+   "fit": "medium to high-volume progressive die parts where tooling cost matters",
+   "request": "Ask for a DFM review before you pay for the die, since it publishes its tooling range. Ask whether your volume sits in its 5,000 to millions a year range.",
+   "features": [
+    "25+ presses from 15 to 600 tons",
+    "up to 50,000+ parts an hour on high-speed progressive dies"
+   ],
+   "links": [
+    "https://www.talanproducts.com/metal-stamping-services/",
+    "https://www.talanproducts.com/metal-stamping-services/"
+   ],
+   "scale": "In business since 1986, with its first four customers still on the books",
+   "work": "Bus bars, terminals, battery enclosures and HVAC brackets",
+   "standards": [
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-talanproducts.md",
+   "lack": "IATF 16949, so automotive Tier work needs a check",
+   "specs": [
+    [
+     "gauges from 0.010 to 0.500 in",
+     "https://www.talanproducts.com/metal-stamping-services/"
+    ],
+    [
+     "Bruderer high-precision press for small parts",
+     "https://www.talanproducts.com/metal-stamping-services/"
+    ],
+    [
+     "Zeiss CMM and Keyence optical inspection",
+     "https://www.talanproducts.com/metal-stamping-services/"
+    ]
+   ]
+  },
+  {
+   "name": "Liberty Steel Industries",
+   "city": "Warren",
+   "fit": "heavy structural stampings and welded assemblies such as cross members and bumpers",
+   "request": "Ask which work runs in Warren and which in Saltillo. Ask for the press size and coil width your blank needs.",
+   "features": [
+    "servo coil lines and robotic transfer presses in Warren",
+    "in-press nut and rivet insertion"
+   ],
+   "links": [
+    "https://libertysteelind.com/stamping",
+    "https://libertysteelind.com/stamping"
+   ],
+   "scale": "An average steel inventory of 10,000 tons, with a second plant in Saltillo, Mexico",
+   "work": "Brackets through large structural parts and complete bumper assemblies",
+   "standards": [
+    "IATF 16949",
+    "ISO 9001"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-libertysteelind.md",
+   "lack": "tolerance figures; its Google listing has a single review",
+   "specs": [
+    [
+     "bolsters up to 156 x 120 in",
+     "https://libertysteelind.com/stamping"
+    ],
+    [
+     "HSLA steel to 100 KSI and coated steels",
+     "https://libertysteelind.com/stamping"
+    ],
+    [
+     "robotic welding and CNC machining beside the presses",
+     "https://libertysteelind.com/stamping"
+    ]
+   ]
+  },
+  {
+   "name": "Varbros",
+   "city": "Brook Park (Cleveland)",
+   "fit": "filtration and high-volume parts with welding, held to ±0.001 in",
+   "request": "Ask for the current press list, since its pages disagree on the largest press. Ask whether your part would run at Varbros or its TrimLine plant.",
+   "features": [
+    "presses from 100 to 1,100 tons",
+    "projection, resistance and spot welded assemblies"
+   ],
+   "links": [
+    "https://varbroscorp.com/capabilities/",
+    "https://varbroscorp.com/capabilities/"
+   ],
+   "scale": "A 188,000 sq ft plant on a 10-acre site",
+   "work": "Nut plates, retainers and welded assemblies for the filtration industry",
+   "standards": [
+    "ISO 9001:2015",
+    "IATF 16949:2016"
+   ],
+   "tolerance": "±0.001 in",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-varbroscorp.md",
+   "lack": "consistent figures: its pages give 1,000 and 1,100 tons as the top press, and 50+ and 70+ years in business",
+   "specs": [
+    [
+     "tolerances to ±0.001 in",
+     "https://varbroscorp.com/capabilities/"
+    ],
+    [
+     "material from 0.015 to 0.315 in",
+     "https://varbroscorp.com/capabilities/"
+    ],
+    [
+     "pre-coated steel, aluminum and tin plate",
+     "https://varbroscorp.com/capabilities/"
+    ]
+   ]
+  },
+  {
+   "name": "Die-Matic",
+   "city": "Brooklyn Heights",
+   "fit": "wide or thick parts: stock up to 60 in wide and 0.875 in thick",
+   "request": "Ask for the IATF 16949 certificate itself, since the page misnames it. Ask for the press list behind the 30 to 1,000-ton range.",
+   "features": [
+    "30 to 1,000-ton presses",
+    "bed sizes from 24 to 168 in"
+   ],
+   "links": [
+    "https://die-matic.com/capabilities/services/metal-stamping-in-ohio/",
+    "https://die-matic.com/capabilities/services/metal-stamping-in-ohio/"
+   ],
+   "scale": "Stamping since 1958",
+   "work": "Automotive, construction, mining, medical and defense parts",
+   "standards": [
+    "ISO 9001",
+    "IATF 16949"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-die-matic.md",
+   "lack": "a current page (dated April 2024) and a correct certificate name: it reads IATF 6949",
+   "specs": [
+    [
+     "stock up to 60 in wide",
+     "https://die-matic.com/capabilities/services/metal-stamping-in-ohio/"
+    ],
+    [
+     "stock up to 0.875 in thick",
+     "https://die-matic.com/capabilities/services/metal-stamping-in-ohio/"
+    ],
+    [
+     "clad and laminated metals",
+     "https://die-matic.com/capabilities/services/metal-stamping-in-ohio/"
+    ]
+   ]
+  },
+  {
+   "name": "Westlake Tool & Die",
+   "city": "Avon",
+   "fit": "food-equipment, power and transportation parts outside automotive, including four-slide forms",
+   "request": "Ask it to quote die lead time against its 2 to 3 and 12 to 16-week ranges. Ask whether it will maintain your die at no charge, as its page says.",
+   "features": [
+    "40 presses from 10 to 400 tons",
+    "four-slide forming and in-die tapping"
+   ],
+   "links": [
+    "https://westlaketool.com/capabilities/metal-stamping/",
+    "https://westlaketool.com/capabilities/metal-stamping/"
+   ],
+   "scale": "Making stamped parts since 1972",
+   "work": "Food industry, gas exploration, power and transport parts, not automotive",
+   "standards": [
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-westlaketool.md",
+   "lack": "a consistent smallest press (10 tons on one page, 35 tons on another) and a Google listing linked to its site",
+   "specs": [
+    [
+     "food-grade stainless steel",
+     "https://westlaketool.com/capabilities/progressive-stamping/"
+    ],
+    [
+     "simple tooling in 2 to 3 weeks",
+     "https://westlaketool.com/capabilities/metal-stamping/"
+    ],
+    [
+     "progressive or transfer dies in 12 to 16 weeks",
+     "https://westlaketool.com/capabilities/metal-stamping/"
+    ]
+   ]
+  },
+  {
+   "name": "Ampex Metal Products",
+   "city": "Brook Park",
+   "fit": "clips, terminals and spring-steel parts, plus four-slide and wire forms",
+   "request": "Ask whether one supplier can stamp the part and wind the spring that goes with it. Ask for its ISO certificate with the expiry date.",
+   "features": [
+    "22 to 600-ton presses",
+    "four-slide, multi-slide and CNC wire forming"
+   ],
+   "links": [
+    "https://www.ampexmetal.com/frequently-asked-questions/",
+    "https://www.ampexmetal.com/"
+   ],
+   "scale": "A family business since 1960 with a second warehouse in Texas",
+   "work": "Automotive, appliance, electrical and HVAC stampings for OEM and Tier 1 buyers",
+   "standards": [
+    "ISO 9001"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-ampexmetal.md",
+   "lack": "IATF 16949, plant size and a Google listing linked to its site",
+   "specs": [
+    [
+     "Minster 600-ton press with a 120 in bed",
+     "https://www.ampexmetal.com/frequently-asked-questions/"
+    ],
+    [
+     "material from 0.006 to 0.375 in",
+     "https://www.ampexmetal.com/frequently-asked-questions/"
+    ],
+    [
+     "spring steel 1050 to 1095 and beryllium copper",
+     "https://www.ampexmetal.com/frequently-asked-questions/"
+    ]
+   ]
+  }
+ ],
+ "url": "https://suppliers.rankcitations.com/metal-stamping-suppliers-ohio/"
+}

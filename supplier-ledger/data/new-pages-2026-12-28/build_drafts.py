@@ -189,7 +189,7 @@ def render(folder):
     if scan:
         assert scan["checked"] == DATE, "signals.json must be dated with the batch"
         rows = [[esc(x["name"]), "Named" if x["chatgpt"] else "Not named", "Named" if x["ai_mode"] else "Not named",
-                 (f'{x["rating"]} from {x["reviews"]} reviews' if x["rating"] is not None else "No listing matched to its website")]
+                 (f'{x["rating"]} from {x["reviews"]} review' + ('' if x["reviews"] == 1 else 's') if x["rating"] is not None else "No Google Maps listing linked to its website")]
                 for x in sorted(scan["suppliers"], key=lambda x: rank.get(x["name"], 99))]
         scan_note = 'The results are under <a href="#ai-scan">AI answers and Google reviews</a>.'
         gpt_names = [x["name"] for x in scan["suppliers"] if x["chatgpt"]]

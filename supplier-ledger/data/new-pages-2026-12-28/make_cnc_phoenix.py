@@ -201,7 +201,7 @@ DROPS = [
  ("JD Ellen Manufacturing", "linkedin.com/company/jd-ellen-manufacturing-inc.", "https://linkedin.com/company/jd-ellen-manufacturing-inc.", 3, 2, 0, "No website reviewed; LinkedIn only"),
  ("Glover Precision", "linkedin.com/company/gloverprecision", "https://linkedin.com/company/gloverprecision", 3, 2, 0, "No website reviewed; LinkedIn only"),
  ("KLK Inc", "linkedin.com/company/klkinc", "https://linkedin.com/company/klkinc", 3, 2, 0, "No website reviewed; LinkedIn only"),
- ("MillPro Metal Works", "linkedin.com/company/millprometalworks", "https://linkedin.com/company/millprometalworks", 3, 2, 0, "Named first by ChatGPT on 28 Dec, but we found no capability page with machine sizes or tolerances to check"),
+ ("MillPro Metal Works", "millprometalworks.com", "https://www.millprometalworks.com/", 3, 2, 0, "Named first by ChatGPT on 28 Dec. Its site lists 3-, 4- and 5-axis milling and ISO 9001:2015 but no machine sizes or tolerances to check"),
  ("J.B.'s Precision Industries", "linkedin.com/company/jb's-precision-industries", "https://linkedin.com/company/jb's-precision-industries", 3, 2, 0, "No website reviewed; LinkedIn only"),
  ("Infinisys Mfg", "linkedin.com/company/infinisys-mfg", "https://linkedin.com/company/infinisys-mfg", 3, 2, 0, "No website reviewed; LinkedIn only"),
  ("Lux Precision Manufacturing", "linkedin.com/company/lux-precision-manufacturing", "https://linkedin.com/company/lux-precision-manufacturing", 3, 2, 0, "No website reviewed; LinkedIn only"),

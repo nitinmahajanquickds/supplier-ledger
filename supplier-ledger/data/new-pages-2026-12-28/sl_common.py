@@ -55,8 +55,8 @@ def write(slug, S, DROPS, page):
         if x:
             rep, ai = x["reputation"], x["ai_visibility"]
             if x["rating"] is not None:
-                ev.append([n, "Google rating", f"Google rating {x['rating']} from {x['reviews']} reviews", x["maps_url"] or u, D,
-                           f"{x['rating']} stars, {x['reviews']} reviews on the Google Maps listing linked to {s['domain']}"])
+                ev.append([n, "Google rating", f"Google rating {x['rating']} from {x['reviews']} review" + ("" if x['reviews'] == 1 else "s"), x["maps_url"] or u, D,
+                           f"{x['rating']} stars, {x['reviews']} review" + ("" if x['reviews'] == 1 else "s") + f" on the Google Maps listing linked to {s['domain']}"])
             if ai:
                 who = " and ".join(e for e, k in (("ChatGPT", "chatgpt"), ("Google AI Mode", "ai_mode")) if x[k])
                 quote = _excerpt(sig["chatgpt_answer"] if x["chatgpt"] else sig["ai_mode_answer"], n, s["domain"]) or n
