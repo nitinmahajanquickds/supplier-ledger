@@ -34,7 +34,7 @@ def write(slug, S, DROPS, page):
 
     def total(s):
         x = by_dom.get(s["domain"], {})
-        return sum(s["scores"]) + x.get("reputation", 0) + x.get("ai_visibility", 0)
+        return s.get("cert", 0) + sum(s["scores"]) + x.get("reputation", 0) + x.get("ai_visibility", 0)
     S = sorted(S, key=total, reverse=True)
     ev, cand, sup = [], [], []
     for s in S:
@@ -68,8 +68,10 @@ def write(slug, S, DROPS, page):
             images.append(dict(im, source=src))
         p, c, w = s["scores"]
         assert p <= 20 and c <= 15 and w <= 15, f"score above the cap for {n}"
-        raw = p + c + w + rep + ai
-        cand.append([n, s["domain"], u, D, 0, p, c, w, "not tested", rep, ai, raw, round(raw * 100 / 85, 1), "keep", s["fit"]])
+        cert = s.get("cert", 0)
+        assert cert in (0, 20) and (cert == 0 or sum(e[0] == "certificate expiry" for e in s.get("extra", [])) * 10 >= cert), n
+        raw = cert + p + c + w + rep + ai
+        cand.append([n, s["domain"], u, D, cert, p, c, w, "not tested", rep, ai, raw, round(raw * 100 / 85, 1), "keep", s["fit"]])
         feats = s["features"]
         sup.append(dict(name=n, city=s["city"], fit=s["fit"], request=s["request"],
                         features=[f[0] for f in feats], links=[(f[2] if len(f) > 2 else u) for f in feats],

@@ -113,6 +113,18 @@
    "chatgpt": false,
    "ai_mode": false,
    "ai_visibility": 0
+  },
+  {
+   "name": "Mason Road Sheet Metal",
+   "domain": "mrsheetmetal.com",
+   "maps_title": "Mason Road Sheet Metal",
+   "maps_url": "https://www.google.com/maps?cid=13286257567226993719",
+   "rating": 4.6,
+   "reviews": 44,
+   "reputation": 10,
+   "chatgpt": true,
+   "ai_mode": true,
+   "ai_visibility": 5
   }
  ]
 }

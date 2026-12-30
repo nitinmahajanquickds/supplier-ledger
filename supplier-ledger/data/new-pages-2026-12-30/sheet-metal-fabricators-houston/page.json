@@ -1,30 +1,30 @@
 {
  "id": "SL-012",
- "title": "Top 9 sheet metal fabricators in Houston (2027)",
+ "title": "Top 10 sheet metal fabricators in Houston (2027)",
  "place": "Houston",
  "process": "sheet metal fabrication",
  "takeaways": [
   "Many Houston names that AI and Maps return are HVAC or roofing shops, so check that the shop makes parts",
   "Match laser bed, thickness and brake length to your part before you compare prices",
-  "Only Walkup Company, Amtex Precision and Rapid Turn name an ISO 9001 issuer or certificate; ask the others what they inspect"
+  "Only Walkup Company links an in-date ISO 9001 certificate; Amtex Precision and Rapid Turn name an issuer, so ask them for the document"
  ],
  "scenario": [
-  "A buyer in Katy needs 300 powder-coated steel control boxes, 14 gauge, with a hinged door. A search for sheet metal fabrication in Houston returns duct shops, roofers and ornamental welders mixed in with real parts shops. The useful first question is which shops publish the laser, brake and finishing the part needs.",
+  "A buyer in Katy needs 150 powder-coated steel control boxes, 14 gauge, with a hinged door. A search for sheet metal fabrication in Houston returns duct shops, roofers and ornamental welders mixed in with real parts shops. The useful first question is which shops publish the laser, brake and finishing the part needs.",
   "For that box, start with Texas Metal Specialty (Amada LC3015 laser, 350-ton brake, robotic welding) and Partners Metalfab, which builds UL-listed enclosures. For 1/2 in plate cones and rolled parts, look at Walkup Company and Eldred Sheet Metal. For stainless or copper bus bars, Amtex Precision is the closer fit."
  ],
  "example": {
-  "item": "enclosure",
+  "item": "steel enclosure",
   "currency": "USD",
-  "quantity": 300,
-  "setup_a": 1500,
+  "quantity": 150,
+  "setup_a": 2400,
   "unit_a": 62,
   "setup_b": 300,
-  "unit_b": 70
+  "unit_b": 69
  },
  "faq": [
   [
    "Which Houston sheet metal shops are ISO 9001 certified?",
-   "On the pages we read on 30 Dec 2026, Walkup Company links an ISO 9001:2015 certificate, Amtex Precision names Quality Systems Registrars (January 2023), and Rapid Turn Laser & Machine names DNV. Diverse Metal Products says compliant, which is not the same as certified. Ask each for the certificate and expiry date."
+   "On 30 Dec 2026 only Walkup Company linked the certificate itself: Bureau Veritas, number US020904, valid to 3 Feb 2028. Amtex Precision names Quality Systems Registrars (January 2023) and Rapid Turn Laser & Machine names DNV, but neither links the document. Diverse Metal Products says compliant, which is not the same as certified."
   ],
   [
    "Who has the biggest laser and press brake in Houston?",
@@ -36,7 +36,7 @@
   ],
   [
    "Are HVAC duct shops a good fit for custom parts?",
-   "Usually not. Shops such as Mason Road Sheet Metal and AV Sheet Metal are built for duct and fittings. They can be fast on ductwork, but they rarely publish tolerances, lasers or finishing for machine parts."
+   "It depends on the part. Mason Road Sheet Metal ranks here because it publishes a 200,000 sq ft plant, waterjets and a 12 ft press brake, and both AI answers named it, but its products are mostly duct and fittings. Titan Metals and AV Sheet Metal are built for duct too. For a precision part, ask each for tolerances and finishing before you send a drawing."
   ],
   [
    "Did these companies pay to be listed?",
@@ -89,9 +89,9 @@
    "Local sourcing guide citations"
   ]
  },
- "interpretation": "The scores reward what each shop publishes, so a capable fabricator with a thin website can rank lower than it deserves. Texas Metal Specialty leads because it publishes machine models and sizes and earns the most reviews and AI mentions. Walkup Company leads on raw capacity. Nobody earns certificate points: no shop links an issuer record we could check.",
+ "interpretation": "The scores reward what each shop publishes, so a capable fabricator with a thin website can rank lower than it deserves. Walkup Company leads because it is the only shop that links in-date issuer documents: a Bureau Veritas ISO 9001:2015 certificate valid to February 2028 and an ASME authorization valid to March 2027. Texas Metal Specialty is close behind on published machines, reviews and AI mentions. The others name standards without a document we could check, so they earn no certificate points.",
  "buyer_note": "Amtex Precision is in Manvel, about 20 miles south of downtown. That matters if you need same-day pickups on the north side.",
- "others": "Beyond Texas Metal Specialty, Walkup Company and the rest of the ranked list, we checked 20 more Houston names. Most turned out to be HVAC duct, roofing or ornamental shops, or published too few facts we could check.",
+ "others": "Beyond Texas Metal Specialty, Walkup Company and the rest of the ranked list, we checked 20 more Houston names. Most turned out to be roofing, ornamental or general welding shops, or published too few facts we could check. Mason Road Sheet Metal, the one large duct shop with enough published facts, is ranked with that fit stated.",
  "cost_note": "Ask both shops whether the price includes powder coat, hardware and the flat-pattern programming.",
  "guide_title": "What should you send with a sheet metal RFQ in Houston?",
  "guide": [
@@ -100,6 +100,62 @@
   "Ask which laser and brake the part runs on, what is included in setup, and the lead time with and without powder coat. Run a first lot before you move a whole program."
  ],
  "suppliers": [
+  {
+   "name": "Walkup Company",
+   "city": "Houston (Armour Drive)",
+   "fit": "thick sheet and plate parts that need a big laser, long brakes and rolling under one roof",
+   "request": "Its Bureau Veritas ISO 9001:2015 certificate runs to 3 Feb 2028, so ask instead for a first-article report on a part like yours. For thin parts under 16 gauge, ask whether they run on the 10 kW laser or a smaller machine.",
+   "features": [
+    "Bystronic lasers up to 10,000 watts on 6 x 12 ft sheets",
+    "CNC press brakes up to 700 tons x 16 ft"
+   ],
+   "links": [
+    "https://walkupco.com/industrial-services/laser-cutting-services/",
+    "https://walkupco.com/industrial-services/bending/"
+   ],
+   "scale": "An 88,000 sq ft plant run by the same family since 1944",
+   "work": "Cones, lids and rolled plate for Gulf Coast industrial buyers",
+   "standards": [
+    "ISO 9001:2015",
+    "ASME U-Stamp"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl12-walkup-laser-floor.jpg",
+     "width": 1600,
+     "height": 1066,
+     "kind": "in-use",
+     "source": "https://walkupco.com/industrial-services/laser-cutting-services/",
+     "caption": "Bystronic laser cutting cells running on the Walkup Company floor in Houston"
+    },
+    {
+     "file": "sl12-walkup-laser-head.jpg",
+     "width": 1600,
+     "height": 1065,
+     "kind": "in-use",
+     "source": "https://walkupco.com/industrial-services/laser-cutting-services/",
+     "caption": "A Walkup Company laser head cutting a hole pattern in steel sheet"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-walkupco.md",
+   "lack": "tolerance figures, finishing such as powder coat, and named customers; its products page is empty",
+   "specs": [
+    [
+     "laser cuts carbon, stainless and aluminum to 3/4 in",
+     "https://walkupco.com/industrial-services/laser-cutting-services/"
+    ],
+    [
+     "plate rolling on Bertsch, Pullmax and Roundo rolls",
+     "https://walkupco.com/"
+    ],
+    [
+     "MIG, TIG, stick, flux-core, stud and spot welding",
+     "https://walkupco.com/"
+    ]
+   ]
+  },
   {
    "name": "Texas Metal Specialty",
    "city": "Houston (Pinemont)",
@@ -146,62 +202,6 @@
    ]
   },
   {
-   "name": "Walkup Company",
-   "city": "Houston (Armour Drive)",
-   "fit": "thick sheet and plate parts that need a big laser, long brakes and rolling under one roof",
-   "request": "Ask for the ISO 9001:2015 certificate it links and check the expiry date. For thin parts under 16 gauge, ask whether they run on the 10 kW laser or a smaller machine.",
-   "features": [
-    "Bystronic lasers up to 10,000 watts on 6 x 12 ft sheets",
-    "seven CNC press brakes up to 700 tons x 16 ft"
-   ],
-   "links": [
-    "https://walkupco.com/industrial-services/laser-cutting-services/",
-    "https://walkupco.com/industrial-services/bending/"
-   ],
-   "scale": "An 88,000 sq ft plant run by the same family since 1944",
-   "work": "Cones, lids and rolled plate for Gulf Coast industrial buyers",
-   "standards": [
-    "ISO 9001:2015",
-    "ASME U-Stamp"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [
-    {
-     "file": "sl12-walkup-laser-floor.jpg",
-     "width": 1600,
-     "height": 1066,
-     "kind": "in-use",
-     "source": "https://walkupco.com/industrial-services/laser-cutting-services/",
-     "caption": "Bystronic laser cutting cells running on the Walkup Company floor in Houston"
-    },
-    {
-     "file": "sl12-walkup-laser-head.jpg",
-     "width": 1600,
-     "height": 1065,
-     "kind": "in-use",
-     "source": "https://walkupco.com/industrial-services/laser-cutting-services/",
-     "caption": "A Walkup Company laser head cutting a hole pattern in steel sheet"
-    }
-   ],
-   "fact_file": "knowledge/competitors/sl-walkupco.md",
-   "lack": "tolerance figures and named customers; its products page is empty",
-   "specs": [
-    [
-     "laser cuts carbon, stainless and aluminum to 3/4 in",
-     "https://walkupco.com/industrial-services/laser-cutting-services/"
-    ],
-    [
-     "plate rolling on Bertsch, Pullmax and Roundo rolls",
-     "https://walkupco.com/"
-    ],
-    [
-     "MIG, TIG, stick, flux-core, stud and spot welding",
-     "https://walkupco.com/"
-    ]
-   ]
-  },
-  {
    "name": "Amtex Precision",
    "city": "Manvel (Greater Houston, about 20 miles south)",
    "fit": "stainless and aluminum parts and enclosures, including copper bus bars",
@@ -236,6 +236,42 @@
     [
      "CNC punching, powder coat and assembly in-house",
      "https://amtexprecision.com/capabilities/"
+    ]
+   ]
+  },
+  {
+   "name": "Mason Road Sheet Metal",
+   "city": "Houston (northwest)",
+   "fit": "HVAC duct and fittings at volume, plus simple custom pieces on a 12 ft brake",
+   "request": "Ask whether non-duct parts get their own schedule or queue behind duct orders. Ask for the tolerance it holds on the 12 ft brake.",
+   "features": [
+    "rectangular duct on full coil lines, plasma and waterjets",
+    "custom work on a 12 ft press brake and 12 ft shear"
+   ],
+   "links": [
+    "https://mrsheetmetal.com/",
+    "https://mrsheetmetal.com/"
+   ],
+   "scale": "Grown from 1,200 sq ft to more than 200,000 sq ft since 1989",
+   "work": "Round, oval and rectangular duct and fittings for mechanical contractors",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-mrsheetmetal.md",
+   "lack": "laser cutting, tolerance figures, finishing and any certificate; most of its products are duct",
+   "specs": [
+    [
+     "round, oval and spiral duct machinery",
+     "https://mrsheetmetal.com/"
+    ],
+    [
+     "high-definition plasma cutting",
+     "https://mrsheetmetal.com/"
+    ],
+    [
+     "rush and custom orders",
+     "https://mrsheetmetal.com/"
     ]
    ]
   },
@@ -356,7 +392,24 @@
    ],
    "tolerance": "",
    "lead": "",
-   "images": [],
+   "images": [
+    {
+     "file": "sl12-cs-nitrogen-container.jpg",
+     "width": 1600,
+     "height": 1200,
+     "kind": "product",
+     "source": "https://www.csmetalfab.com/",
+     "caption": "A nitrogen-purged shipping container listed under recent projects by C & S Metal Fabricating"
+    },
+    {
+     "file": "sl12-cs-circular-platform.jpg",
+     "width": 1600,
+     "height": 1200,
+     "kind": "product",
+     "source": "https://www.csmetalfab.com/",
+     "caption": "A circular platform with a self-closing gate listed under recent projects by C & S Metal Fabricating"
+    }
+   ],
    "fact_file": "knowledge/competitors/sl-csmetalfab.md",
    "lack": "laser cutting, plant size and machine sizes",
    "specs": [
