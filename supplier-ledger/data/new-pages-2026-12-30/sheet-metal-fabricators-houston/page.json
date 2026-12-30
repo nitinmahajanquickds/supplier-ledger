@@ -1,0 +1,447 @@
+{
+ "id": "SL-012",
+ "title": "Top 9 sheet metal fabricators in Houston (2027)",
+ "place": "Houston",
+ "process": "sheet metal fabrication",
+ "takeaways": [
+  "Many Houston names that AI and Maps return are HVAC or roofing shops, so check that the shop makes parts",
+  "Match laser bed, thickness and brake length to your part before you compare prices",
+  "Only Walkup Company, Amtex Precision and Rapid Turn name an ISO 9001 issuer or certificate; ask the others what they inspect"
+ ],
+ "scenario": [
+  "A buyer in Katy needs 300 powder-coated steel control boxes, 14 gauge, with a hinged door. A search for sheet metal fabrication in Houston returns duct shops, roofers and ornamental welders mixed in with real parts shops. The useful first question is which shops publish the laser, brake and finishing the part needs.",
+  "For that box, start with Texas Metal Specialty (Amada LC3015 laser, 350-ton brake, robotic welding) and Partners Metalfab, which builds UL-listed enclosures. For 1/2 in plate cones and rolled parts, look at Walkup Company and Eldred Sheet Metal. For stainless or copper bus bars, Amtex Precision is the closer fit."
+ ],
+ "example": {
+  "item": "enclosure",
+  "currency": "USD",
+  "quantity": 300,
+  "setup_a": 1500,
+  "unit_a": 62,
+  "setup_b": 300,
+  "unit_b": 70
+ },
+ "faq": [
+  [
+   "Which Houston sheet metal shops are ISO 9001 certified?",
+   "On the pages we read on 30 Dec 2026, Walkup Company links an ISO 9001:2015 certificate, Amtex Precision names Quality Systems Registrars (January 2023), and Rapid Turn Laser & Machine names DNV. Diverse Metal Products says compliant, which is not the same as certified. Ask each for the certificate and expiry date."
+  ],
+  [
+   "Who has the biggest laser and press brake in Houston?",
+   "Walkup Company lists Bystronic lasers up to 10,000 watts on 6 x 12 ft sheets and a 700-ton x 16 ft Pullmax brake. Eldred Sheet Metal lists a 600-ton x 12 ft brake but no laser."
+  ],
+  [
+   "Which shop builds UL-listed electrical enclosures?",
+   "Partners Metalfab says its Type 4, 4X and 12 enclosures are UL listed, in powder-coated steel or 304 and 316 stainless. Ask for the UL file number and check it in UL Product iQ."
+  ],
+  [
+   "Are HVAC duct shops a good fit for custom parts?",
+   "Usually not. Shops such as Mason Road Sheet Metal and AV Sheet Metal are built for duct and fittings. They can be fast on ductwork, but they rarely publish tolerances, lasers or finishing for machine parts."
+  ],
+  [
+   "Did these companies pay to be listed?",
+   "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any company."
+  ]
+ ],
+ "quotes": [],
+ "serp": {
+  "keyword": "sheet metal fabrication houston",
+  "volume": 70,
+  "kd": 30,
+  "country": "us",
+  "checked": "2026-12-30",
+  "source": "Ahrefs SERP overview, US",
+  "ranking": [
+   {
+    "pos": 2,
+    "url": "https://walkupco.com/",
+    "dr": 2,
+    "misses": "One shop's own page; no other options to compare"
+   },
+   {
+    "pos": 4,
+    "url": "https://www.yelp.com/search?find_desc=Sheet+Metal+Shop&find_loc=Houston%2C+TX",
+    "dr": 94,
+    "misses": "Mixes HVAC, roofing and parts shops; star ratings with no equipment or certificates"
+   },
+   {
+    "pos": 6,
+    "url": "https://www.approvedsheetmetal.com/states-we-serve/sheet-metal-fabrication-texas/houston",
+    "dr": 34,
+    "misses": "A New Hampshire shop's city page; no Houston suppliers"
+   },
+   {
+    "pos": 10,
+    "url": "https://www.thumbtack.com/tx/houston/metal-fabricators",
+    "dr": 90,
+    "misses": "Lead marketplace for homeowners; no capability data"
+   }
+  ],
+  "ours_better": [
+   "Laser size, brake tonnage and certificates per shop, each linked to the shop's own page and dated",
+   "HVAC, roofing and ornamental shops separated out with the reason, so a parts buyer does not waste a call",
+   "Setup against unit price at two quotes, and where the break-even falls"
+  ],
+  "authority_gap": "Supplier Ledger is a new site with no measurable DR against Yelp (94) and Thumbtack (90). Plan: link from the Supplier Ledger sheet metal category and the Texas CNC list, and seek listings on Houston manufacturing association resource pages; re-check rank by 29 Jan 2027.",
+  "neutral": true,
+  "offsite": [
+   "Houston manufacturing association resource list",
+   "Local sourcing guide citations"
+  ]
+ },
+ "interpretation": "The scores reward what each shop publishes, so a capable fabricator with a thin website can rank lower than it deserves. Texas Metal Specialty leads because it publishes machine models and sizes and earns the most reviews and AI mentions. Walkup Company leads on raw capacity. Nobody earns certificate points: no shop links an issuer record we could check.",
+ "buyer_note": "Amtex Precision is in Manvel, about 20 miles south of downtown. That matters if you need same-day pickups on the north side.",
+ "others": "Beyond Texas Metal Specialty, Walkup Company and the rest of the ranked list, we checked 20 more Houston names. Most turned out to be HVAC duct, roofing or ornamental shops, or published too few facts we could check.",
+ "cost_note": "Ask both shops whether the price includes powder coat, hardware and the flat-pattern programming.",
+ "guide_title": "What should you send with a sheet metal RFQ in Houston?",
+ "guide": [
+  "Send the 3D model and a flat pattern if you have one, the drawing with tolerances and bend notes, the material, gauge and finish, and the quantity per release. Mark hardware such as PEM nuts and hinges.",
+  "Say whether you need a certificate, a first-article report or UL listing. Each changes which shops can quote.",
+  "Ask which laser and brake the part runs on, what is included in setup, and the lead time with and without powder coat. Run a first lot before you move a whole program."
+ ],
+ "suppliers": [
+  {
+   "name": "Texas Metal Specialty",
+   "city": "Houston (Pinemont)",
+   "fit": "precision sheet parts from prototype to production, with laser, a 350-ton brake and robotic welding",
+   "request": "Send a flat pattern and ask which jobs run on the Amada laser and which on the 350-ton brake. Ask what inspection report comes with a production lot, since no certificate is named.",
+   "features": [
+    "Amada LC3015 laser with a 5 x 10 ft bed and a 40-sheet loader",
+    "350-ton Accupress brake, 1/4 in stainless up to 14 ft"
+   ],
+   "links": [
+    "https://www.texasmetalspecialty.com/laser-cutting",
+    "https://www.texasmetalspecialty.com/brake-roll"
+   ],
+   "scale": "A family-owned shop making parts in Houston since 1947",
+   "work": "Medical, food service, oil and gas, OEM and fleet upfitting parts",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl12-tms-robot-cell.jpg",
+     "width": 1332,
+     "height": 999,
+     "kind": "in-use",
+     "source": "https://www.texasmetalspecialty.com/robotic-welding",
+     "caption": "The OTC robotic welding arm and turntable on the Texas Metal Specialty shop floor in Houston"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-texasmetalspecialty.md",
+   "lack": "any quality certificate, tolerance figures and plant size",
+   "specs": [
+    [
+     "laser cuts carbon steel to 5/8 in and stainless to 3/8 in",
+     "https://www.texasmetalspecialty.com/laser-cutting"
+    ],
+    [
+     "OTC robotic weld cell with a turntable",
+     "https://www.texasmetalspecialty.com/robotic-welding"
+    ],
+    [
+     "shop drawings in Solid Edge and AutoCAD",
+     "https://www.texasmetalspecialty.com/about"
+    ]
+   ]
+  },
+  {
+   "name": "Walkup Company",
+   "city": "Houston (Armour Drive)",
+   "fit": "thick sheet and plate parts that need a big laser, long brakes and rolling under one roof",
+   "request": "Ask for the ISO 9001:2015 certificate it links and check the expiry date. For thin parts under 16 gauge, ask whether they run on the 10 kW laser or a smaller machine.",
+   "features": [
+    "Bystronic lasers up to 10,000 watts on 6 x 12 ft sheets",
+    "seven CNC press brakes up to 700 tons x 16 ft"
+   ],
+   "links": [
+    "https://walkupco.com/industrial-services/laser-cutting-services/",
+    "https://walkupco.com/industrial-services/bending/"
+   ],
+   "scale": "An 88,000 sq ft plant run by the same family since 1944",
+   "work": "Cones, lids and rolled plate for Gulf Coast industrial buyers",
+   "standards": [
+    "ISO 9001:2015",
+    "ASME U-Stamp"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl12-walkup-laser-floor.jpg",
+     "width": 1600,
+     "height": 1066,
+     "kind": "in-use",
+     "source": "https://walkupco.com/industrial-services/laser-cutting-services/",
+     "caption": "Bystronic laser cutting cells running on the Walkup Company floor in Houston"
+    },
+    {
+     "file": "sl12-walkup-laser-head.jpg",
+     "width": 1600,
+     "height": 1065,
+     "kind": "in-use",
+     "source": "https://walkupco.com/industrial-services/laser-cutting-services/",
+     "caption": "A Walkup Company laser head cutting a hole pattern in steel sheet"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-walkupco.md",
+   "lack": "tolerance figures and named customers; its products page is empty",
+   "specs": [
+    [
+     "laser cuts carbon, stainless and aluminum to 3/4 in",
+     "https://walkupco.com/industrial-services/laser-cutting-services/"
+    ],
+    [
+     "plate rolling on Bertsch, Pullmax and Roundo rolls",
+     "https://walkupco.com/"
+    ],
+    [
+     "MIG, TIG, stick, flux-core, stud and spot welding",
+     "https://walkupco.com/"
+    ]
+   ]
+  },
+  {
+   "name": "Amtex Precision",
+   "city": "Manvel (Greater Houston, about 20 miles south)",
+   "fit": "stainless and aluminum parts and enclosures, including copper bus bars",
+   "request": "Ask for the Quality Systems Registrars certificate and its renewal date. Check the drive time from Manvel if you need daily deliveries in north Houston.",
+   "features": [
+    "6,000-watt fiber laser with automatic load and unload",
+    "robotic weld cell for mild and stainless steel"
+   ],
+   "links": [
+    "https://amtexprecision.com/capabilities/laser-cutting/",
+    "https://amtexprecision.com/capabilities/robotic-welding/"
+   ],
+   "scale": "Run by the Melton family in metal fabrication since 1983",
+   "work": "Aerospace, electronics, instrumentation and medical parts in stainless and aluminum",
+   "standards": [
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-amtexprecision.md",
+   "lack": "plant size, brake tonnage and a certificate copy with its expiry date",
+   "specs": [
+    [
+     "laser cuts steel and stainless to 1 in, copper to 5/8 in",
+     "https://amtexprecision.com/capabilities/laser-cutting/"
+    ],
+    [
+     "servo-electric bending with Autopol 3D offline programming",
+     "https://amtexprecision.com/capabilities/forming-bending/"
+    ],
+    [
+     "CNC punching, powder coat and assembly in-house",
+     "https://amtexprecision.com/capabilities/"
+    ]
+   ]
+  },
+  {
+   "name": "Eldred Sheet Metal",
+   "city": "Houston (Near Northside)",
+   "fit": "heavy formed parts such as guards, hoppers, cones and pans from 16 gauge to 2 in plate",
+   "request": "Ask whether your thin parts need laser cutting, which Eldred does not list. For plate work, ask for the press brake and die that would form your part.",
+   "features": [
+    "cuts 16 gauge to 3 in plate by flame, plasma or shear",
+    "four press brakes, the largest 600 tons x 12 ft"
+   ],
+   "links": [
+    "https://www.eldredsheetmetal.com/",
+    "https://eldredsheetmetal.com/press-brake-forming.html/"
+   ],
+   "scale": "In business since 1946; the Smoot family bought it in 1993",
+   "work": "Belt guards, hoppers, hydraulic tanks, machine frames and transitions",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-eldredsheetmetal.md",
+   "lack": "laser cutting, any quality certificate and tolerance figures",
+   "specs": [
+    [
+     "forms 16 gauge to 2 in material",
+     "https://eldredsheetmetal.com/press-brake-forming.html/"
+    ],
+    [
+     "plate rolling and full fabrication",
+     "https://www.eldredsheetmetal.com/"
+    ]
+   ]
+  },
+  {
+   "name": "Burgess Specialty Fabricating",
+   "city": "Houston (northwest, off Hwy 290)",
+   "fit": "parts that need both CNC machining and sheet metal from one supplier",
+   "request": "Ask for the machine list for both the machine shop and the sheet metal side. Ask whether one lot moves between them without outside work.",
+   "features": [
+    "precision CNC machining",
+    "sheet metal fabrication"
+   ],
+   "links": [
+    "https://www.burgessfab.com/",
+    "https://www.burgessfab.com/"
+   ],
+   "scale": "A 30,000 sq ft machine shop and fab shop, founded in 1978",
+   "work": "Electronics, oilfield, medical, food processing and telecom parts",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-burgessfab.md",
+   "lack": "an equipment list, material thickness limits and any certificate",
+   "specs": [
+    [
+     "welding and finishing in-house",
+     "https://www.burgessfab.com/"
+    ],
+    [
+     "design help with part development",
+     "https://www.burgessfab.com/"
+    ]
+   ]
+  },
+  {
+   "name": "Campo Sheet Metal Works",
+   "city": "Houston (East End)",
+   "fit": "custom industrial fabrication that needs waterjet cutting and plate rolling",
+   "request": "Ask for the waterjet bed size and the largest plate it rolls. Ask for an example part close to yours.",
+   "features": [
+    "waterjet cutting",
+    "press brake forming"
+   ],
+   "links": [
+    "https://www.camposheetmetal.com/",
+    "https://www.camposheetmetal.com/"
+   ],
+   "scale": "Family-run since 1926, now in its fourth generation",
+   "work": "Oil and gas, aerospace, petrochemical, food and beverage and material-handling work",
+   "standards": [],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-camposheetmetal.md",
+   "lack": "any equipment sizes, thickness limits or certificate; the whole site is one page",
+   "specs": [
+    [
+     "plate rolling",
+     "https://www.camposheetmetal.com/"
+    ],
+    [
+     "custom industrial metal fabrication",
+     "https://www.camposheetmetal.com/"
+    ]
+   ]
+  },
+  {
+   "name": "C & S Metal Fabricating",
+   "city": "Houston (Southeast)",
+   "fit": "code work: cabinets, guards and vessels that need ASME-stamped welding",
+   "request": "Ask whether thin cabinet parts are plasma cut or sent out. Ask for the National Board record that backs the U and R stamps.",
+   "features": [
+    "CNC plasma cutting, punching and drilling",
+    "press brake forming and plate rolling"
+   ],
+   "links": [
+    "https://www.csmetalfab.com/",
+    "https://www.csmetalfab.com/"
+   ],
+   "scale": "An ASME code shop with U and R stamps",
+   "work": "Cabinets, panels, guards, heat exchangers and pump skids",
+   "standards": [
+    "ASME Section VIII Div 1 (U-Stamp)",
+    "ASME R-Stamp"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-csmetalfab.md",
+   "lack": "laser cutting, plant size and machine sizes",
+   "specs": [
+    [
+     "welders certified to ASME Section IX",
+     "https://www.csmetalfab.com/"
+    ],
+    [
+     "FCAW, MIG, TIG, submerged arc and stick welding",
+     "https://www.csmetalfab.com/"
+    ]
+   ]
+  },
+  {
+   "name": "Rapid Turn Laser & Machine",
+   "city": "Houston (Greenspoint)",
+   "fit": "rush laser-cut blanks and short runs, with quotes inside a day",
+   "request": "Ask what the 24-hour guarantee covers: material in stock, part count and thickness. Ask for the DNV certificate number.",
+   "features": [
+    "guaranteed 24-hour laser cutting service",
+    "press brake bending, rolling and TIG/MIG welding"
+   ],
+   "links": [
+    "https://rapidturnlaser.com/",
+    "https://rapidturnlaser.com/services/sheet-metal-fabrication/"
+   ],
+   "scale": "Serving Houston and the southern United States",
+   "work": "Prototypes through production runs of laser-cut and fabricated parts",
+   "standards": [
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-rapidturnlaser.md",
+   "lack": "laser wattage, bed size, thickness limits and plant size",
+   "specs": [
+    [
+     "CNC machining, deburring and parts marking",
+     "https://rapidturnlaser.com/services/sheet-metal-fabrication/"
+    ],
+    [
+     "most laser quotes back in under 24 hours",
+     "https://rapidturnlaser.com/"
+    ],
+    [
+     "saw cutting of pipe, bar and tube",
+     "https://rapidturnlaser.com/services/sheet-metal-fabrication/"
+    ]
+   ]
+  },
+  {
+   "name": "Partners Metalfab",
+   "city": "Houston (East)",
+   "fit": "UL-listed NEMA 4, 4X and 12 electrical enclosures in powder-coated steel or stainless",
+   "request": "Ask for the UL file number and check it in UL Product iQ. Ask for the gauge and gasket used on a Type 4X box your size.",
+   "features": [
+    "UL Listed Type 4, 4X and 12 enclosures",
+    "304 or 316 stainless steel enclosures"
+   ],
+   "links": [
+    "https://www.partnersmetalfab.com/ul-listed-type-4-4x-12-enclosures",
+    "https://www.partnersmetalfab.com/ul-listed-type-4-4x-12-enclosures"
+   ],
+   "scale": "More than 40 years in fabrication, trading as Metal Craft and Robbins Metalfab",
+   "work": "Enclosures for electrical companies, distributors, breweries and oil rigs",
+   "standards": [
+    "UL Listed (Type 4/4X & 12)"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-partnersmetalfab.md",
+   "lack": "its UL file number, an equipment list and plant size",
+   "specs": [
+    [
+     "powder coating in a range of colors",
+     "https://www.partnersmetalfab.com/ul-listed-type-4-4x-12-enclosures"
+    ],
+    [
+     "3D modeling of custom enclosures",
+     "https://www.partnersmetalfab.com/ul-listed-type-4-4x-12-enclosures"
+    ]
+   ]
+  }
+ ],
+ "url": "https://suppliers.rankcitations.com/sheet-metal-fabricators-houston/"
+}

@@ -1,0 +1,30 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+Texas Metal Specialty,texasmetalspecialty.com,https://www.texasmetalspecialty.com/about,2026-12-30,0,19,11,11,not tested,10,5,56,65.9,keep,"precision sheet parts from prototype to production, with laser, a 350-ton brake and robotic welding"
+Walkup Company,walkupco.com,https://walkupco.com/,2026-12-30,0,20,15,10,not tested,4,3,52,61.2,keep,"thick sheet and plate parts that need a big laser, long brakes and rolling under one roof"
+Amtex Precision,amtexprecision.com,https://amtexprecision.com/about/,2026-12-30,0,19,10,11,not tested,7,0,47,55.3,keep,"stainless and aluminum parts and enclosures, including copper bus bars"
+Eldred Sheet Metal,eldredsheetmetal.com,https://www.eldredsheetmetal.com/,2026-12-30,0,16,12,9,not tested,4,3,44,51.8,keep,"heavy formed parts such as guards, hoppers, cones and pans from 16 gauge to 2 in plate"
+Burgess Specialty Fabricating,burgessfab.com,https://www.burgessfab.com/,2026-12-30,0,15,10,10,not tested,7,0,42,49.4,keep,parts that need both CNC machining and sheet metal from one supplier
+Campo Sheet Metal Works,camposheetmetal.com,https://www.camposheetmetal.com/,2026-12-30,0,14,5,11,not tested,7,3,40,47.1,keep,custom industrial fabrication that needs waterjet cutting and plate rolling
+C & S Metal Fabricating,csmetalfab.com,https://www.csmetalfab.com/,2026-12-30,0,15,8,10,not tested,4,0,37,43.5,keep,"code work: cabinets, guards and vessels that need ASME-stamped welding"
+Rapid Turn Laser & Machine,rapidturnlaser.com,https://rapidturnlaser.com/,2026-12-30,0,16,8,8,not tested,4,0,36,42.4,keep,"rush laser-cut blanks and short runs, with quotes inside a day"
+Partners Metalfab,partnersmetalfab.com,https://www.partnersmetalfab.com/ul-listed-type-4-4x-12-enclosures,2026-12-30,0,14,6,10,not tested,4,0,34,40.0,keep,"UL-listed NEMA 4, 4X and 12 electrical enclosures in powder-coated steel or stainless"
+Diverse Metal Products,diversemetalproducts.com,https://www.diversemetalproducts.com/,2026-12-30,0,6,3,4,not tested,0,0,13,15.3,drop,"ChatGPT named it on 30 Dec, so we read its site closely: one page that says ISO 9001:2015 compliant, not certified, and lists no equipment"
+Mason Road Sheet Metal,mrsheetmetal.com,https://mrsheetmetal.com/,2026-12-30,0,9,10,6,not tested,0,0,25,29.4,drop,"Large plant, but built around HVAC duct for mechanical contractors; its custom line lists only a 12 ft brake, 12 ft shear and plasma"
+JK Welding,jkwelding.net,https://jkwelding.net/,2026-12-30,0,10,4,5,not tested,0,0,19,22.4,drop,"Fiber laser, CNC plasma and AWS-certified welders, but no machine models, sizes or address on its site"
+Precision Welding & Fabrication,weweld.com,https://weweld.com/products-services/,2026-12-30,0,9,8,9,not tested,0,0,26,30.6,drop,"ASME vessels, structural steel and process piping: heavy fabrication rather than sheet metal parts"
+Tech Fab,tech-fab.com,https://www.tech-fab.com/,2026-12-30,0,6,8,9,not tested,0,0,23,27.1,drop,"Modules, pressure vessels and field construction; no sheet metal equipment listed"
+General Metal Fabricating,genmetfab.com,https://www.genmetfab.com/,2026-12-30,0,7,3,4,not tested,0,0,14,16.5,drop,"Skids, vessels and formed plate; no equipment or plant facts"
+Approved Sheet Metal,approvedsheetmetal.com,https://www.approvedsheetmetal.com/states-we-serve/sheet-metal-fabrication-texas/houston,2026-12-30,0,12,6,6,not tested,0,0,24,28.2,drop,"Ranks for this search, but makes the parts in Hudson, New Hampshire and ships them to Houston"
+Texas Sheet Metal Services,texassheetmetalservices.com,https://texassheetmetalservices.com/fabrication-shop/,2026-12-30,0,8,3,3,not tested,0,0,14,16.5,drop,"Laser cutting only to 1/4 in, and no street address on the page we read"
+AV Sheet Metal,avsheetmetal.com,https://avsheetmetal.com/services/sheet-metal-fabrication/,2026-12-30,0,6,4,4,not tested,0,0,14,16.5,drop,Google AI Mode named it on 30 Dec; its site describes HVAC ductwork for contractors
+All-Rite Sheet Metal,arsheetmetal.com,https://www.arsheetmetal.com/,2026-12-30,0,7,4,8,not tested,0,0,19,22.4,drop,"Named by both AI answers on 30 Dec; it is an architectural roofing, gutter and wall-panel contractor"
+Blumenthal Sheet Metal,blumenthalsheetmetal.com,https://blumenthalsheetmetal.com/,2026-12-30,0,6,2,3,not tested,0,0,11,12.9,drop,"CNC punching and forming named, but no machine sizes, plant facts or dates"
+J & L Sheet Metal,jandlsheetmetalhouston.com,https://jandlsheetmetalhouston.com/,2026-12-30,0,5,2,4,not tested,0,0,11,12.9,drop,"Google AI Mode named it on 30 Dec; strainers, tanks, handrails and countertops, with no equipment listed"
+Space City Fabrication,maps.google.com/spacecityfabrication,https://www.google.com/maps/search/Space+City+Fabrication+Houston,2026-12-30,0,2,1,2,not tested,0,0,5,5.9,drop,"Google AI Mode named it first on 30 Dec, but we found no working website, so there were no capability facts to check"
+Titan Metals,titanmetals.us,https://titanmetals.us/,2026-12-30,0,2,1,1,not tested,0,0,4,4.7,drop,"ChatGPT named it on 30 Dec, but the site did not load a capability page for us"
+Universal Sheet Metal,usminc.net,https://usminc.net/,2026-12-30,0,6,4,6,not tested,0,0,16,18.8,drop,"Architectural ACM panels, flashing and installation"
+S & H Manufacturing,sandhmanufacturing.com,https://www.sandhmanufacturing.com/,2026-12-30,0,5,4,6,not tested,0,0,15,17.6,drop,"Steel products for power-line and substation builders, not custom parts"
+Ross Metal Works,rossmetalworks.com,https://www.rossmetalworks.com/,2026-12-30,0,4,2,3,not tested,0,0,9,10.6,drop,"Ornamental doors, gates and railings"
+Hou-Tex Sheet Metal,houtexsheetmetal.com,https://houtexsheetmetal.com/,2026-12-30,0,3,2,2,not tested,0,0,7,8.2,drop,Fabrication and installation; no equipment listed on its site
+Peck and Company,peckandcompany.com,https://www.peckandcompany.com/,2026-12-30,0,3,2,4,not tested,0,0,9,10.6,drop,Decorative metalwork and drapery hardware
+M & M Manufacturing,mmmfg.com,https://www.mmmfg.com/,2026-12-30,0,8,8,6,not tested,0,0,22,25.9,drop,An HVAC duct producer headquartered in Fort Worth
