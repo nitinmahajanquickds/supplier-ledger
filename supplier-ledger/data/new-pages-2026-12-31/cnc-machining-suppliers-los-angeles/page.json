@@ -1,0 +1,597 @@
+{
+ "id": "SL-013",
+ "title": "Top 9 CNC machine shops in Los Angeles (2027)",
+ "place": "Los Angeles",
+ "process": "CNC machining",
+ "takeaways": [
+  "Delta Hi-Tech ranks first of the nine picks on dated public evidence, as the best fit for aerospace and defense production runs that need 5-axis milling, turn-mill and sheet metal under one roof.",
+  "RJ Enterprises suits small Swiss-turned and milled parts in volume, with published tolerances, and L.A. Gauge Company suits ultra-precision parts and beryllium or AlBeMet components, so pick by the job rather than the rank.",
+  "When we put the same buyer question to five AI engines on 31 Dec 2026, they named RJ Enterprises most often, in three of the five answers, while seven of the nine picks came up in none of the answers.",
+  "Six of the nine shops link an in-date AS9100 certificate; check the expiry date against your program length",
+  "Pick by part type first: Swiss and small turned parts, big 5-axis parts, beryllium, or EDM",
+  "ChatGPT named shops whose certificate had expired or whose domain was for sale, so check before you call"
+ ],
+ "scenario": [
+  "A buyer in El Segundo needs 400 titanium brackets a quarter for a satellite program, 5-axis, with AS9100 paperwork. Searching CNC machining in Los Angeles returns a shop's own city page, Yelp and a directory, none of which say which shop holds a current certificate or which machines it runs.",
+  "Start with the part. For small turned parts in volume, RJ Enterprises and PTG Precision run Swiss lathes in Gardena, near the South Bay. For big or high-volume 5-axis work, Delta Hi-Tech and S&H Machine publish the deepest benches. For beryllium or micron work, L.A. Gauge Company. For hardened parts that need EDM, Maroney Company. Then check the certificate expiry against how long the program will run."
+ ],
+ "example": {
+  "item": "titanium bracket",
+  "currency": "USD",
+  "quantity": 400,
+  "setup_a": 3200,
+  "unit_a": 58,
+  "setup_b": 600,
+  "unit_b": 66
+ },
+ "faq": [
+  [
+   "Which Los Angeles CNC shops have a current AS9100 certificate?",
+   "On 31 Dec 2026 six shops on this list linked an in-date issuer document: Delta Hi-Tech (ISA, to 20 Feb 2028), RJ Enterprises (DNV, to 26 Oct 2027), L.A. Gauge Company (Intertek, to 20 Jul 2027), Vinaco Precision Machining (IAPMO, to 14 Mar 2028), Maroney Company (BSI, to 25 Jun 2029) and SMI CA (IAPMO, to 29 Aug 2028). S&H Machine, PTG Precision and Hydromach say they are AS9100 certified but link no certificate copy with an expiry date."
+  ],
+  [
+   "Which shop is best for Swiss-turned parts?",
+   "RJ Enterprises lists sixteen Citizen, Miyano and Tsugami Swiss-type lathes and publishes ±.0005 in on turned diameters. PTG Precision runs Tsugami and Star Swiss lathes plus over 20 automatic screw machines for higher quantities."
+  ],
+  [
+   "Who can machine large parts in Los Angeles?",
+   "Delta Hi-Tech lists capacity to 84 x 40 x 30 in and 10,000 lb. Hydromach lists vertical tables to 30 x 80 in and lathes to 40 in between centers."
+  ],
+  [
+   "Why is a shop ChatGPT named missing from this list?",
+   "We checked each one. Advanced Pacific Manufacturing's certificate on its site expired on 12 Sep 2026, Genesis Machining's domain is for sale, LA CNC Inc's site shows no machine list or certificate we could check, and Panther Engineering's machine list is a 2017 PDF from an old address. They are listed under Also checked with the reason."
+  ],
+  [
+   "Did these shops pay to be listed?",
+   "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any shop."
+  ]
+ ],
+ "quotes": [],
+ "serp": {
+  "keyword": "cnc machining los angeles",
+  "volume": 70,
+  "kd": 2,
+  "country": "us",
+  "checked": "2026-12-31",
+  "source": "Ahrefs SERP overview, US",
+  "ranking": [
+   {
+    "pos": 2,
+    "url": "https://ameriprectool.com/los-angeles-cnc-machine-shops/",
+    "dr": 8,
+    "misses": "One shop's city page; no other options or certificates to compare"
+   },
+   {
+    "pos": 3,
+    "url": "https://lacncmachineshop.com/",
+    "dr": 3,
+    "misses": "A single shop's home page; no equipment list we could load"
+   },
+   {
+    "pos": 4,
+    "url": "https://www.yelp.com/search?find_desc=Cnc+Machine+Shop&find_loc=Los+Angeles%2C+CA",
+    "dr": 94,
+    "misses": "Star ratings mixed with hobby and repair shops; no machines or certificates"
+   },
+   {
+    "pos": 10,
+    "url": "https://www.mfg.com/cnc-machining-shops-california",
+    "dr": 68,
+    "misses": "A statewide directory; no Los Angeles ranking and no certificate dates"
+   }
+  ],
+  "ours_better": [
+   "Each shop's certificate read from the issuer document, with its expiry date",
+   "Machine models and sizes per shop, each linked to the shop's own page and dated",
+   "One table near the top that says who each shop suits and who it does not"
+  ],
+  "authority_gap": "Supplier Ledger is a new site with no measurable DR against Yelp (94) and MFG.com (68). Plan: link from the Supplier Ledger CNC category and the Texas, Ohio and Michigan CNC lists, and seek listings on Southern California manufacturing association resource pages; re-check rank by 30 Jan 2027.",
+  "neutral": true,
+  "offsite": [
+   "Southern California manufacturing association resource list",
+   "Local sourcing guide citations"
+  ]
+ },
+ "interpretation": "The scores reward what each shop publishes, so a capable shop with a thin website can rank lower than it deserves. Delta Hi-Tech leads on published machines, plant size and an in-date certificate. RJ Enterprises is close behind with the best Google reviews and both AI answers naming it. S&H Machine and PTG Precision would rise with a certificate we could open.",
+ "buyer_note": "Los Angeles shops spread from Chatsworth in the north to Gardena and Santa Fe Springs in the south, so drive time matters for walk-the-floor reviews.",
+ "others": "Beyond Delta Hi-Tech, RJ Enterprises and the rest of the ranked list, we checked 16 more Los Angeles names. Some are solid shops with fewer facts we could check; others had an expired certificate, too few published facts, or are outside the area.",
+ "cost_note": "Ask both shops whether the price includes first-article inspection, finishing and material certs.",
+ "guide_title": "What should you send with a CNC RFQ in Los Angeles?",
+ "guide": [
+  "Send the 3D model and the drawing with tolerances, the material and its spec, the finish, and the quantity per release. Mark the critical features.",
+  "Say whether you need AS9100 paperwork, ITAR handling or a first-article report to AS9102. Each changes which shops can quote.",
+  "Ask which machine the part runs on, what setup covers, and the lead time for the first lot and for repeats. Run a first lot before you move a whole program."
+ ],
+ "suppliers": [
+  {
+   "name": "Delta Hi-Tech",
+   "city": "Chatsworth (San Fernando Valley)",
+   "fit": "aerospace and defense production runs that need 5-axis milling, turn-mill and sheet metal under one roof",
+   "request": "Ask which of the four buildings will run your part, and for a capacity date on the INDEX or five-axis cell before you place a program.",
+   "features": [
+    "seven five-axis trunnion machines from OKK and Kitamura",
+    "12 INDEX G200 and 2 G300 twin-spindle turn-mills"
+   ],
+   "links": [
+    "https://deltahi-tech.com/capabilities/",
+    "https://deltahi-tech.com/capabilities/"
+   ],
+   "scale": "160+ machines, 250+ staff and 120,000 sq ft in Chatsworth",
+   "work": "Aircraft structures and missile parts on long aerospace and defense programs",
+   "standards": [
+    "AS9100D",
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-delta-mill-cut.jpg",
+     "width": 1600,
+     "height": 1067,
+     "kind": "in-use",
+     "source": "https://deltahi-tech.com/our-facility/",
+     "caption": "A Delta Hi-Tech vertical mill cutting an aluminum block held in vises in Chatsworth"
+    },
+    {
+     "file": "sl13-delta-ntx3000.jpg",
+     "width": 1024,
+     "height": 565,
+     "kind": "in-use",
+     "source": "https://deltahi-tech.com/equipment/",
+     "caption": "The DMG MORI NTX 3000 mill-turn on the Delta Hi-Tech floor"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-deltahi-tech.md",
+   "lack": "tolerance figures and lead times",
+   "specs": [
+    [
+     "horizontal and vertical capacity to 84 x 40 x 30 in and 10,000 lb",
+     "https://deltahi-tech.com/capabilities/"
+    ],
+    [
+     "7 DCC CMMs programmed with PC-DMIS",
+     "https://deltahi-tech.com/capabilities/"
+    ],
+    [
+     "fiber lasers and nine press brakes up to 144 tons in its fabrication shop",
+     "https://deltahi-tech.com/capabilities/"
+    ]
+   ],
+   "honest": [
+    "Aerospace, defense and medical programs that release hundreds of turned or 5-axis parts at a time",
+    "A one-off prototype or a small job: it says it built its shop for high-volume production",
+    "The biggest published machine list here, in-house sheet metal and CMMs, and an in-date AS9100D certificate to Feb 2028",
+    "No tolerance or lead-time figures; 4.1 stars from 18 Google reviews is the weakest rating of the top two",
+    "Quote request form on its site; no prices published"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "RJ Enterprises",
+   "city": "Gardena (South Bay)",
+   "fit": "small Swiss-turned and milled parts in volume, with published tolerances",
+   "request": "Send the print with your critical diameters marked and ask whether the part runs Swiss or on a lathe. Its DNV certificate expires 26 Oct 2027, so ask about the renewal audit for programs past that date.",
+   "features": [
+    "sixteen Citizen, Miyano and Tsugami Swiss-type lathes",
+    "five 5-axis centers, led by an Okuma Genos M560V-5AX"
+   ],
+   "links": [
+    "https://www.rjenterprise.net/",
+    "https://www.rjenterprise.net/equipment"
+   ],
+   "scale": "35+ CNC machines with an in-house inspection lab",
+   "work": "Swiss-turned shafts, bone screws and connector bodies for medical and defense buyers",
+   "standards": [
+    "AS9100D",
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-rj-swiss-row.jpg",
+     "width": 1600,
+     "height": 1200,
+     "kind": "in-use",
+     "source": "https://www.rjenterprise.net/",
+     "caption": "Swiss-type lathes with bar feeders in a row on the RJ Enterprises floor in Gardena"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-rjenterprise.md",
+   "lack": "plant size and lead times",
+   "specs": [
+    [
+     "±.0005 in on turned diameters and ±.001 in on milled features",
+     "https://www.rjenterprise.net/"
+    ],
+    [
+     "ZEISS ACCURA and Mitutoyo CMMs plus four Keyence IM systems",
+     "https://www.rjenterprise.net/"
+    ],
+    [
+     "largest listed mill travel 64 in on a Haas VF-6SS",
+     "https://www.rjenterprise.net/equipment"
+    ]
+   ],
+   "honest": [
+    "Small turned and milled parts in volume: medical shafts, connectors, defense hardware",
+    "Large parts: the biggest travel on its machine list is 64 in on a Haas VF-6SS",
+    "Publishes tolerances, a full machine list and its DNV certificate; 4.7 stars from 27 Google reviews",
+    "No plant size or lead times published",
+    "Contact form, plus a FirstChip tool that shows which of its machines a part would run on"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "L.A. Gauge Company",
+   "city": "Sun Valley (San Fernando Valley)",
+   "fit": "ultra-precision parts and beryllium or AlBeMet components",
+   "request": "Ask for the beryllium handling and passivation steps in writing, and what the 1 micron figure applies to on a part like yours.",
+   "features": [
+    "six Mitsui-Seiki VX550-5X five-axis verticals",
+    "beryllium and aluminum-beryllium (AlBeMet) build-to-print parts"
+   ],
+   "links": [
+    "https://lagauge.com/",
+    "https://lagauge.com/"
+   ],
+   "scale": "AS9100 registered with Intertek since July 2006",
+   "work": "Critical beryllium and exotic-metal parts for aerospace and defense companies",
+   "standards": [
+    "AS9100D",
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [],
+   "fact_file": "knowledge/competitors/sl-lagauge.md",
+   "lack": "plant size, staff count and photos of its own floor (the site uses stock images)",
+   "specs": [
+    [
+     "machining tolerances to 1 micron (0.00004 in)",
+     "https://lagauge.com/"
+    ],
+    [
+     "Zeiss and Mitutoyo CMMs",
+     "https://lagauge.com/"
+    ],
+    [
+     "Mitsubishi wire and sinker EDM",
+     "https://lagauge.com/"
+    ]
+   ],
+   "honest": [
+    "Beryllium, AlBeMet and other parts where a micron matters, including optics",
+    "Everyday aluminum production parts, where that level of precision costs more than you need",
+    "Publishes micron tolerances, its full machine and CMM list, and an Intertek certificate valid to Jul 2027",
+    "3.3 stars from 9 Google reviews; its site photos are stock images, not its own floor",
+    "Request-a-quote button and sales email; no prices published"
+   ],
+   "noshot": "Its site shows stock images rather than its own floor, so we have no photo of L.A. Gauge Company to show"
+  },
+  {
+   "name": "S&H Machine",
+   "city": "Burbank, with a second campus in South El Monte",
+   "fit": "complex titanium and 5-axis aerospace parts on long programs",
+   "request": "Ask for the AS9100 certificate and its expiry date, and which campus will make your part. If you need parts on the shelf, ask how its no-cost inventory offer works.",
+   "features": [
+    "more than 70 CNC machines, including 5-axis mills",
+    "palletized 5-axis centers that run unattended"
+   ],
+   "links": [
+    "https://shmachine.com/",
+    "https://shmachine.com/about/"
+   ],
+   "scale": "Eight buildings and 47,000 sq ft across two campuses",
+   "work": "Tier 1 customers including Crane Aerospace & Electronics, Eaton Aerospace, Esterline and MOOG",
+   "standards": [
+    "AS9100"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-sh-nmv5000.jpg",
+     "width": 1280,
+     "height": 651,
+     "kind": "in-use",
+     "source": "https://shmachine.com/about/news/",
+     "caption": "An S&H Machine operator at a Mori Seiki NMV5000 DCG, one of its more than 70 CNC machines"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-shmachine.md",
+   "lack": "machine models and sizes, and a certificate copy with its expiry date",
+   "specs": [
+    [
+     "titanium parts that other shops avoid",
+     "https://shmachine.com/"
+    ],
+    [
+     "impellers and hydraulic manifolds",
+     "https://shmachine.com/"
+    ],
+    [
+     "stock held at no added cost for buyers who need zero lead time",
+     "https://shmachine.com/about/"
+    ]
+   ],
+   "honest": [
+    "Complex titanium, impeller and manifold work on aerospace programs that run for years",
+    "Buyers who need a certificate copy before an RFQ: none is linked on its site",
+    "Names its Tier 1 customers and offers to hold stock at no added cost for zero lead time",
+    "No machine models or sizes on the pages we read, and no Google listing we could match",
+    "Contact form on its site; no prices published"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "Vinaco Precision Machining",
+   "city": "Chatsworth (Los Angeles 91311)",
+   "fit": "multi-axis aerospace parts that suit unmanned pallet runs",
+   "request": "Ask which cell your part would run on and whether it can run unattended. Ask for a sample first-article report, since the site shows no parts.",
+   "features": [
+    "a Grob G550 five-axis with a 10-pallet pool",
+    "a twin-spindle, 14-axis Nakamura-Tome JX-250 turn-mill"
+   ],
+   "links": [
+    "https://vinacoprecision.com/",
+    "https://vinacoprecision.com/capabilities/"
+   ],
+   "scale": "Founded in 1986 by machinist Hung Le",
+   "work": "Aerospace parts in aluminum, stainless, titanium and Inconel",
+   "standards": [
+    "AS9100 Rev. D",
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-vinaco-floor.jpg",
+     "width": 1536,
+     "height": 865,
+     "kind": "in-use",
+     "source": "https://vinacoprecision.com/",
+     "caption": "Vinaco's multi-axis machining cells under its banner on the shop floor"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-vinacoprecision.md",
+   "lack": "plant size, staff count and part photos (it says “Confidential work means we show trust through process, not product galleries.”)",
+   "specs": [
+    [
+     "Grob travels of 31.5 x 40.2 x 38.2 in",
+     "https://vinacoprecision.com/capabilities/"
+    ],
+    [
+     "every multi-axis program checked in CAMplete before cutting",
+     "https://vinacoprecision.com/capabilities/"
+    ],
+    [
+     "an in-house CMM with a full-time programmer",
+     "https://vinacoprecision.com/capabilities/"
+    ]
+   ],
+   "honest": [
+    "Complex multi-axis aerospace parts that can run on pallets through the night",
+    "Buyers who want to see sample parts or a plant tour on the website first",
+    "Detailed specs for each cell, program checks before cutting, and an IAPMO certificate valid to Mar 2028",
+    "One Google review, no plant size or staff count, and no photos of finished parts",
+    "Build-with-us contact form; no prices published"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "PTG Precision",
+   "city": "Gardena (South Bay)",
+   "fit": "turned and milled production parts, including screw-machine volumes",
+   "request": "Its Quality page offers an AS9100 download; ask for the file and its expiry date. For high quantities, ask whether the part fits the screw machines.",
+   "features": [
+    "Haas VF-6 five-axis mills with 64 x 32 x 30 in travel",
+    "Tsugami and Star Swiss lathes with bar loaders"
+   ],
+   "links": [
+    "https://ptg-prec.com/equipmentlist",
+    "https://ptg-prec.com/equipmentlist"
+   ],
+   "scale": "A 30,000 sq ft plant in Gardena with over 30 production CNC machines",
+   "work": "Production work across mills, lathes, Swiss and screw machines",
+   "standards": [
+    "AS9100",
+    "ISO 9001"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-ptg-haas.jpg",
+     "width": 690,
+     "height": 460,
+     "kind": "in-use",
+     "source": "https://ptg-prec.com/",
+     "caption": "A Haas machining center on the PTG Precision floor in Gardena"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-ptg-prec.md",
+   "lack": "a certificate copy with an expiry date, named customers and tolerance figures",
+   "specs": [
+    [
+     "over 20 automatic screw machines",
+     "https://ptg-prec.com/"
+    ],
+    [
+     "a Mori Seiki NH 4000 two-pallet horizontal",
+     "https://ptg-prec.com/equipmentlist"
+    ]
+   ],
+   "honest": [
+    "Turned and milled production parts, from Swiss work to screw-machine quantities",
+    "Buyers who need named customers or published tolerances before a first call",
+    "A full equipment list, 30,000 sq ft broken down by area, and over 20 screw machines",
+    "No certificate copy with an expiry date on its pages, and no Google listing we could match",
+    "Sales email and phone on its site; no prices published"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "Maroney Company",
+   "city": "Northridge (San Fernando Valley)",
+   "fit": "hard-metal parts and tooling that need wire or sinker EDM",
+   "request": "Send the hardened or exotic part and ask whether wire, rotary or sinker EDM is the cheaper route. Ask what its milling and lathe departments run before you send general machining.",
+   "features": [
+    "a Charmilles wire EDM with a rotary axis that turns while it cuts",
+    "a Makino EDAF3 sinker EDM"
+   ],
+   "links": [
+    "https://maroneycompany.com/services/electrical-discharge-machining/",
+    "https://maroneycompany.com/services/electrical-discharge-machining/"
+   ],
+   "scale": "In business since 1955; now part of Ultramet of Pacoima",
+   "work": "Fixtures, tooling and EDM work as part of advanced-materials maker Ultramet",
+   "standards": [
+    "AS9100D",
+    "ISO 9001:2015"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-maroney-edm-dept.jpg",
+     "width": 900,
+     "height": 675,
+     "kind": "in-use",
+     "source": "https://maroneycompany.com/about/articles/",
+     "caption": "The Maroney Company EDM department, in a photo date-stamped 2011 on its site"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-maroneycompany.md",
+   "lack": "the models in its milling and lathe departments, and plant size",
+   "specs": [
+    [
+     "Mitsubishi FA10S wire EDM with an indexable rotary axis",
+     "https://maroneycompany.com/services/electrical-discharge-machining/"
+    ],
+    [
+     "Mitsubishi MD-PRO wire EDM",
+     "https://maroneycompany.com/services/electrical-discharge-machining/"
+    ]
+   ],
+   "honest": [
+    "Hardened or exotic parts, dies and tooling that need wire, rotary or sinker EDM",
+    "High-volume milled or turned production",
+    "A named EDM fleet and the longest-dated certificate here: BSI, to Jun 2029",
+    "Milling and lathe machines are not listed; its photos are date-stamped 2011; 3.0 stars from 2 Google reviews",
+    "Phone and email on its site; no prices published"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "SMI CA",
+   "city": "Santa Fe Springs (southeast LA County)",
+   "fit": "machined parts plus springs or wire forms from one supplier",
+   "request": "Ask how many 5-axis machines it runs and which part of the job stays in Santa Fe Springs if springs come from the TOHOSEIKO plants.",
+   "features": [
+    "Haas 5-axis and horizontal machining centers",
+    "springs and wire forms made with its partner TOHOSEIKO"
+   ],
+   "links": [
+    "https://www.smi-ca.com/",
+    "https://www.smi-ca.com/"
+   ],
+   "scale": "Backed by Japanese spring maker TOHOSEIKO since March 2018",
+   "work": "Implant, instrument and device parts in titanium, 316L and PEEK",
+   "standards": [
+    "AS9100D"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-smi-umc-trunnion.jpg",
+     "width": 901,
+     "height": 1200,
+     "kind": "in-use",
+     "source": "https://www.smi-ca.com/",
+     "caption": "A part on the trunnion table of an SMI CA Haas 5-axis machining center"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-smi-ca.md",
+   "lack": "a machine count, plant size and named customers",
+   "specs": [
+    [
+     "tolerances to ±0.0005 in on critical features",
+     "https://www.smi-ca.com/cnc-machining.html"
+    ],
+    [
+     "a 7075-T7351 aluminum part for the Boeing 787",
+     "https://www.smi-ca.com/"
+    ]
+   ],
+   "honest": [
+    "Buyers who want machined parts and springs or wire forms from one supplier",
+    "Large or high-volume machining: it publishes no machine count or plant size",
+    "A published ±0.0005 in tolerance and an IAPMO certificate valid to Aug 2028",
+    "One Google review and no customer names",
+    "Contact form; offers plant visits and on-site consultation to local buyers"
+   ],
+   "noshot": null
+  },
+  {
+   "name": "Hydromach",
+   "city": "Chatsworth (San Fernando Valley)",
+   "fit": "short to production runs of turned and milled parts in exotic alloys",
+   "request": "It shows a PRI registrar badge for ISO 9001 and AS9100D, so ask for the certificate and its expiry date before you send a drawing.",
+   "features": [
+    "two 5-axis Kitamura machines with probing",
+    "13 CNC lathes up to 40 in between centers"
+   ],
+   "links": [
+    "https://hydromach.com/equipment/",
+    "https://hydromach.com/equipment/"
+   ],
+   "scale": "Machining for aerospace since 1972",
+   "work": "Inconel, titanium and stainless parts for military aircraft",
+   "standards": [
+    "ISO 9001",
+    "AS9100D"
+   ],
+   "tolerance": "",
+   "lead": "",
+   "images": [
+    {
+     "file": "sl13-hydromach-cmm.jpg",
+     "width": 1400,
+     "height": 1120,
+     "kind": "in-use",
+     "source": "https://hydromach.com/",
+     "caption": "A Hydromach inspector running a part on its Zeiss CMM, from its own site"
+    }
+   ],
+   "fact_file": "knowledge/competitors/sl-hydromach.md",
+   "lack": "a certificate copy with an expiry date, plant size and customer names",
+   "specs": [
+    [
+     "verticals with tables to 30 x 80 in",
+     "https://hydromach.com/equipment/"
+    ],
+    [
+     "a DMG Mori NLX2500 mill-turn",
+     "https://hydromach.com/equipment/"
+    ],
+    [
+     "three Zeiss and Mitutoyo CMMs",
+     "https://hydromach.com/equipment/"
+    ]
+   ],
+   "honest": [
+    "Short runs to production of turned and milled parts in Inconel, titanium and stainless",
+    "Buyers who need a certificate copy on file before quoting: it shows only a registrar badge",
+    "A full equipment and CMM list, with lathes to 40 in between centers",
+    "No certificate copy, no plant size and no Google listing we could match",
+    "Phone and fax on its site; no prices published"
+   ],
+   "noshot": null
+  }
+ ],
+ "url": "https://suppliers.rankcitations.com/cnc-machining-suppliers-los-angeles/"
+}

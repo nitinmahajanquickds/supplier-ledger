@@ -1,0 +1,26 @@
+supplier,domain,source_url,checked,certifications,process,capacity,proof,responsiveness,reputation,ai_visibility,raw_85,score_100,decision,reason
+Delta Hi-Tech,deltahi-tech.com,https://deltahi-tech.com/,2026-12-31,10,20,15,13,not tested,7,5,70,82.4,keep,"aerospace and defense production runs that need 5-axis milling, turn-mill and sheet metal under one roof"
+RJ Enterprises,rjenterprise.net,https://www.rjenterprise.net/,2026-12-31,10,19,11,12,not tested,10,5,67,78.8,keep,"small Swiss-turned and milled parts in volume, with published tolerances"
+L.A. Gauge Company,lagauge.com,https://lagauge.com/,2026-12-31,10,19,10,10,not tested,0,0,49,57.6,keep,ultra-precision parts and beryllium or AlBeMet components
+S&H Machine,shmachine.com,https://shmachine.com/,2026-12-31,0,18,14,15,not tested,0,0,47,55.3,keep,complex titanium and 5-axis aerospace parts on long programs
+Vinaco Precision Machining,vinacoprecision.com,https://vinacoprecision.com/,2026-12-31,10,19,9,7,not tested,0,0,45,52.9,keep,multi-axis aerospace parts that suit unmanned pallet runs
+PTG Precision,ptg-prec.com,https://ptg-prec.com/,2026-12-31,0,18,11,10,not tested,0,3,42,49.4,keep,"turned and milled production parts, including screw-machine volumes"
+Maroney Company,maroneycompany.com,https://maroneycompany.com/,2026-12-31,10,15,8,8,not tested,0,0,41,48.2,keep,hard-metal parts and tooling that need wire or sinker EDM
+SMI CA,smi-ca.com,https://www.smi-ca.com/,2026-12-31,10,12,8,9,not tested,0,0,39,45.9,keep,machined parts plus springs or wire forms from one supplier
+Hydromach,hydromach.com,https://hydromach.com/,2026-12-31,0,17,9,8,not tested,0,0,34,40.0,keep,short to production runs of turned and milled parts in exotic alloys
+LA CNC Inc,lacncmachineshop.com,https://lacncmachineshop.com/,2026-12-31,0,8,5,5,not tested,0,0,18,21.2,drop,"ChatGPT and Google AI Mode both named it on 31 Dec, with 4.8 stars from 18 reviews, but we found no machine list or certificate copy on its site to check"
+Panther Engineering,panthereng.com,https://www.panthereng.com/,2026-12-31,0,10,4,6,not tested,0,0,20,23.5,drop,"ChatGPT named it on 31 Dec and it links an IAPMO AS9100 certificate valid to March 2029, but the only machine list we found is a 2017 PDF from its old Fullerton address"
+Advanced Pacific Manufacturing,apmcnc.com,https://www.apmcnc.com/,2026-12-31,0,14,6,6,not tested,0,0,26,30.6,drop,"ChatGPT named it on 31 Dec, but the AS9100D certificate on its site expired on 12 Sep 2026"
+American Precision Tool,ameriprectool.com,https://ameriprectool.com/,2026-12-31,0,12,5,8,not tested,0,0,25,29.4,drop,"ChatGPT named it on 31 Dec and it ranks second on Google for this search, but its pages list few machine models and no certificate copy"
+Genesis Machining,genesismachining.com,https://genesismachining.com/,2026-12-31,0,0,0,0,not tested,0,0,0,0.0,drop,"ChatGPT named it on 31 Dec, but its domain is listed for sale"
+Vanacore Engineering,vanacorecnc.com,https://vanacorecnc.com/,2026-12-31,0,13,6,5,not tested,0,0,24,28.2,drop,"AS9100 and Haas 5-axis trunnions named, but no certificate copy and only 5 Google reviews"
+Vescio Manufacturing,vesciomfg.com,https://vesciomfg.com/,2026-12-31,0,11,7,6,not tested,0,0,24,28.2,drop,"AS9100D named and making parts since 1947, but few machine sizes on the pages we read"
+W Machine Works,wmwcnc.com,https://www.wmwcnc.com/,2026-12-31,0,12,5,7,not tested,0,0,24,28.2,drop,"Palletized 5-axis and Boeing approvals named, but no address or certificate copy on the pages we read"
+True Position Technologies,truepositiontech.com,https://truepositiontech.com/,2026-12-31,0,11,6,5,not tested,0,0,22,25.9,drop,"Eight 5-axis and 21 4-axis mills named, but no certificate copy and 2 Google reviews"
+Campbell Engineering,campbellcnc.com,https://campbellcnc.com/,2026-12-31,0,11,6,5,not tested,0,0,22,25.9,drop,"Makino and Haas machines in an 11,400 sq ft building, but no certificate copy"
+WC Precision,wcprecisioninc.com,https://www.wcprecisioninc.com/,2026-12-31,0,11,7,4,not tested,0,0,22,25.9,drop,"A long lathe list in a 20,000 sq ft Buena Park plant, but no certificate or customers named"
+Torrance Precision,torranceprecision.com,https://torranceprecision.com/,2026-12-31,0,7,4,4,not tested,0,0,15,17.6,drop,"ISO 9001:2015 in a 7,000 sq ft shop; no AS9100 and few machines named"
+LightsOut CNC,lightsoutcnc.com,https://lightsoutcnc.com/,2026-12-31,0,5,2,2,not tested,0,0,9,10.6,drop,"A new shop whose AS9100D is still in progress, with certification expected in spring 2027"
+CNC Burbank,cncburbank.com,https://cncburbank.com/,2026-12-31,0,5,3,4,not tested,0,0,12,14.1,drop,A small shop that also builds cabinetry and furniture
+3R Manufacturing,3rmfg.com,https://www.3rmfg.com/,2026-12-31,0,6,3,3,not tested,0,0,12,14.1,drop,Too few machine or plant facts on its site to score
+Price Manufacturing,pricemfg.com,https://www.pricemfg.com/,2026-12-31,0,9,5,5,not tested,0,0,19,22.4,drop,"Ranks on Google for this search, but it is in Riverside, about 55 miles east of downtown"
