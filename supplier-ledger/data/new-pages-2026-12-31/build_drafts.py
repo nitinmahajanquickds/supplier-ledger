@@ -120,7 +120,9 @@ def render(folder):
             f"Consider {second} for {esc(vendors[1]['fit'])}. This list is a poor fit for buyers needing confirmed delivery dates.")
     summary = f"Compare {len(vendors)} {data['process']} suppliers in {place} by equipment, evidence score and job fit. Check lead times and questions for your quote."
     picks, entries, sources, products, items = [], [], [], [], []
+    chunks = {}
     for pos, (v, row) in enumerate(zip(vendors, candidates), 1):
+        start = len(entries)
         name, fit = esc(v["name"]), esc(v["fit"])
         facts = [e for e in evidence if e["supplier"] == v["name"]]
         assert all(e["checked"] and e["url"] and e["quote"] for e in facts)
@@ -172,6 +174,7 @@ def render(folder):
             entries.append(f"""<figure class="shot" data-kind="{shot['kind']}"><img width="{shot['width']}" height="{shot['height']}" src="/ledger-assets/{shot['file']}" alt="{caption}">
             <figcaption>{caption}. {link(shot['source'],v['name']+chr(39)+'s own page')}, captured {DAY}.</figcaption></figure>""")
         entries.append("</section>")
+        chunks[v["name"]] = "".join(entries[start:])
         refs = {}
         for fact in facts:
             label = fact["field"] if fact["field"] != "Maps location" else "Maps location, "+fact["checked"]
@@ -190,16 +193,18 @@ def render(folder):
     if scan:
         assert scan["checked"] == DATE, "signals.json must be dated with the batch"
         rows = [[esc(x["name"]), "Named" if x["chatgpt"] else "Not named", "Named" if x["ai_mode"] else "Not named",
-                 (f'{x["rating"]} from {x["reviews"]} review' + ('' if x["reviews"] == 1 else 's') if x["rating"] is not None else "No Google Maps listing linked to its website")]
-                for x in sorted(scan["suppliers"], key=lambda x: rank.get(x["name"], 99))]
+                 (f'{x["rating"]} from {x["reviews"]} review' + ('' if x["reviews"] == 1 else 's') if x["rating"] is not None
+                 else ("A Google listing with no reviews" if x.get("maps_url") else "No Google Maps listing linked to its website"))]
+                for x in sorted(scan["suppliers"], key=lambda x: rank.get(x["name"], 99)) if x["name"] in rank]
         scan_note = 'The results are under <a href="#ai-scan">AI answers and Google reviews</a>.'
-        gpt_names = [x["name"] for x in scan["suppliers"] if x["chatgpt"]]
-        aim_names = [x["name"] for x in scan["suppliers"] if x["ai_mode"]]
+        gpt_names = [x["name"] for x in sorted(scan["suppliers"], key=lambda x: rank.get(x["name"], 99)) if x["chatgpt"] and x["name"] in rank]
+        aim_names = [x["name"] for x in sorted(scan["suppliers"], key=lambda x: rank.get(x["name"], 99)) if x["ai_mode"] and x["name"] in rank]
         said = lambda l: (", ".join(map(esc, l[:-1])) + " and " + esc(l[-1]) if len(l) > 1 else esc(l[0])) if l else "none of them"
         scan_html = (f'<p>Of the {len(vendors)} suppliers ranked here, ChatGPT named {said(gpt_names)}, and Google AI Mode named {said(aim_names)} on {DAY}, when we asked “{esc(scan["question"])}” from the US.</p>'
                      + '<p>We also looked up each ranked supplier on Google Maps and matched the listing to its website.</p>'
                      + table(["Supplier", "ChatGPT", "Google AI Mode", "Google rating"], rows, caption=f"AI answers and Google ratings, {DAY}")
-                     + '<p>AI answers change from day to day, so treat this as one dated reading, not a ranking of its own.</p>')
+                     + '<p>AI answers change from day to day, so treat this as one dated reading, not a ranking of its own. '
+                     + 'This scoring scan and the five-engine test on this page asked the same question in separate runs on the same day, and they named different shops, which shows how much the answers move. Only this scan feeds the AI visibility points.</p>')
     else:
         scan_note, scan_html = "We did not run that check for this list, so no supplier earns these points.", ""
     if all(v.get("honest") for v in vendors):
@@ -224,6 +229,21 @@ def render(folder):
     excluded = "".join(f'<li>{link(x["source_url"], x["supplier"])}: {esc(x["reason"])}</li>' for x in candidates[len(vendors):])
     others = (f'<p>{esc(data["others"])}</p><ul>{excluded}</ul>')
     faq = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in data["faq"])
+    if data.get("groups"):  # situation groups (page-types section 11): entries keep their rank number
+        placed = [n for _, ns in data["groups"] for n in ns]
+        assert sorted(placed) == sorted(chunks), "every pick sits in exactly one group"
+        feat_html = "".join(f'<h2 class="group">{esc(h)}</h2>' + "".join(chunks[n] for n in ns) for h, ns in data["groups"])
+    else:
+        feat_html = "".join(entries)
+    cluster_html = ('<p class="notes">Related lists: ' + " · ".join(link(u, t) for t, u in data["cluster"]) + "</p>") if data.get("cluster") else ""
+    if data.get("vet"):
+        vi, vs, vf = data["vet"]
+        vet_html = section("vet", f"How do you vet a shop before the first order?",
+                           f'<p>{esc(vi.format(pick=first, alt=second))}</p><ol>' + "".join(f"<li>{esc(x)}</li>" for x in vs) + "</ol>"
+                           + "<p><strong>Red flags</strong></p><ul>" + "".join(f"<li>{esc(x)}</li>" for x in vf) + "</ul>")
+    else:
+        vet_html = ""
+    diag_html = ("<ul>" + "".join(f"<li>{esc(x)}</li>" for x in data["diagnostic"]) + "</ul>") if data.get("diagnostic") else ""
     body = f"""<nav>{link("/","Supplier Ledger")} / {place}</nav>
     <main><h1>{esc(title)}</h1>
     <div class="byline"><img src="/ledger-assets/nitin.jpg" alt="Nitin Mahajan" width="72" height="72"><span>{link(PROFILE,"Nitin Mahajan")}, author at Supplier Ledger. Nitin has 20 years of B2B sourcing and negotiation experience across 18 markets. He was a partner at McKinsey in Singapore.<br>
@@ -234,11 +254,13 @@ def render(folder):
     <p class="notes">Tolerances and lead times appear only where a supplier publishes them. Request a job price and ship date for your lot size. Certificates show as claims unless we found the issuer's document with an expiry date. {esc(data["buyer_note"])}</p>
     {top_table}
     {section("method","How did we rank these suppliers?",method,True)}
-    {section("features","Which supplier fits the work?",f'<p>{first} and {second} address different buying needs. Compare the last operation each can deliver.</p>'+''.join(entries),True)}
+    {cluster_html}
+    {section("features","Which supplier fits the work?",f'<p>{first} and {second} address different buying needs. Compare the last operation each can deliver.</p>'+feat_html,True)}
     {section("others","Also checked",others)}
     {section("ai-scan","What did AI answers and Google reviews show?",scan_html) if scan_html else ""}
     {section("cost","What does the order cost at two volumes?",example(data["example"],first,second)+f'<p>{esc(data["cost_note"])}</p>')}
-    <section id="verdict"><h2>How should you choose in {place}?</h2><p>{esc(data["scenario"][0])}</p><p>{esc(data["scenario"][1])}</p></section>
+    {vet_html}
+    <section id="verdict"><h2>How should you choose in {place}?</h2><p>{esc(data["scenario"][0])}</p>{diag_html}<p>{esc(data["scenario"][1])}</p></section>
     {section("rfq-guide",data["guide_title"],f'<p>Send {first}, {second} and every other supplier on this list the same pack, so the quotes compare like for like.</p>'+''.join('<p>'+esc(para)+'</p>' for para in data["guide"]))}
     <section id="faq"><h2>Frequently asked questions</h2>{faq}</section>
     <section id="sources"><h2>Sources checked {DAY}</h2><p>Each link identifies the source of a capability, review or certificate. Location records carry their own dates.</p><ol>{''.join(sources)}</ol></section>

@@ -80,8 +80,10 @@ def write(slug, S, DROPS, page):
                         fact_file=f"knowledge/competitors/sl-{s['domain'].split('.')[0]}.md", lack=s["lack"],
                         specs=[[x[0], x[2] if len(x) > 2 else u] for x in s["specs"]], honest=s.get("honest"), noshot=s.get("noshot")))
     for n, dom, u, p, c, w, why in DROPS:
-        raw = p + c + w
-        cand.append([n, dom, u, D, 0, p, c, w, "not tested", 0, 0, raw, round(raw * 100 / 85, 1), "drop", why])
+        x = by_dom.get(dom) or {}
+        rep, ai = x.get("reputation", 0), x.get("ai_visibility", 0)  # drops carry the same scan points (agy 31 Dec)
+        raw = p + c + w + rep + ai
+        cand.append([n, dom, u, D, 0, p, c, w, "not tested", rep, ai, raw, round(raw * 100 / 85, 1), "drop", why])
     keep = cand[:len(S)]
     assert [r[11] for r in keep] == sorted([r[11] for r in keep], reverse=True), [r[11] for r in keep]
     assert all(r[11] < keep[-1][11] for r in cand[len(S):]), "a dropped candidate outscores the last pick"

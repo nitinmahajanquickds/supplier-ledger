@@ -14,9 +14,10 @@
    "rating": null,
    "reviews": 0,
    "reputation": 0,
-   "chatgpt": true,
+   "chatgpt": false,
    "ai_mode": false,
-   "ai_visibility": 3
+   "ai_visibility": 0,
+   "note_31dec": "ChatGPT credit removed: the only match was image alt text (independent review, 31 Dec)"
   },
   {
    "name": "Vanacore Engineering",

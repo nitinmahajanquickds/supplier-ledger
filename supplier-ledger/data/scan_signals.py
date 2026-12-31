@@ -41,7 +41,7 @@ def key(name):
 
 def named(text, name, domain):
     """Named = the supplier's website appears in the answer, or its full name (minus legal suffixes) as a phrase."""
-    t = text.lower()
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text or "").lower()  # image alt text is not a recommendation (agy 31 Dec)
     if domain.split("/")[0].lower() in t:
         return True
     flat = " " + " ".join(re.findall(r"[a-z0-9áéíóú]+", t)) + " "

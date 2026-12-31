@@ -126,6 +126,10 @@ def apply_refresh(slug, h, data=None):
     m = re.search(r'Published <time datetime="(\d{4}-\d\d-\d\d)">', h)
     pub = m.group(1) if m else r["modified"]
     log = [(pub, "Published.")] + [tuple(x) for x in r.get("revs", [])] + [(r["modified"], r["change"])]
+    merged = {}  # one entry per date: a page published and corrected the same day shows one line
+    for d, t in log:
+        merged[d] = (merged[d] + " " + t) if d in merged and t not in merged[d] else merged.get(d, t)
+    log = list(merged.items())
     items = "".join(f'<li><time datetime="{d}">{_d(d)}</time>: {escape(t)}</li>' for d, t in log)
     i = h.find('<section id="sources">')
     if i >= 0 and 'id="changelog"' not in h:
