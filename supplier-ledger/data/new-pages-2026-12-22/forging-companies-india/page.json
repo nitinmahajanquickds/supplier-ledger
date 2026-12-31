@@ -100,7 +100,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-forgind-bharatforge-31dec.jpg",
+          "width": 1000,
+          "height": 285,
+          "kind": "in-use",
+          "source": "https://www.bharatforge.com/facilities/forging",
+          "caption": "A closed die forging press line at Bharat Forge, the wide photo in the closed die section of its forging facilities page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-bharatforge.md",
       "lack": "the usable ring diameter after test coupons are removed",
       "specs": [
@@ -135,7 +145,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-forgind-varsha-31dec.jpg",
+          "width": 848,
+          "height": 424,
+          "kind": "in-use",
+          "source": "https://www.varshaforgings.com/",
+          "caption": "A glowing billet laid into a closed die, a frame from the forging video on the Varsha Forgings site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-varshaforgings.md",
       "detail": "Varsha attributes its 350 employees to the Waluj plant. Ask for a routing sheet that identifies where the steel is heated, where the forging is turned and which site owns the final dimensional report.",
       "lack": "the bore allowance before the final cut",
@@ -168,7 +188,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-forgind-sansera-31dec.jpg",
+          "width": 1600,
+          "height": 507,
+          "kind": "in-use",
+          "source": "https://sansera.in/forging",
+          "caption": "Forging presses with automated handling and guarded cells on the Sansera Engineering floor, from its forging page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-sansera.md",
       "lack": "a minimum batch per die change",
       "specs": [
@@ -246,7 +276,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-forgind-ramkrishna-31dec.jpg",
+          "width": 1160,
+          "height": 647,
+          "kind": "in-use",
+          "source": "https://ramkrishnaforgings.com/forgings/",
+          "caption": "An overhead view of a Ramkrishna Forgings press line with hot parts on the conveyor, from its forgings page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-ramkrishnaforgings.md",
       "lack": "the straightness limit after heat treatment of a long axle",
       "specs": [
@@ -288,6 +328,15 @@
           "kind": "source",
           "width": 1280,
           "height": 720
+        },
+        {
+          "file": "sl-forgind-echjay-31dec.jpg",
+          "width": 1600,
+          "height": 899,
+          "kind": "in-use",
+          "source": "https://www.echjayindustries.com/",
+          "caption": "A glowing ring being formed on a ring rolling machine at Echjay Industries, from its site",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-echjayindustries.md",
@@ -389,7 +438,8 @@
           "CNC induction hardening",
           "https://jvrforgings.in/about-us-v1/"
         ]
-      ]
+      ],
+      "noshot": "Its site shows only small 400 px product cutouts, customer logos, stock photos and an aerial plant view on 31 Dec 2026"
     },
     {
       "name": "GNA Enterprises",
@@ -411,7 +461,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-forgind-gna-31dec.jpg",
+          "width": 1200,
+          "height": 750,
+          "kind": "in-use",
+          "source": "https://gnaent.com/facilities/",
+          "caption": "A forging press line at GNA Enterprises with a hot part leaving the press, from its facilities page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-gnaent.md",
       "lack": "a spline gauge report after hardening",
       "specs": [

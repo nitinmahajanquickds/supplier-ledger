@@ -99,7 +99,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmca-aandm-31dec.jpg",
+          "width": 500,
+          "height": 398,
+          "kind": "in-use",
+          "source": "https://www.aandmelectronics.com/services/custom-wire-and-cables/",
+          "caption": "An A&M Electronics technician builds wire harnesses on a pegboard layout, from its custom wire and cables page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-aandmelectronics.md",
       "lack": "evidence of Nadcap renewal after the document expired in May 2026",
       "specs": [
@@ -206,7 +216,8 @@
           "44 × 64 in inspection plate",
           "https://insightmanufacturing.com/quality/"
         ]
-      ]
+      ],
+      "noshot": "Its site shows only stock photos, an award plaque and a posed group photo on 31 Dec 2026"
     },
     {
       "name": "Mer-Mar Electronics",
@@ -264,7 +275,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmca-alcove-31dec.jpg",
+          "width": 1600,
+          "height": 1067,
+          "kind": "in-use",
+          "source": "https://www.alcoveelectronics.com/california",
+          "caption": "An SMT line with a reflow oven and a bench power supply on a shop floor, from the Alcove Electronic Services California page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-alcoveelectronics.md",
       "lack": "a void acceptance limit under the largest package",
       "specs": [
@@ -315,6 +336,15 @@
           "kind": "source",
           "width": 831,
           "height": 800
+        },
+        {
+          "file": "sl-cmca-ttquality-31dec.jpg",
+          "width": 800,
+          "height": 600,
+          "kind": "in-use",
+          "source": "https://ttquality.com/",
+          "caption": "Fadal VMC 4020 machining centers in the T&T Quality Electronics machine shop, from its site",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-ttquality.md",
@@ -348,7 +378,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmca-ksmfg-31dec.jpg",
+          "width": 823,
+          "height": 393,
+          "kind": "in-use",
+          "source": "https://www.ksplastic.com/service/contract-manufacturing/",
+          "caption": "Gowned operators at cleanroom assembly benches, from the KS contract manufacturing page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-ksplastic.md",
       "lack": "a weld strength test for the proposed resin and wall thickness",
       "specs": [
@@ -382,7 +422,17 @@
       ],
       "tolerance": "",
       "lead": "Standard 2 to 3 business days, material dependent",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmca-technotronix-31dec.jpg",
+          "width": 1140,
+          "height": 855,
+          "kind": "in-use",
+          "source": "https://www.technotronix.us/quality.html",
+          "caption": "Racks of assembled circuit boards on work benches at Technotronix, from its quality page, where the photo sits as a dark background (brightened here)",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-technotronix.md",
       "lack": "a parts shortage allowance in the turnaround estimate",
       "specs": [
@@ -417,7 +467,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmca-hhmachining-31dec.jpg",
+          "width": 800,
+          "height": 606,
+          "kind": "in-use",
+          "source": "https://www.hhmachining.com/part-gallery/",
+          "caption": "A machined aerospace part with a ball end and a threaded shank, from the H&H Machining Center part gallery",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-hhmachining.md",
       "lack": "a bore measurement after the bushing is pressed into its housing",
       "specs": [
@@ -451,7 +511,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmca-bae-31dec.jpg",
+          "width": 1076,
+          "height": 1092,
+          "kind": "in-use",
+          "source": "https://baemanufacturing.com/facilities/",
+          "caption": "A vertical machining center with fixtures beside it on the BAE Manufacturing floor, from its facilities page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-baemanufacturing.md",
       "lack": "a plant capacity figure for simultaneous board and housing builds",
       "specs": [

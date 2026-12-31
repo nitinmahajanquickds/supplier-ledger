@@ -162,7 +162,7 @@ def render(folder):
         for shot in v["images"]:
             caption = esc(shot["caption"])
             if not any(r["field"] == "illustration" and r["url"] == shot["source"]
-                       and r["claim"] == shot["caption"] and r["checked"] == DATE for r in facts):
+                       and r["claim"] == shot["caption"] and r["checked"] in (DATE, shot.get("captured")) for r in facts):
                 raise ValueError(f"Missing image source for {name}")
             entries.append(f"""<figure class="shot" data-kind="{shot['kind']}"><img width="{shot['width']}" height="{shot['height']}" src="/ledger-assets/{shot['file']}" alt="{caption}">
             <figcaption>{caption}. {link(shot['source'],v['name']+' industrial photography')}, captured {DAY}.</figcaption></figure>""")

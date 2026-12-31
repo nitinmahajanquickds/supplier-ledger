@@ -1,517 +1,596 @@
 {
- "id": "SL-009",
- "url": "https://suppliers.rankcitations.com/injection-molding-suppliers-mexico/",
- "title": "Top 10 injection molding suppliers in Mexico (2027)",
- "place": "Mexico",
- "process": "injection molding",
- "takeaways": [
-  "Viant Mexico ranks first of the ten picks on dated public evidence, as the best fit for finished medical devices molded and assembled in one plant.",
-  "Phillips Medisize suits two- and three-shot parts for medical and automotive, and Westfall Technik suits medical parts molded in a Class 8 cleanroom, so pick by the job rather than the rank.",
-  "When we put the same buyer question to five AI engines on 30 Dec 2026, they named Phillips Medisize and EVCO Plastics de Mexico most often, in two of the five answers, while five of the ten picks came up in none of the answers.",
-  "Match the press to your part before you compare prices",
-  "Ask who repairs the mold, and where",
-  "Cleanroom and medical certificates sit at only a few plants"
- ],
- "scenario": [
-  "A US buyer wants to move a glass-filled nylon housing from a molder in Ohio to Mexico. The tool needs a 350-ton press, the part has a brass insert, and the assembly plant that uses it is in Juárez. Asking every molder in the country for a quote wastes three weeks. The first question is which plants run a press that fits the tool, inside a day's drive of the assembly line.",
-  "For that job, start with PDM Plastics and TIMS in Juárez, which both list insert molding. For a medical housing, the field narrows to the plants with ISO 13485 and a Class 8 cleanroom: Viant, Westfall Technik and Phillips Medisize, plus Bemis de México near Monterrey. For a 2,000-ton part, only TIMS, EVCO and Bemis list presses that large."
- ],
- "example": {
-  "item": "housing",
-  "currency": "USD",
-  "quantity": 5000,
-  "setup_a": 42000,
-  "unit_a": 1.1,
-  "setup_b": 14000,
-  "unit_b": 1.85
- },
- "faq": [
-  [
-   "Where are most injection molders in Mexico?",
-   "The plants on this list sit in three clusters: the border (Tijuana, Juárez, Reynosa), the north-east around Monterrey and Saltillo, and the Bajío around Querétaro. Pick the cluster nearest the plant that uses the part, since that sets freight and how fast a bad lot comes back."
+  "id": "SL-009",
+  "url": "https://suppliers.rankcitations.com/injection-molding-suppliers-mexico/",
+  "title": "Top 10 injection molding suppliers in Mexico (2027)",
+  "place": "Mexico",
+  "process": "injection molding",
+  "takeaways": [
+    "Viant Mexico ranks first of the ten picks on dated public evidence, as the best fit for finished medical devices molded and assembled in one plant.",
+    "Phillips Medisize suits two- and three-shot parts for medical and automotive, and Westfall Technik suits medical parts molded in a Class 8 cleanroom, so pick by the job rather than the rank.",
+    "When we put the same buyer question to five AI engines on 30 Dec 2026, they named Phillips Medisize and EVCO Plastics de Mexico most often, in two of the five answers, while five of the ten picks came up in none of the answers.",
+    "Match the press to your part before you compare prices",
+    "Ask who repairs the mold, and where",
+    "Cleanroom and medical certificates sit at only a few plants"
   ],
-  [
-   "Which Mexican molders have a cleanroom?",
-   "On the pages we read on 28 Dec 2026, Viant (Tijuana), Westfall Technik (Tijuana), Phillips Medisize (Querétaro) and Bemis de México (Nuevo León) list a Class 8 cleanroom. Ask which presses sit inside it, since a cleanroom rarely holds the whole press floor."
+  "scenario": [
+    "A US buyer wants to move a glass-filled nylon housing from a molder in Ohio to Mexico. The tool needs a 350-ton press, the part has a brass insert, and the assembly plant that uses it is in Juárez. Asking every molder in the country for a quote wastes three weeks. The first question is which plants run a press that fits the tool, inside a day's drive of the assembly line.",
+    "For that job, start with PDM Plastics and TIMS in Juárez, which both list insert molding. For a medical housing, the field narrows to the plants with ISO 13485 and a Class 8 cleanroom: Viant, Westfall Technik and Phillips Medisize, plus Bemis de México near Monterrey. For a 2,000-ton part, only TIMS, EVCO and Bemis list presses that large."
   ],
-  [
-   "Who can mold very large parts in Mexico?",
-   "Bemis de México lists presses up to 3,600 tons, EVCO up to 2,500 tons and TIMS up to 2,400 tons. Check that the large press is free for your volume before you send the tool."
+  "example": {
+    "item": "housing",
+    "currency": "USD",
+    "quantity": 5000,
+    "setup_a": 42000,
+    "unit_a": 1.1,
+    "setup_b": 14000,
+    "unit_b": 1.85
+  },
+  "faq": [
+    [
+      "Where are most injection molders in Mexico?",
+      "The plants on this list sit in three clusters: the border (Tijuana, Juárez, Reynosa), the north-east around Monterrey and Saltillo, and the Bajío around Querétaro. Pick the cluster nearest the plant that uses the part, since that sets freight and how fast a bad lot comes back."
+    ],
+    [
+      "Which Mexican molders have a cleanroom?",
+      "On the pages we read on 28 Dec 2026, Viant (Tijuana), Westfall Technik (Tijuana), Phillips Medisize (Querétaro) and Bemis de México (Nuevo León) list a Class 8 cleanroom. Ask which presses sit inside it, since a cleanroom rarely holds the whole press floor."
+    ],
+    [
+      "Who can mold very large parts in Mexico?",
+      "Bemis de México lists presses up to 3,600 tons, EVCO up to 2,500 tons and TIMS up to 2,400 tons. Check that the large press is free for your volume before you send the tool."
+    ],
+    [
+      "Can I move my existing mold to Mexico?",
+      "Yes. PDM Plastics describes a mold transfer process for Juárez. Send the mold with its last process sheet and a sample from the old plant, and ask for a first-article report against your drawing before you stop the old supplier."
+    ],
+    [
+      "Did these suppliers pay to be listed?",
+      "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any supplier."
+    ]
   ],
-  [
-   "Can I move my existing mold to Mexico?",
-   "Yes. PDM Plastics describes a mold transfer process for Juárez. Send the mold with its last process sheet and a sample from the old plant, and ask for a first-article report against your drawing before you stop the old supplier."
-  ],
-  [
-   "Did these suppliers pay to be listed?",
-   "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any supplier."
-  ]
- ],
- "quotes": [],
- "serp": {
-  "keyword": "injection molding mexico",
-  "volume": 150,
-  "kd": 0,
-  "country": "us",
-  "checked": "2026-12-28",
-  "source": "Ahrefs SERP overview, US",
-  "ranking": [
-   {
-    "pos": 2,
-    "url": "https://www.ksplastic.com/facilities/injection-molding-mexico/",
-    "dr": 31,
-    "misses": "One molder's own plant page; no way to compare plants or press sizes"
-   },
-   {
-    "pos": 5,
-    "url": "https://firstmold.com/insights/injection-molding-companies-in-mexico/",
-    "dr": 52,
-    "misses": "Top 10 written by a China-based molder that lists itself; no press tonnage, cleanroom or dated evidence per supplier"
-   },
-   {
-    "pos": 9,
-    "url": "https://revenuebase.ai/companies/automotive-plastic-injection-molding-services/mexico",
-    "dr": 55,
-    "misses": "Ranks automotive molders by headcount in a contact database; no capabilities"
-   },
-   {
-    "pos": 7,
-    "url": "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico",
-    "dr": 32,
-    "misses": "Single plant page"
-   }
-  ],
-  "ours_better": [
-   "Press range, cleanroom and certificates per plant, each linked to the supplier's own page and dated",
-   "Best-for and what-it-lacks per supplier, with the question to ask before you send a tool",
-   "Tool cost against piece price at two volumes, and where the break-even falls"
-  ],
-  "authority_gap": "Supplier Ledger is a new site with no measurable DR against firstmold (52) and revenuebase (55). Plan: link from the Supplier Ledger plastics category and the Mexico contract manufacturing list, and seek listings on manufacturing association resource pages; re-check rank by 26 Jan 2027.",
-  "neutral": true,
-  "offsite": [
-   "Manufacturing association resource list",
-   "Nearshoring guide citations"
-  ]
- },
- "suppliers": [
-  {
-   "name": "Viant Mexico",
-   "city": "Tijuana",
-   "fit": "finished medical devices molded and assembled in one plant",
-   "request": "Ask which presses run in the Class 8 cleanroom and their tonnage. Ask for the IQ, OQ and PQ plan for your mold before it ships.",
-   "features": [
-    "scientific injection molding",
-    "multi-shot molding"
-   ],
-   "links": [
-    "https://viantmedical.com/company/locations/mexico/",
-    "https://viantmedical.com/company/locations/mexico/"
-   ],
-   "scale": "24/7 molding operations",
-   "work": "Interventional, diagnostics and drug delivery devices",
-   "standards": [
-    "ISO 13485"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [
+  "quotes": [],
+  "serp": {
+    "keyword": "injection molding mexico",
+    "volume": 150,
+    "kd": 0,
+    "country": "us",
+    "checked": "2026-12-28",
+    "source": "Ahrefs SERP overview, US",
+    "ranking": [
+      {
+        "pos": 2,
+        "url": "https://www.ksplastic.com/facilities/injection-molding-mexico/",
+        "dr": 31,
+        "misses": "One molder's own plant page; no way to compare plants or press sizes"
+      },
+      {
+        "pos": 5,
+        "url": "https://firstmold.com/insights/injection-molding-companies-in-mexico/",
+        "dr": 52,
+        "misses": "Top 10 written by a China-based molder that lists itself; no press tonnage, cleanroom or dated evidence per supplier"
+      },
+      {
+        "pos": 9,
+        "url": "https://revenuebase.ai/companies/automotive-plastic-injection-molding-services/mexico",
+        "dr": 55,
+        "misses": "Ranks automotive molders by headcount in a contact database; no capabilities"
+      },
+      {
+        "pos": 7,
+        "url": "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico",
+        "dr": 32,
+        "misses": "Single plant page"
+      }
+    ],
+    "ours_better": [
+      "Press range, cleanroom and certificates per plant, each linked to the supplier's own page and dated",
+      "Best-for and what-it-lacks per supplier, with the question to ask before you send a tool",
+      "Tool cost against piece price at two volumes, and where the break-even falls"
+    ],
+    "authority_gap": "Supplier Ledger is a new site with no measurable DR against firstmold (52) and revenuebase (55). Plan: link from the Supplier Ledger plastics category and the Mexico contract manufacturing list, and seek listings on manufacturing association resource pages; re-check rank by 26 Jan 2027.",
+    "neutral": true,
+    "offsite": [
+      "Manufacturing association resource list",
+      "Nearshoring guide citations"
+    ]
+  },
+  "suppliers": [
     {
-     "file": "sl9-viant-tijuana-plant.jpg",
-     "width": 1200,
-     "height": 800,
-     "kind": "source",
-     "caption": "Viant's medical molding and device assembly plant in Tijuana",
-     "source": "https://viantmedical.com/company/locations/mexico/"
-    }
-   ],
-   "fact_file": "knowledge/competitors/sl-viantmedical.md",
-   "lack": "a press count, tonnage range or floor area for the Tijuana site",
-   "specs": [
-    [
-     "on-site mold-making",
-     "https://viantmedical.com/company/locations/mexico/"
-    ],
-    [
-     "ZEISS CMMs",
-     "https://viantmedical.com/company/locations/mexico/"
-    ],
-    [
-     "automated leak testing",
-     "https://viantmedical.com/company/locations/mexico/"
-    ]
-   ]
-  },
-  {
-   "name": "Phillips Medisize",
-   "city": "Querétaro",
-   "fit": "two- and three-shot parts for medical and automotive",
-   "request": "Ask how many presses fit your part's clamp force and whether the 2K/3K cells are in the cleanroom. Ask for the FDA registration number for the site.",
-   "features": [
-    "2K/3K injection",
-    "in-mold labeling and decoration (IML/IMD)"
-   ],
-   "links": [
-    "https://phillipsmedisize.com/location/queretaro-mexico/",
-    "https://phillipsmedisize.com/location/queretaro-mexico/"
-   ],
-   "scale": "464,057 sq ft, 600 m² Class 8 cleanroom",
-   "work": "Infusion sets, sunroof components, key fobs",
-   "standards": [
-    "ISO 13485",
-    "IATF 16949",
-    "ISO 14001"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-phillipsmedisize.md",
-   "lack": "a press count or tonnage range",
-   "specs": [
-    [
-     "tooling manufacturing",
-     "https://phillipsmedisize.com/location/queretaro-mexico/"
-    ],
-    [
-     "flow and leak testing",
-     "https://phillipsmedisize.com/location/queretaro-mexico/"
-    ],
-    [
-     "needle insertion, gluing and UV curing",
-     "https://phillipsmedisize.com/location/queretaro-mexico/"
-    ]
-   ]
-  },
-  {
-   "name": "Westfall Technik",
-   "city": "Tijuana",
-   "fit": "medical parts molded in a Class 8 cleanroom",
-   "request": "Ask which of the six cleanroom presses fits your tool. Ask for an RJG process sheet from a similar part.",
-   "features": [
-    "36 presses from 30 to 1,000 tons",
-    "insert molding"
-   ],
-   "links": [
-    "https://westfalltechnik.com/tijuana-mex/",
-    "https://westfalltechnik.com/tijuana-mex/"
-   ],
-   "scale": "75,000 sq ft, 5,700 sq ft Class 8 cleanroom",
-   "work": "Medical kit assembly",
-   "standards": [
-    "ISO 13485"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-westfalltechnik.md",
-   "lack": "named customer work, part sizes or tolerances",
-   "specs": [
-    [
-     "on-site tool room",
-     "https://westfalltechnik.com/tijuana-mex/"
-    ],
-    [
-     "molds from 1 to 64 cavities",
-     "https://westfalltechnik.com/tijuana-mex/"
-    ],
-    [
-     "CMM and Smart Scope inspection",
-     "https://westfalltechnik.com/tijuana-mex/"
-    ]
-   ]
-  },
-  {
-   "name": "TIMS Mexico",
-   "city": "Juárez and Tijuana",
-   "fit": "large cosmetic parts and automotive light guides",
-   "request": "Name the plant that will run your tool. Ask which press over 2,000T is free and whether RHCM fits your resin.",
-   "features": [
-    "presses from 50T to 2,400T",
-    "nitrogen gas-assist molding"
-   ],
-   "links": [
-    "https://www.timsmexico.com/injection-molding/",
-    "https://www.timsmexico.com/injection-molding/"
-   ],
-   "scale": "60+ presses, 160,000 sq ft over two plants",
-   "work": "Automotive, home appliances, electronics",
-   "standards": [
-    "IATF 16949",
-    "ISO 9001"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-timsmexico.md",
-   "lack": "a cleanroom or a medical quality certificate",
-   "specs": [
-    [
-     "Rapid Heat Cycle Molding (RHCM)",
-     "https://www.timsmexico.com/injection-molding/"
-    ],
-    [
-     "light guides up to 2 meters",
-     "https://www.timsmexico.com/injection-molding/"
-    ],
-    [
-     "parts up to 10 kg",
-     "https://www.timsmexico.com/injection-molding/"
-    ],
-    [
-     "insert molding",
-     "https://www.timsmexico.com/injection-molding/"
-    ]
-   ]
-  },
-  {
-   "name": "Bemis de México",
-   "city": "Ciénega de Flores, Nuevo León",
-   "fit": "very large parts up to 3,600-ton presses",
-   "request": "Ask how much contract capacity is left beside the seat and medical divisions, and which press size your part needs.",
-   "features": [
-    "presses from 165 to 3,600 tons",
-    "Class 8 cleanroom"
-   ],
-   "links": [
-    "https://www.bemisdemexico.com/nosotros.html",
-    "https://www.bemisdemexico.com/nosotros.html"
-   ],
-   "scale": "More than 34,000 m², opened 1999",
-   "work": "Toilet seats, medical products, contract molding",
-   "standards": [
-    "ISO 9001",
-    "ISO 13485"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-bemisdemexico.md",
-   "lack": "a tolerance figure, a tool room or secondary operations on the plant page",
-   "specs": [
-    [
-     "30 molding machines",
-     "https://www.bemisdemexico.com/nosotros.html"
-    ],
-    [
-     "medical products division",
-     "https://www.bemisdemexico.com/nosotros.html"
-    ]
-   ]
-  },
-  {
-   "name": "Engineered Plastic Components (EPC)",
-   "city": "Reynosa",
-   "fit": "appliance parts that need two-shot molding and welding",
-   "request": "Ask for a two-shot sample from the Reynosa presses and the weld test method for your joint.",
-   "features": [
-    "two-shot molding",
-    "gas assist"
-   ],
-   "links": [
-    "https://www.epcmfg.com/reynosa.html",
-    "https://www.epcmfg.com/reynosa.html"
-   ],
-   "scale": "100,000 sq ft, 24/7 operation",
-   "work": "Appliance industry",
-   "standards": [
-    "IATF 16949"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [
-    {
-     "file": "sl9-epc-reynosa-plant.jpg",
-     "width": 1024,
-     "height": 576,
-     "kind": "source",
-     "caption": "EPC's Reynosa plant, which serves mainly the appliance industry",
-     "source": "https://www.epcmfg.com/reynosa.html"
-    }
-   ],
-   "fact_file": "knowledge/competitors/sl-epcmfg.md",
-   "lack": "a cleanroom, a tolerance figure or medical work",
-   "specs": [
-    [
-     "in-mold decoration",
-     "https://www.epcmfg.com/reynosa.html"
-    ],
-    [
-     "hot plate, spin, sonic and vibration welding",
-     "https://www.epcmfg.com/reynosa.html"
-    ],
-    [
-     "24 presses from 50 to 850 tons",
-     "https://www.epcmfg.com/reynosa.html"
-    ]
-   ]
-  },
-  {
-   "name": "EVCO Plastics de Mexico",
-   "city": "Guadalupe, Nuevo León (Monterrey)",
-   "fit": "large parts up to 2,500 tons near Monterrey",
-   "request": "Ask for the current IATF 16949 certificate, since the page still cites TS 16949, and which press runs your part.",
-   "features": [
-    "presses up to 2,500 tons",
-    "gas assist molding"
-   ],
-   "links": [
-    "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico",
-    "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
-   ],
-   "scale": "71,000 sq ft, 21 molding machines",
-   "work": "Large part molding, contract manufacturing",
-   "standards": [
-    "ISO 9001",
-    "TS 16949"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-evcoplastics.md",
-   "lack": "named customer work or a cleanroom; the plant page cites TS 16949, a standard replaced by IATF 16949 in 2016",
-   "specs": [
-    [
-     "insert molding",
-     "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
-    ],
-    [
-     "robotics and automation",
-     "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
-    ]
-   ]
-  },
-  {
-   "name": "Mutsutech",
-   "city": "Tijuana and Monterrey",
-   "fit": "decorated parts from two border plants",
-   "request": "Ask which quality certificates cover each plant and which decoration methods they run in-house.",
-   "features": [
-    "61 machines in Tijuana, 30 to 850 tons",
-    "decoration of molded parts"
-   ],
-   "links": [
-    "https://www.mutsutech.com.mx/aboutus.php",
-    "https://www.mutsutech.com.mx/aboutus.php"
-   ],
-   "scale": "118 machines over two plants",
-   "work": "Custom molding since 1988",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-mutsutech.md",
-   "lack": "certifications, named industries and secondary operations beyond decoration",
-   "specs": [
-    [
-     "57 machines in Monterrey, 30 to 450 tons",
-     "https://www.mutsutech.com.mx/aboutus.php"
-    ],
-    [
-     "molding in Tijuana since 1988",
-     "https://www.mutsutech.com.mx/aboutus.php"
-    ]
-   ]
-  },
-  {
-   "name": "Liant Technologies",
-   "city": "Ramos Arizpe, Coahuila",
-   "fit": "small automotive overmolded parts with copper inserts",
-   "request": "Ask for a dielectric test record from a busbar overmold and the cycle time on the 10-ton micro press.",
-   "features": [
-    "overmolding of copper busbars",
-    "2K and 3K molding"
-   ],
-   "links": [
-    "https://lianttechnologies.com/",
-    "https://lianttechnologies.com/"
-   ],
-   "scale": "9 Arburg presses, 12 industrial robots",
-   "work": "Shifters, HMI panels, EV power components",
-   "standards": [
-    "IATF 16949",
-    "ISO 9001",
-    "ISO 14001"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-lianttechnologies.md",
-   "lack": "presses above 300 tons and any non-automotive references beyond a general offer",
-   "specs": [
-    [
-     "10-ton micro injection press",
-     "https://lianttechnologies.com/"
-    ],
-    [
-     "9 Arburg machines, 100 to 300 t",
-     "https://lianttechnologies.com/"
-    ],
-    [
-     "end-of-line functional test",
-     "https://lianttechnologies.com/"
-    ]
-   ]
-  },
-  {
-   "name": "PDM Plastics",
-   "city": "Juárez",
-   "fit": "two-shot parts and mold transfers into Juárez",
-   "request": "Ask who repairs your mold in Juárez and how long a repair takes. Ask for a transfer plan if you are moving an existing tool.",
-   "features": [
-    "two 550-ton two-shot machines",
-    "insert molding and overmolding"
-   ],
-   "links": [
-    "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/",
-    "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
-   ],
-   "scale": "13 presses in Juárez",
-   "work": "Housings, covers and structural parts",
-   "standards": [
-    "ISO 9001",
-    "IATF 16949"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [
-    {
-     "file": "sl9-pdm-juarez-press-floor.jpg",
-     "width": 1093,
-     "height": 820,
-     "kind": "in-use",
-     "caption": "Molding presses run along the Juárez floor beside packed finished parts",
-     "source": "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+      "name": "Viant Mexico",
+      "city": "Tijuana",
+      "fit": "finished medical devices molded and assembled in one plant",
+      "request": "Ask which presses run in the Class 8 cleanroom and their tonnage. Ask for the IQ, OQ and PQ plan for your mold before it ships.",
+      "features": [
+        "scientific injection molding",
+        "multi-shot molding"
+      ],
+      "links": [
+        "https://viantmedical.com/company/locations/mexico/",
+        "https://viantmedical.com/company/locations/mexico/"
+      ],
+      "scale": "24/7 molding operations",
+      "work": "Interventional, diagnostics and drug delivery devices",
+      "standards": [
+        "ISO 13485"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl9-viant-tijuana-plant.jpg",
+          "width": 1200,
+          "height": 800,
+          "kind": "source",
+          "caption": "Viant's medical molding and device assembly plant in Tijuana",
+          "source": "https://viantmedical.com/company/locations/mexico/"
+        },
+        {
+          "file": "sl-immex-viant-31dec.jpg",
+          "width": 1200,
+          "height": 800,
+          "kind": "in-use",
+          "source": "https://viantmedical.com/capabilities/automation-capability/",
+          "caption": "Automated assembly cells running in a Viant clean manufacturing room, from its automation capability page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-viantmedical.md",
+      "lack": "a press count, tonnage range or floor area for the Tijuana site",
+      "specs": [
+        [
+          "on-site mold-making",
+          "https://viantmedical.com/company/locations/mexico/"
+        ],
+        [
+          "ZEISS CMMs",
+          "https://viantmedical.com/company/locations/mexico/"
+        ],
+        [
+          "automated leak testing",
+          "https://viantmedical.com/company/locations/mexico/"
+        ]
+      ]
     },
     {
-     "file": "sl9-pdm-molding-station.jpg",
-     "width": 1448,
-     "height": 1086,
-     "kind": "in-use",
-     "caption": "An operator works at a press station beside stacks of clear blue molded parts",
-     "source": "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+      "name": "Phillips Medisize",
+      "city": "Querétaro",
+      "fit": "two- and three-shot parts for medical and automotive",
+      "request": "Ask how many presses fit your part's clamp force and whether the 2K/3K cells are in the cleanroom. Ask for the FDA registration number for the site.",
+      "features": [
+        "2K/3K injection",
+        "in-mold labeling and decoration (IML/IMD)"
+      ],
+      "links": [
+        "https://phillipsmedisize.com/location/queretaro-mexico/",
+        "https://phillipsmedisize.com/location/queretaro-mexico/"
+      ],
+      "scale": "464,057 sq ft, 600 m² Class 8 cleanroom",
+      "work": "Infusion sets, sunroof components, key fobs",
+      "standards": [
+        "ISO 13485",
+        "IATF 16949",
+        "ISO 14001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-immex-phillipsmedisize-31dec.jpg",
+          "width": 1600,
+          "height": 796,
+          "kind": "in-use",
+          "source": "https://phillipsmedisize.com/capabilities/manufacturing/advanced-injection-molding/",
+          "caption": "A close view of a multi-cavity mold open in a Phillips Medisize molding press, from its advanced injection molding page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-phillipsmedisize.md",
+      "lack": "a press count or tonnage range",
+      "specs": [
+        [
+          "tooling manufacturing",
+          "https://phillipsmedisize.com/location/queretaro-mexico/"
+        ],
+        [
+          "flow and leak testing",
+          "https://phillipsmedisize.com/location/queretaro-mexico/"
+        ],
+        [
+          "needle insertion, gluing and UV curing",
+          "https://phillipsmedisize.com/location/queretaro-mexico/"
+        ]
+      ]
+    },
+    {
+      "name": "Westfall Technik",
+      "city": "Tijuana",
+      "fit": "medical parts molded in a Class 8 cleanroom",
+      "request": "Ask which of the six cleanroom presses fits your tool. Ask for an RJG process sheet from a similar part.",
+      "features": [
+        "36 presses from 30 to 1,000 tons",
+        "insert molding"
+      ],
+      "links": [
+        "https://westfalltechnik.com/tijuana-mex/",
+        "https://westfalltechnik.com/tijuana-mex/"
+      ],
+      "scale": "75,000 sq ft, 5,700 sq ft Class 8 cleanroom",
+      "work": "Medical kit assembly",
+      "standards": [
+        "ISO 13485"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-immex-westfall-31dec.jpg",
+          "width": 900,
+          "height": 1200,
+          "kind": "in-use",
+          "source": "https://westfalltechnik.com/micro-molding/",
+          "caption": "Precision mold inserts on a Westfall Technik tool, from its micro molding page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-westfalltechnik.md",
+      "lack": "named customer work, part sizes or tolerances",
+      "specs": [
+        [
+          "on-site tool room",
+          "https://westfalltechnik.com/tijuana-mex/"
+        ],
+        [
+          "molds from 1 to 64 cavities",
+          "https://westfalltechnik.com/tijuana-mex/"
+        ],
+        [
+          "CMM and Smart Scope inspection",
+          "https://westfalltechnik.com/tijuana-mex/"
+        ]
+      ]
+    },
+    {
+      "name": "TIMS Mexico",
+      "city": "Juárez and Tijuana",
+      "fit": "large cosmetic parts and automotive light guides",
+      "request": "Name the plant that will run your tool. Ask which press over 2,000T is free and whether RHCM fits your resin.",
+      "features": [
+        "presses from 50T to 2,400T",
+        "nitrogen gas-assist molding"
+      ],
+      "links": [
+        "https://www.timsmexico.com/injection-molding/",
+        "https://www.timsmexico.com/injection-molding/"
+      ],
+      "scale": "60+ presses, 160,000 sq ft over two plants",
+      "work": "Automotive, home appliances, electronics",
+      "standards": [
+        "IATF 16949",
+        "ISO 9001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-timsmexico.md",
+      "lack": "a cleanroom or a medical quality certificate",
+      "specs": [
+        [
+          "Rapid Heat Cycle Molding (RHCM)",
+          "https://www.timsmexico.com/injection-molding/"
+        ],
+        [
+          "light guides up to 2 meters",
+          "https://www.timsmexico.com/injection-molding/"
+        ],
+        [
+          "parts up to 10 kg",
+          "https://www.timsmexico.com/injection-molding/"
+        ],
+        [
+          "insert molding",
+          "https://www.timsmexico.com/injection-molding/"
+        ]
+      ],
+      "noshot": "Its site would not load for us on 31 Dec 2026, on the injection molding page or the main page"
+    },
+    {
+      "name": "Bemis de México",
+      "city": "Ciénega de Flores, Nuevo León",
+      "fit": "very large parts up to 3,600-ton presses",
+      "request": "Ask how much contract capacity is left beside the seat and medical divisions, and which press size your part needs.",
+      "features": [
+        "presses from 165 to 3,600 tons",
+        "Class 8 cleanroom"
+      ],
+      "links": [
+        "https://www.bemisdemexico.com/nosotros.html",
+        "https://www.bemisdemexico.com/nosotros.html"
+      ],
+      "scale": "More than 34,000 m², opened 1999",
+      "work": "Toilet seats, medical products, contract molding",
+      "standards": [
+        "ISO 9001",
+        "ISO 13485"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-immex-bemis-31dec.jpg",
+          "width": 1600,
+          "height": 900,
+          "kind": "in-use",
+          "source": "https://bemisdemexico.com/",
+          "caption": "An operator at the controls of a large injection molding machine in the Bemis de México plant, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-bemisdemexico.md",
+      "lack": "a tolerance figure, a tool room or secondary operations on the plant page",
+      "specs": [
+        [
+          "30 molding machines",
+          "https://www.bemisdemexico.com/nosotros.html"
+        ],
+        [
+          "medical products division",
+          "https://www.bemisdemexico.com/nosotros.html"
+        ]
+      ]
+    },
+    {
+      "name": "Engineered Plastic Components (EPC)",
+      "city": "Reynosa",
+      "fit": "appliance parts that need two-shot molding and welding",
+      "request": "Ask for a two-shot sample from the Reynosa presses and the weld test method for your joint.",
+      "features": [
+        "two-shot molding",
+        "gas assist"
+      ],
+      "links": [
+        "https://www.epcmfg.com/reynosa.html",
+        "https://www.epcmfg.com/reynosa.html"
+      ],
+      "scale": "100,000 sq ft, 24/7 operation",
+      "work": "Appliance industry",
+      "standards": [
+        "IATF 16949"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl9-epc-reynosa-plant.jpg",
+          "width": 1024,
+          "height": 576,
+          "kind": "source",
+          "caption": "EPC's Reynosa plant, which serves mainly the appliance industry",
+          "source": "https://www.epcmfg.com/reynosa.html"
+        },
+        {
+          "file": "sl-immex-epc-31dec.jpg",
+          "width": 1600,
+          "height": 1200,
+          "kind": "in-use",
+          "source": "https://www.epcmfg.com/",
+          "caption": "Injection molding presses along the main aisle inside the EPC Reynosa plant, from the facilities section of its site",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-epcmfg.md",
+      "lack": "a cleanroom, a tolerance figure or medical work",
+      "specs": [
+        [
+          "in-mold decoration",
+          "https://www.epcmfg.com/reynosa.html"
+        ],
+        [
+          "hot plate, spin, sonic and vibration welding",
+          "https://www.epcmfg.com/reynosa.html"
+        ],
+        [
+          "24 presses from 50 to 850 tons",
+          "https://www.epcmfg.com/reynosa.html"
+        ]
+      ]
+    },
+    {
+      "name": "EVCO Plastics de Mexico",
+      "city": "Guadalupe, Nuevo León (Monterrey)",
+      "fit": "large parts up to 2,500 tons near Monterrey",
+      "request": "Ask for the current IATF 16949 certificate, since the page still cites TS 16949, and which press runs your part.",
+      "features": [
+        "presses up to 2,500 tons",
+        "gas assist molding"
+      ],
+      "links": [
+        "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico",
+        "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
+      ],
+      "scale": "71,000 sq ft, 21 molding machines",
+      "work": "Large part molding, contract manufacturing",
+      "standards": [
+        "ISO 9001",
+        "TS 16949"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-immex-evco-31dec.jpg",
+          "width": 1000,
+          "height": 750,
+          "kind": "in-use",
+          "source": "https://www.evcoplastics.com/processes/plastic-injection-molding",
+          "caption": "Automated molding cells with conveyors and material dryers on an EVCO Plastics floor, from its plastic injection molding page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-evcoplastics.md",
+      "lack": "named customer work or a cleanroom; the plant page cites TS 16949, a standard replaced by IATF 16949 in 2016",
+      "specs": [
+        [
+          "insert molding",
+          "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
+        ],
+        [
+          "robotics and automation",
+          "https://www.evcoplastics.com/global-locations/mexico/m1-monterrey-mexico"
+        ]
+      ]
+    },
+    {
+      "name": "Mutsutech",
+      "city": "Tijuana and Monterrey",
+      "fit": "decorated parts from two border plants",
+      "request": "Ask which quality certificates cover each plant and which decoration methods they run in-house.",
+      "features": [
+        "61 machines in Tijuana, 30 to 850 tons",
+        "decoration of molded parts"
+      ],
+      "links": [
+        "https://www.mutsutech.com.mx/aboutus.php",
+        "https://www.mutsutech.com.mx/aboutus.php"
+      ],
+      "scale": "118 machines over two plants",
+      "work": "Custom molding since 1988",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-immex-mutsutech-31dec.jpg",
+          "width": 900,
+          "height": 675,
+          "kind": "in-use",
+          "source": "https://www.mutsutech.com.mx/products.php",
+          "caption": "Black molded automotive housings, brackets and connectors made by Mutsutech, from its products page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-mutsutech.md",
+      "lack": "certifications, named industries and secondary operations beyond decoration",
+      "specs": [
+        [
+          "57 machines in Monterrey, 30 to 450 tons",
+          "https://www.mutsutech.com.mx/aboutus.php"
+        ],
+        [
+          "molding in Tijuana since 1988",
+          "https://www.mutsutech.com.mx/aboutus.php"
+        ]
+      ]
+    },
+    {
+      "name": "Liant Technologies",
+      "city": "Ramos Arizpe, Coahuila",
+      "fit": "small automotive overmolded parts with copper inserts",
+      "request": "Ask for a dielectric test record from a busbar overmold and the cycle time on the 10-ton micro press.",
+      "features": [
+        "overmolding of copper busbars",
+        "2K and 3K molding"
+      ],
+      "links": [
+        "https://lianttechnologies.com/",
+        "https://lianttechnologies.com/"
+      ],
+      "scale": "9 Arburg presses, 12 industrial robots",
+      "work": "Shifters, HMI panels, EV power components",
+      "standards": [
+        "IATF 16949",
+        "ISO 9001",
+        "ISO 14001"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-immex-liant-31dec.jpg",
+          "width": 1600,
+          "height": 899,
+          "kind": "in-use",
+          "source": "https://lianttechnologies.com/",
+          "caption": "A row of Arburg injection molding machines with robots and part conveyors on the Liant Technologies floor, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-lianttechnologies.md",
+      "lack": "presses above 300 tons and any non-automotive references beyond a general offer",
+      "specs": [
+        [
+          "10-ton micro injection press",
+          "https://lianttechnologies.com/"
+        ],
+        [
+          "9 Arburg machines, 100 to 300 t",
+          "https://lianttechnologies.com/"
+        ],
+        [
+          "end-of-line functional test",
+          "https://lianttechnologies.com/"
+        ]
+      ]
+    },
+    {
+      "name": "PDM Plastics",
+      "city": "Juárez",
+      "fit": "two-shot parts and mold transfers into Juárez",
+      "request": "Ask who repairs your mold in Juárez and how long a repair takes. Ask for a transfer plan if you are moving an existing tool.",
+      "features": [
+        "two 550-ton two-shot machines",
+        "insert molding and overmolding"
+      ],
+      "links": [
+        "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/",
+        "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+      ],
+      "scale": "13 presses in Juárez",
+      "work": "Housings, covers and structural parts",
+      "standards": [
+        "ISO 9001",
+        "IATF 16949"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl9-pdm-juarez-press-floor.jpg",
+          "width": 1093,
+          "height": 820,
+          "kind": "in-use",
+          "caption": "Molding presses run along the Juárez floor beside packed finished parts",
+          "source": "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+        },
+        {
+          "file": "sl9-pdm-molding-station.jpg",
+          "width": 1448,
+          "height": 1086,
+          "kind": "in-use",
+          "caption": "An operator works at a press station beside stacks of clear blue molded parts",
+          "source": "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-makeitplastic.md",
+      "lack": "an in-house tool room in Juárez; the page lists tool repair coordination",
+      "specs": [
+        [
+          "13 presses from 45 to 1,400 tons",
+          "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+        ],
+        [
+          "tool maintenance and repair coordination",
+          "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
+        ]
+      ]
     }
-   ],
-   "fact_file": "knowledge/competitors/sl-makeitplastic.md",
-   "lack": "an in-house tool room in Juárez; the page lists tool repair coordination",
-   "specs": [
-    [
-     "13 presses from 45 to 1,400 tons",
-     "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
-    ],
-    [
-     "tool maintenance and repair coordination",
-     "https://www.makeitplastic.com/plastic-injection-molding-in-juarez-mexico/"
-    ]
-   ]
-  }
- ],
- "interpretation": "The scores reward what each plant publishes, so a molder with a thin website can rank below a better plant. Viant and Phillips Medisize lead on evidence for medical work. TIMS leads for large cosmetic parts. Nobody earns certificate points: no plant links an issuer's certificate with an expiry date, so ask for the certificate and check the site address on it.",
- "buyer_note": "Ask for the tool's shot life and who owns the mold if you leave. A low piece price can hide a tool the molder keeps.",
- "others": "Beyond Viant Mexico, TIMS Mexico and the rest of the top 10, we checked 21 more molders. Most publish too few plant-level facts, cite an outdated certificate, or describe a group rather than one Mexican plant.",
- "cost_note": "In this example the cheaper tool wins below about 37,000 parts. Ask each molder for the tool's expected life in shots: a tool that must be rebuilt at 100,000 shots changes the answer.",
- "guide_title": "What should you send with a molding RFQ to Mexico?",
- "guide": [
-  "Send the 3D model and the drawing with tolerances, the resin grade and colour, annual volume and the lot size you will call off. Say whether you own a mold that will move, and include its press size, cavity count and the last process sheet.",
-  "State where the parts go and who clears customs. A plant under IMMEX can import resin and inserts duty-free, but only if the paperwork names the right importer. Ask each molder who will file it.",
-  "Ask for a first-article inspection against your drawing and a capability study on the critical dimensions before full production. Keep the old supplier running until two clean lots arrive."
- ]
+  ],
+  "interpretation": "The scores reward what each plant publishes, so a molder with a thin website can rank below a better plant. Viant and Phillips Medisize lead on evidence for medical work. TIMS leads for large cosmetic parts. Nobody earns certificate points: no plant links an issuer's certificate with an expiry date, so ask for the certificate and check the site address on it.",
+  "buyer_note": "Ask for the tool's shot life and who owns the mold if you leave. A low piece price can hide a tool the molder keeps.",
+  "others": "Beyond Viant Mexico, TIMS Mexico and the rest of the top 10, we checked 21 more molders. Most publish too few plant-level facts, cite an outdated certificate, or describe a group rather than one Mexican plant.",
+  "cost_note": "In this example the cheaper tool wins below about 37,000 parts. Ask each molder for the tool's expected life in shots: a tool that must be rebuilt at 100,000 shots changes the answer.",
+  "guide_title": "What should you send with a molding RFQ to Mexico?",
+  "guide": [
+    "Send the 3D model and the drawing with tolerances, the resin grade and colour, annual volume and the lot size you will call off. Say whether you own a mold that will move, and include its press size, cavity count and the last process sheet.",
+    "State where the parts go and who clears customs. A plant under IMMEX can import resin and inserts duty-free, but only if the paperwork names the right importer. Ask each molder who will file it.",
+    "Ask for a first-article inspection against your drawing and a capability study on the critical dimensions before full production. Keep the old supplier running until two clean lots arrive."
+  ]
 }

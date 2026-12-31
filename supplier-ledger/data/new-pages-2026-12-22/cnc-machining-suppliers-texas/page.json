@@ -146,7 +146,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-tx-cox-swiss-31dec.jpg",
+          "width": 1440,
+          "height": 543,
+          "kind": "in-use",
+          "source": "https://www.coxmanufacturing.com/",
+          "caption": "Swiss-turned brass parts beside a working spindle at Cox Manufacturing, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-coxmanufacturing.md",
       "lack": "the bar remnant charge per production lot",
       "specs": [
@@ -188,6 +198,15 @@
           "kind": "source",
           "width": 1280,
           "height": 960
+        },
+        {
+          "file": "sl-tx-multiplex-manifold-31dec.jpg",
+          "width": 1136,
+          "height": 912,
+          "kind": "in-use",
+          "source": "https://multiplexmachining.com/",
+          "caption": "A steel manifold block with bolt circles and intersecting bores, machined by Multiplex Machining, from the parts portfolio on its site",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-multiplexmachining.md",
@@ -274,7 +293,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-tx-drake-haas-31dec.jpg",
+          "width": 1600,
+          "height": 1467,
+          "kind": "in-use",
+          "source": "https://drakeplastics.com/machining/",
+          "caption": "A Drake Plastics machinist sets up a Haas machining center, from its precision machining page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-drakeplastics.md",
       "lack": "a conditioning interval before the final polymer inspection",
       "specs": [
@@ -308,7 +337,17 @@
       ],
       "tolerance": "0.001 in at tightest",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-tx-pdq-inspection-31dec.jpg",
+          "width": 1000,
+          "height": 952,
+          "kind": "in-use",
+          "source": "https://www.pdqmachine.com/",
+          "caption": "A PDQ Machine Shop inspector checks a large threaded steel part with an outside micrometer, from the portfolio on its site",
+          "captured": "2026-12-30"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-pdqmachine.md",
       "lack": "a combined diameter and length limit with the chosen jaws",
       "specs": [
@@ -343,7 +382,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-tx-liberty-lathe-31dec.jpg",
+          "width": 1100,
+          "height": 733,
+          "kind": "in-use",
+          "source": "https://www.libertypc.com/",
+          "caption": "A Liberty Precision machinist runs a CNC turning center from its control panel, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-libertypc.md",
       "lack": "a burr limit at the point where the slot meets the ground face",
       "specs": [
@@ -389,7 +438,8 @@
           "stainless steel",
           "https://snapptool.com/"
         ]
-      ]
+      ],
+      "noshot": "Its site shows only stock theme photos and a machine rendering, with no photo of its own shop or parts, on 31 Dec 2026"
     },
     {
       "name": "Lone Star Circuits",
@@ -413,7 +463,17 @@
       ],
       "tolerance": "",
       "lead": "24 hours to 15+ days across services",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-tx-lonestar-kitamura-31dec.jpg",
+          "width": 1600,
+          "height": 1200,
+          "kind": "in-use",
+          "source": "https://www.lonestarcircuits.com/machining",
+          "caption": "A Kitamura Mycenter vertical machining center on the Lone Star Circuits shop floor, from its machining page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-lonestarcircuits.md",
       "lack": "a separate delivery date for hardware without a board order",
       "specs": [
@@ -453,7 +513,7 @@
           "file": "sl-3-21-1.jpg",
           "caption": "A palm holds a batch of miniature parts",
           "source": "https://www.swissomation.com/micro-machining/",
-          "kind": "source",
+          "kind": "in-use",
           "width": 1280,
           "height": 1001
         }

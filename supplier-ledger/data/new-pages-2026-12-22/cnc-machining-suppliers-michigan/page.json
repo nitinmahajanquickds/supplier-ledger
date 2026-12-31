@@ -143,7 +143,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncmi-casemer-31dec.jpg",
+          "width": 1001,
+          "height": 779,
+          "kind": "in-use",
+          "source": "https://www.casemer.com/",
+          "caption": "A cutter machining a round aluminum part held in a vise, a frame from the machining video on the Casemer Tool & Machine site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-casemer.md",
       "lack": "a wear map distinguishing damage from original geometry",
       "specs": [
@@ -186,6 +196,15 @@
           "kind": "source",
           "width": 1280,
           "height": 854
+        },
+        {
+          "file": "sl-cncmi-precision-mold-31dec.jpg",
+          "width": 1600,
+          "height": 1069,
+          "kind": "in-use",
+          "source": "https://precisionmold.com/services/",
+          "caption": "A large machined mold section on the rotary table of a five-axis DMU machine, from the Precision Mold & Machining services page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-precisionmold.md",
@@ -229,6 +248,15 @@
           "kind": "source",
           "width": 1024,
           "height": 906
+        },
+        {
+          "file": "sl-cncmi-united-cnc-31dec.jpg",
+          "width": 1600,
+          "height": 1200,
+          "kind": "in-use",
+          "source": "https://unitedcncmachining.com/plant-2/",
+          "caption": "A Hurco five-axis machining center with its setup bench at United CNC Machining, from its Plant 2 page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-unitedcncmachining.md",
@@ -265,7 +293,17 @@
       ],
       "tolerance": "",
       "lead": "Molds typically 15 to 25 business days",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncmi-elite-mold-31dec.jpg",
+          "width": 1600,
+          "height": 900,
+          "kind": "in-use",
+          "source": "https://www.teameliteonline.com/",
+          "caption": "An operator checks freshly molded black plastic parts beside the press at Elite Mold and Engineering, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-teameliteonline.md",
       "lack": "a first trial date with the specified resin on hand",
       "specs": [
@@ -300,7 +338,17 @@
       ],
       "tolerance": "",
       "lead": "Prototype tooling from 2 to 3 weeks",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncmi-dynamic-plastics-31dec.jpg",
+          "width": 1505,
+          "height": 1000,
+          "kind": "in-use",
+          "source": "https://dynamicplastics.com/",
+          "caption": "A machined steel mold cavity with ribbed pockets and ejector holes from the Dynamic Plastics tool room, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-dynamicplastics.md",
       "lack": "the machining time reserved for a replacement insert alone",
       "specs": [
@@ -343,6 +391,15 @@
           "kind": "source",
           "width": 1280,
           "height": 854
+        },
+        {
+          "file": "sl-cncmi-ntl-industries-31dec.jpg",
+          "width": 1600,
+          "height": 1067,
+          "kind": "in-use",
+          "source": "https://www.ntlindustries.com/equipment/",
+          "caption": "A bored plate clamped in fixtures on a machine table at NTL Industries, from its equipment page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-ntlindustries.md",
@@ -422,7 +479,17 @@
       ],
       "tolerance": "",
       "lead": "New products within 3 weeks, production within 4 weeks",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncmi-prosper-tech-31dec.jpg",
+          "width": 1600,
+          "height": 1066,
+          "kind": "in-use",
+          "source": "https://prosper-tech.net/",
+          "caption": "Rows of CNC mills and lathes on the Prosper-Tech shop floor, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-prosper-tech.md",
       "lack": "the sampling frequency after a tool change",
       "specs": [
@@ -468,7 +535,8 @@
           "bronze",
           "https://aimfgmi.com/capabilities/"
         ]
-      ]
+      ],
+      "noshot": "Its site shows only customer logos, icons and a Haas product rendering, and its gallery page sits behind a browser check on 31 Dec 2026"
     }
   ],
   "interpretation": "Precision Advanced Machining and Casemer both document grinding and machining. To choose between them for a damaged insert, ask which one can measure the pocket in the tool before committing to the repair dimensions.",

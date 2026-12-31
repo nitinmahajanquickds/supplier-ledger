@@ -1,511 +1,561 @@
 {
- "id": "SL-010",
- "title": "Top 10 CNC machine shops in Phoenix (2027)",
- "place": "Phoenix",
- "process": "CNC machining",
- "takeaways": [
-  "Modern Industries ranks first of the ten picks on dated public evidence, as the best fit for large aluminum and steel parts that need big horizontal or 5-axis machines.",
-  "Mesa Custom Machining suits small turned parts in volume on Swiss lathes, and Powill Manufacturing & Engineering suits hardened shafts and bores that need grinding, honing or hard turning, so pick by the job rather than the rank.",
-  "When we put the same buyer question to five AI engines on 30 Dec 2026, only Modern Industries and Innovia Manufacturing came up, in one answer each, while eight of the ten picks came up in none of the answers.",
-  "Pick by machine size and material first, then compare prices",
-  "Ask for the certificate itself: most Phoenix shops name AS9100 without a date",
-  "Grinding, Swiss and big horizontals each sit with only one or two shops"
- ],
- "scenario": [
-  "An engineer in Chandler needs 400 stainless manifolds a quarter, each with cross-drilled ports and a sealing face held to ±.0005 in. Calling every shop on a map wastes a week, and half of them turn out to be engine rebuilders. The useful first question is which Phoenix shops publish the machines and tolerances the part needs.",
-  "For that part, start with Precision Aero (pallet-fed horizontals, jig grinding) and Flathers Precision Phoenix (±.0002 in local tolerances). For a 50 in aerospace frame, only Modern Industries lists machines that large. For a hardened shaft ground to .0001 in, Powill is the one shop that publishes it."
- ],
- "example": {
-  "item": "manifold",
-  "currency": "USD",
-  "quantity": 200,
-  "setup_a": 6500,
-  "unit_a": 38.0,
-  "setup_b": 1800,
-  "unit_b": 52.0
- },
- "faq": [
-  [
-   "Which Phoenix machine shops are AS9100 certified?",
-   "On the pages we read on 28 Dec 2026, Falcon CNC and Liberty Precision Works name AS9100D, while Powill, Ignova Mechanical and Innovia Manufacturing name AS9100 without a revision. None links a certificate with an expiry date, so ask for it before you send a drawing."
+  "id": "SL-010",
+  "title": "Top 10 CNC machine shops in Phoenix (2027)",
+  "place": "Phoenix",
+  "process": "CNC machining",
+  "takeaways": [
+    "Modern Industries ranks first of the ten picks on dated public evidence, as the best fit for large aluminum and steel parts that need big horizontal or 5-axis machines.",
+    "Mesa Custom Machining suits small turned parts in volume on Swiss lathes, and Powill Manufacturing & Engineering suits hardened shafts and bores that need grinding, honing or hard turning, so pick by the job rather than the rank.",
+    "When we put the same buyer question to five AI engines on 30 Dec 2026, only Modern Industries and Innovia Manufacturing came up, in one answer each, while eight of the ten picks came up in none of the answers.",
+    "Pick by machine size and material first, then compare prices",
+    "Ask for the certificate itself: most Phoenix shops name AS9100 without a date",
+    "Grinding, Swiss and big horizontals each sit with only one or two shops"
   ],
-  [
-   "Who in Phoenix can machine very large parts?",
-   "Modern Industries lists 4-axis horizontals up to 66 x 53 x 51 in and turning up to 53 in diameter, the largest on this list. Mesa Custom Machining mills parts up to 1,300 x 900 mm."
+  "scenario": [
+    "An engineer in Chandler needs 400 stainless manifolds a quarter, each with cross-drilled ports and a sealing face held to ±.0005 in. Calling every shop on a map wastes a week, and half of them turn out to be engine rebuilders. The useful first question is which Phoenix shops publish the machines and tolerances the part needs.",
+    "For that part, start with Precision Aero (pallet-fed horizontals, jig grinding) and Flathers Precision Phoenix (±.0002 in local tolerances). For a 50 in aerospace frame, only Modern Industries lists machines that large. For a hardened shaft ground to .0001 in, Powill is the one shop that publishes it."
   ],
-  [
-   "Which shop holds the tightest tolerances?",
-   "Powill publishes .0001 in on cylindrical grinding and Flathers Precision Phoenix publishes ±.0002 in local tolerances on milled parts. Ask both for a capability study on a feature like yours."
+  "example": {
+    "item": "manifold",
+    "currency": "USD",
+    "quantity": 200,
+    "setup_a": 6500,
+    "unit_a": 38.0,
+    "setup_b": 1800,
+    "unit_b": 52.0
+  },
+  "faq": [
+    [
+      "Which Phoenix machine shops are AS9100 certified?",
+      "On the pages we read on 28 Dec 2026, Falcon CNC and Liberty Precision Works name AS9100D, while Powill, Ignova Mechanical and Innovia Manufacturing name AS9100 without a revision. None links a certificate with an expiry date, so ask for it before you send a drawing."
+    ],
+    [
+      "Who in Phoenix can machine very large parts?",
+      "Modern Industries lists 4-axis horizontals up to 66 x 53 x 51 in and turning up to 53 in diameter, the largest on this list. Mesa Custom Machining mills parts up to 1,300 x 900 mm."
+    ],
+    [
+      "Which shop holds the tightest tolerances?",
+      "Powill publishes .0001 in on cylindrical grinding and Flathers Precision Phoenix publishes ±.0002 in local tolerances on milled parts. Ask both for a capability study on a feature like yours."
+    ],
+    [
+      "Why do auto machine shops show up when I search?",
+      "Searches for a machine shop in Phoenix mix engine rebuilders with production shops. This list only covers shops that make parts to a drawing."
+    ],
+    [
+      "Did these shops pay to be listed?",
+      "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any shop."
+    ]
   ],
-  [
-   "Why do auto machine shops show up when I search?",
-   "Searches for a machine shop in Phoenix mix engine rebuilders with production shops. This list only covers shops that make parts to a drawing."
+  "quotes": [],
+  "serp": {
+    "keyword": "machine shop phoenix",
+    "volume": 70,
+    "kd": 0,
+    "country": "us",
+    "checked": "2026-12-28",
+    "source": "Ahrefs SERP overview, US",
+    "ranking": [
+      {
+        "pos": 3,
+        "url": "https://www.yelp.com/search?cflt=machineshops&find_loc=Phoenix%2C+AZ",
+        "dr": 94,
+        "misses": "Star ratings mix auto rebuilders with production shops; no machines, tolerances or certificates"
+      },
+      {
+        "pos": 6,
+        "url": "https://www.reddit.com/r/phoenix/comments/3hpk3a/topbest_machine_shops_in_the_phoenix_area/",
+        "dr": 95,
+        "misses": "A thread from about 2015 with first-hand tips; no capability data and many shops have changed since"
+      },
+      {
+        "pos": 5,
+        "url": "https://www.phoenixprecisionmachining.com/",
+        "dr": 1,
+        "misses": "One shop's own page; no comparison"
+      },
+      {
+        "pos": 4,
+        "url": "https://ftcindustries.com/phoenix-machine-shop/",
+        "dr": 0,
+        "misses": "An Oklahoma shop's landing page for Phoenix"
+      }
+    ],
+    "ours_better": [
+      "Machine sizes, tolerances and certificates per shop, each linked to the shop's own page and dated",
+      "Best-for and what-it-lacks per shop, with the question to ask before you send a drawing",
+      "Setup against piece price at two quotes, and where the break-even falls"
+    ],
+    "authority_gap": "Supplier Ledger is a new site with no measurable DR against Yelp (94) and Reddit (95). Plan: link from the Supplier Ledger CNC category and the Ohio, Michigan and Texas CNC lists, and seek listings on Arizona manufacturing association resource pages; re-check rank by 27 Jan 2027.",
+    "neutral": true,
+    "offsite": [
+      "Arizona manufacturing association resource list",
+      "Local sourcing guide citations"
+    ]
+  },
+  "interpretation": "The scores reward what each shop publishes, so a capable shop with a thin website can rank lower than it deserves. Modern Industries leads on size and range. Powill and Precision Aero lead on documented specialist processes. Nobody earns certificate points: no shop links an issuer's certificate with an expiry date.",
+  "buyer_note": "Most Phoenix shops on this list serve aerospace and defense first. A commercial job may wait behind a flight part, so ask where yours sits in the queue.",
+  "others": "Beyond Modern Industries, Powill and the rest of the top 10, we checked 22 more shops. Most publish too few capability facts, cite an outdated certificate, or have no website beyond LinkedIn.",
+  "cost_note": "In this example the higher-setup quote wins above about 340 parts. Ask both shops whether the fixture is yours to keep if you move the job.",
+  "guide_title": "What should you send with a CNC RFQ in Phoenix?",
+  "guide": [
+    "Send the 3D model and the drawing with tolerances and finish, the material and grade, the quantity per release and the yearly volume. Mark the two or three features that matter most, so the shop prices the inspection, not just the cutting.",
+    "Say whether the job needs AS9100, ITAR or a first-article report to AS9102. Each adds cost, and many Phoenix shops price aerospace paperwork by default.",
+    "Ask for the machine your part would run on and the lead time from a clean purchase order. Run a first lot before you move the whole program."
   ],
-  [
-   "Did these shops pay to be listed?",
-   "No. Nobody can pay for a place on Supplier Ledger lists. We scored public, dated pages and did not contact any shop."
-  ]
- ],
- "quotes": [],
- "serp": {
-  "keyword": "machine shop phoenix",
-  "volume": 70,
-  "kd": 0,
-  "country": "us",
-  "checked": "2026-12-28",
-  "source": "Ahrefs SERP overview, US",
-  "ranking": [
-   {
-    "pos": 3,
-    "url": "https://www.yelp.com/search?cflt=machineshops&find_loc=Phoenix%2C+AZ",
-    "dr": 94,
-    "misses": "Star ratings mix auto rebuilders with production shops; no machines, tolerances or certificates"
-   },
-   {
-    "pos": 6,
-    "url": "https://www.reddit.com/r/phoenix/comments/3hpk3a/topbest_machine_shops_in_the_phoenix_area/",
-    "dr": 95,
-    "misses": "A thread from about 2015 with first-hand tips; no capability data and many shops have changed since"
-   },
-   {
-    "pos": 5,
-    "url": "https://www.phoenixprecisionmachining.com/",
-    "dr": 1,
-    "misses": "One shop's own page; no comparison"
-   },
-   {
-    "pos": 4,
-    "url": "https://ftcindustries.com/phoenix-machine-shop/",
-    "dr": 0,
-    "misses": "An Oklahoma shop's landing page for Phoenix"
-   }
-  ],
-  "ours_better": [
-   "Machine sizes, tolerances and certificates per shop, each linked to the shop's own page and dated",
-   "Best-for and what-it-lacks per shop, with the question to ask before you send a drawing",
-   "Setup against piece price at two quotes, and where the break-even falls"
-  ],
-  "authority_gap": "Supplier Ledger is a new site with no measurable DR against Yelp (94) and Reddit (95). Plan: link from the Supplier Ledger CNC category and the Ohio, Michigan and Texas CNC lists, and seek listings on Arizona manufacturing association resource pages; re-check rank by 27 Jan 2027.",
-  "neutral": true,
-  "offsite": [
-   "Arizona manufacturing association resource list",
-   "Local sourcing guide citations"
-  ]
- },
- "interpretation": "The scores reward what each shop publishes, so a capable shop with a thin website can rank lower than it deserves. Modern Industries leads on size and range. Powill and Precision Aero lead on documented specialist processes. Nobody earns certificate points: no shop links an issuer's certificate with an expiry date.",
- "buyer_note": "Most Phoenix shops on this list serve aerospace and defense first. A commercial job may wait behind a flight part, so ask where yours sits in the queue.",
- "others": "Beyond Modern Industries, Powill and the rest of the top 10, we checked 22 more shops. Most publish too few capability facts, cite an outdated certificate, or have no website beyond LinkedIn.",
- "cost_note": "In this example the higher-setup quote wins above about 340 parts. Ask both shops whether the fixture is yours to keep if you move the job.",
- "guide_title": "What should you send with a CNC RFQ in Phoenix?",
- "guide": [
-  "Send the 3D model and the drawing with tolerances and finish, the material and grade, the quantity per release and the yearly volume. Mark the two or three features that matter most, so the shop prices the inspection, not just the cutting.",
-  "Say whether the job needs AS9100, ITAR or a first-article report to AS9102. Each adds cost, and many Phoenix shops price aerospace paperwork by default.",
-  "Ask for the machine your part would run on and the lead time from a clean purchase order. Run a first lot before you move the whole program."
- ],
- "suppliers": [
-  {
-   "name": "Modern Industries",
-   "city": "Phoenix and Tempe",
-   "fit": "large aluminum and steel parts that need big horizontal or 5-axis machines",
-   "request": "Ask which of the four sites would run your part and for its current AS9100 or ISO certificate. Ask which machine size your part needs before you compare its price with a smaller shop.",
-   "features": [
-    "4-axis horizontal machining up to 66 x 53 x 51 in",
-    "5-axis machining up to 55 x 42 x 40 in"
-   ],
-   "links": [
-    "https://www.modinds.com/ModMachining.html",
-    "https://www.modinds.com/ModMachining.html"
-   ],
-   "scale": "150+ CNC machines and 500,000+ sq ft across four sites",
-   "work": "Machined parts up to full subsystem assemblies for aerospace and semiconductor",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [
+  "suppliers": [
     {
-     "file": "sl10-modern-vertical-turning-row.jpg",
-     "width": 1600,
-     "height": 1200,
-     "kind": "in-use",
-     "source": "https://www.modinds.com/ModMachining.html",
-     "caption": "A row of vertical turning centers on the shop floor at Modern Industries, with a programming desk beside them"
+      "name": "Modern Industries",
+      "city": "Phoenix and Tempe",
+      "fit": "large aluminum and steel parts that need big horizontal or 5-axis machines",
+      "request": "Ask which of the four sites would run your part and for its current AS9100 or ISO certificate. Ask which machine size your part needs before you compare its price with a smaller shop.",
+      "features": [
+        "4-axis horizontal machining up to 66 x 53 x 51 in",
+        "5-axis machining up to 55 x 42 x 40 in"
+      ],
+      "links": [
+        "https://www.modinds.com/ModMachining.html",
+        "https://www.modinds.com/ModMachining.html"
+      ],
+      "scale": "150+ CNC machines and 500,000+ sq ft across four sites",
+      "work": "Machined parts up to full subsystem assemblies for aerospace and semiconductor",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl10-modern-vertical-turning-row.jpg",
+          "width": 1600,
+          "height": 1200,
+          "kind": "in-use",
+          "source": "https://www.modinds.com/ModMachining.html",
+          "caption": "A row of vertical turning centers on the shop floor at Modern Industries, with a programming desk beside them"
+        },
+        {
+          "file": "sl10-modern-wire-edm.jpg",
+          "width": 1287,
+          "height": 965,
+          "kind": "in-use",
+          "source": "https://www.modinds.com/ModMachining.html",
+          "caption": "FANUC wire EDM machines in the machining area at Modern Industries"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-modinds.md",
+      "lack": "a certificate or a tolerance figure on its machining page",
+      "specs": [
+        [
+          "turning up to 53 in diameter",
+          "https://www.modinds.com/ModMachining.html"
+        ],
+        [
+          "5-axis wire EDM up to 44 x 32 x 12 in",
+          "https://www.modinds.com/ModMachining.html"
+        ],
+        [
+          "abrasive waterjet, 6 x 12 ft",
+          "https://www.modinds.com/ModMachining.html"
+        ]
+      ]
     },
     {
-     "file": "sl10-modern-wire-edm.jpg",
-     "width": 1287,
-     "height": 965,
-     "kind": "in-use",
-     "source": "https://www.modinds.com/ModMachining.html",
-     "caption": "FANUC wire EDM machines in the machining area at Modern Industries"
-    }
-   ],
-   "fact_file": "knowledge/competitors/sl-modinds.md",
-   "lack": "a certificate or a tolerance figure on its machining page",
-   "specs": [
-    [
-     "turning up to 53 in diameter",
-     "https://www.modinds.com/ModMachining.html"
-    ],
-    [
-     "5-axis wire EDM up to 44 x 32 x 12 in",
-     "https://www.modinds.com/ModMachining.html"
-    ],
-    [
-     "abrasive waterjet, 6 x 12 ft",
-     "https://www.modinds.com/ModMachining.html"
-    ]
-   ]
-  },
-  {
-   "name": "Mesa Custom Machining",
-   "city": "Gilbert",
-   "fit": "small turned parts in volume on Swiss lathes",
-   "request": "Ask which certificate covers defense and space work since the 2025 change of owner. Ask for the bar size and length limits on the Swiss lathes that are free.",
-   "features": [
-    "Swiss turning on Citizen lathes",
-    "milling of parts up to 1,300 x 900 mm"
-   ],
-   "links": [
-    "https://mesacustom.com/",
-    "https://mesacustom.com/"
-   ],
-   "scale": "25,000 sq ft production facility",
-   "work": "Paintball, firearm and racing parts; defense and space since 2025",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [
+      "name": "Mesa Custom Machining",
+      "city": "Gilbert",
+      "fit": "small turned parts in volume on Swiss lathes",
+      "request": "Ask which certificate covers defense and space work since the 2025 change of owner. Ask for the bar size and length limits on the Swiss lathes that are free.",
+      "features": [
+        "Swiss turning on Citizen lathes",
+        "milling of parts up to 1,300 x 900 mm"
+      ],
+      "links": [
+        "https://mesacustom.com/",
+        "https://mesacustom.com/"
+      ],
+      "scale": "25,000 sq ft production facility",
+      "work": "Paintball, firearm and racing parts; defense and space since 2025",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl10-mesa-custom-housing.jpg",
+          "width": 1600,
+          "height": 1200,
+          "kind": "source",
+          "source": "https://mesacustom.com/",
+          "caption": "A machined housing shown on Mesa Custom Machining's site"
+        },
+        {
+          "file": "sl-phx-mesa-cage-31dec.jpg",
+          "width": 1440,
+          "height": 1920,
+          "kind": "in-use",
+          "source": "https://mesacustom.com/",
+          "caption": "A slotted cylindrical part machined by Mesa Custom Machining, from the parts gallery on its site",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-mesacustom.md",
+      "lack": "a certificate or a tolerance figure",
+      "specs": [
+        [
+          "Swiss capacity 20 to 32 mm, up to 320 mm long",
+          "https://mesacustom.com/"
+        ],
+        [
+          "DMG Mori mill-turn with live tooling",
+          "https://mesacustom.com/"
+        ],
+        [
+          "machining of castings",
+          "https://mesacustom.com/"
+        ]
+      ]
+    },
     {
-     "file": "sl10-mesa-custom-housing.jpg",
-     "width": 1600,
-     "height": 1200,
-     "kind": "source",
-     "source": "https://mesacustom.com/",
-     "caption": "A machined housing shown on Mesa Custom Machining's site"
+      "name": "Powill Manufacturing & Engineering",
+      "city": "Phoenix",
+      "fit": "hardened shafts and bores that need grinding, honing or hard turning",
+      "request": "Ask for the AS9100 certificate with its expiry date. Ask whether grinding and honing run in the same climate-controlled room as final inspection.",
+      "features": [
+        "hard turning of steels over 45 HRc",
+        "cylindrical grinding to .0001 in"
+      ],
+      "links": [
+        "https://www.powill.com/about/",
+        "https://www.powill.com/about/"
+      ],
+      "scale": "43,000 sq ft, making parts since 1959",
+      "work": "Parts for F-22, F-35, Apache and Virginia class programs",
+      "standards": [
+        "AS9100"
+      ],
+      "tolerance": ".0001 in (grinding)",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-phx-powill-rings-31dec.jpg",
+          "width": 1024,
+          "height": 764,
+          "kind": "in-use",
+          "source": "https://www.powill.com/gallery/",
+          "caption": "Turned and ground rings and housings made by Powill Manufacturing & Engineering, from its gallery page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-powill.md",
+      "lack": "a machine count and the revision and date of its AS9100 certificate",
+      "specs": [
+        [
+          "5-axis milling on a Mori Seiki NMV5000",
+          "https://www.powill.com/about/"
+        ],
+        [
+          "honing to .0002 in",
+          "https://www.powill.com/about/"
+        ],
+        [
+          "gun drilling and wire EDM",
+          "https://www.powill.com/about/"
+        ]
+      ]
+    },
+    {
+      "name": "Precision Aero",
+      "city": "Phoenix",
+      "fit": "high-mix prismatic parts on pallet-fed horizontals, plus exotic materials such as sapphire",
+      "request": "Ask for its quality certificate and a first-article report format. Ask which cell your part would run in and whether it runs unattended.",
+      "features": [
+        "horizontal machining with 60 pallets and 840 tools",
+        "5-axis milling"
+      ],
+      "links": [
+        "https://www.paeroco.com/manufacturing-capabilities/",
+        "https://www.paeroco.com/manufacturing-capabilities/"
+      ],
+      "scale": "50,000 sq ft in Phoenix",
+      "work": "Sub-assemblies built in house",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-paeroco.md",
+      "lack": "certificates and the industries it serves on its capability page",
+      "specs": [
+        [
+          "wire EDM",
+          "https://www.paeroco.com/manufacturing-capabilities/"
+        ],
+        [
+          "jig grinding and jig boring",
+          "https://www.paeroco.com/manufacturing-capabilities/"
+        ],
+        [
+          "CNC CMM up to 39.4 x 25.6 x 25.6 in",
+          "https://www.paeroco.com/manufacturing-capabilities/"
+        ],
+        [
+          "sapphire and other exotic materials",
+          "https://www.paeroco.com/manufacturing-capabilities/"
+        ]
+      ]
+    },
+    {
+      "name": "Falcon CNC",
+      "city": "Mesa",
+      "fit": "flight-critical rocket engine parts in Inconel, Monel and titanium",
+      "request": "Ask for the machine your part would run on and its last capability study in the same alloy. Ask for the certificate's issuer and expiry date.",
+      "features": [
+        "rocket engine parts in Inconel, Monel and titanium",
+        "injector parts with dense hole patterns"
+      ],
+      "links": [
+        "https://falconcncllc.com/",
+        "https://falconcncllc.com/"
+      ],
+      "scale": "50,000 sq ft in Mesa",
+      "work": "Combustion chamber, injector and turbomachinery parts",
+      "standards": [
+        "AS9100D",
+        "ISO 9001:2015"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-falconcncllc.md",
+      "lack": "a machine list or a tolerance figure",
+      "specs": [
+        [
+          "Inconel 625 and 718",
+          "https://falconcncllc.com/"
+        ],
+        [
+          "turning and mill-turn",
+          "https://falconcncllc.com/"
+        ],
+        [
+          "in-house CMM inspection",
+          "https://falconcncllc.com/"
+        ],
+        [
+          "ITAR registered",
+          "https://falconcncllc.com/"
+        ]
+      ]
+    },
+    {
+      "name": "Flathers Precision Phoenix",
+      "city": "Chandler",
+      "fit": "small milled parts with very tight local tolerances",
+      "request": "Ask for a capability study on a ±.0002 in feature like yours. Ask for its quality certificate and the largest part its mills take.",
+      "features": [
+        "local tolerances to ±.0002 in",
+        "lights-out milling"
+      ],
+      "links": [
+        "https://www.flathersprecisionphoenix.com/cnc-milling-services",
+        "https://www.flathersprecisionphoenix.com/cnc-milling-services"
+      ],
+      "scale": "Prototype and production milling",
+      "work": "Parts in aluminum, copper, stainless and Kovar",
+      "standards": [],
+      "tolerance": "±.0002 in local",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-phx-flathers-ring-31dec.jpg",
+          "width": 320,
+          "height": 240,
+          "kind": "in-use",
+          "source": "https://www.flathersprecisionphoenix.com/about-the-business",
+          "caption": "A machined aluminum ring with drilled holes made by Flathers Precision Phoenix, from its about-the-business page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-flathersprecisionphoenix.md",
+      "lack": "certificates, industries served and turning capacity on its milling page",
+      "specs": [
+        [
+          "Kitamura Mycenter Zero milling",
+          "https://www.flathersprecisionphoenix.com/cnc-milling-services"
+        ],
+        [
+          "Brother Speedio high-speed milling",
+          "https://www.flathersprecisionphoenix.com/cnc-milling-services"
+        ],
+        [
+          "Kovar and super alloys",
+          "https://www.flathersprecisionphoenix.com/cnc-milling-services"
+        ]
+      ]
+    },
+    {
+      "name": "Ignova Mechanical",
+      "city": "Glendale",
+      "fit": "aerospace and semiconductor parts with outside special processes managed for you",
+      "request": "Ask which NADCAP vendors finish its parts and how it flows your specs down to them. Ask for the AS9100 certificate and expiry date.",
+      "features": [
+        "3 to 5 axis milling, turning and grinding",
+        "gasket manufacturing"
+      ],
+      "links": [
+        "https://ignovamech.com/precision-machining",
+        "https://ignovamech.com/precision-machining"
+      ],
+      "scale": "NADCAP and RoHS special-process vendor network",
+      "work": "Aerospace, defense, space and semiconductor parts",
+      "standards": [
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-ignovamech.md",
+      "lack": "floor area, lead times and its certificate's revision",
+      "specs": [
+        [
+          "Wenzel CMM and Micro-Vu inspection",
+          "https://ignovamech.com/precision-machining"
+        ],
+        [
+          "TRAK DMP SX5P, 40 x 20 x 23.5 in",
+          "https://ignovamech.com/precision-machining"
+        ],
+        [
+          "Haas 5-axis VMC, 24 x 16 x 20 in",
+          "https://ignovamech.com/precision-machining"
+        ]
+      ]
+    },
+    {
+      "name": "Innovia Manufacturing",
+      "city": "Chandler",
+      "fit": "thin-walled turned and milled parts with kitting and assembly",
+      "request": "Ask for its machine list with travels and how it fixtures thin walls. Ask for both certificates with issuer and expiry.",
+      "features": [
+        "thin-walled turned and milled parts",
+        "4-axis horizontal machining"
+      ],
+      "links": [
+        "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining",
+        "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
+      ],
+      "scale": "High-volume and high-mix programs",
+      "work": "Aerospace, defense and medical parts",
+      "standards": [
+        "ISO 9001",
+        "AS9100"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-phx-innovia-lathe-31dec.jpg",
+          "width": 1024,
+          "height": 683,
+          "kind": "in-use",
+          "source": "https://innoviamanufacturing.com/",
+          "caption": "A large CNC lathe turning a heavy steel part at Innovia Manufacturing, with an operator at the control, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-innoviamanufacturing.md",
+      "lack": "a machine count, machine sizes or a tolerance figure",
+      "specs": [
+        [
+          "5-axis turning centers",
+          "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
+        ],
+        [
+          "kitting and assembly",
+          "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
+        ],
+        [
+          "Inconel and superalloys",
+          "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
+        ]
+      ]
+    },
+    {
+      "name": "T-N Machining",
+      "city": "Phoenix",
+      "fit": "mixed milling, lathe and Swiss work for small and medium parts",
+      "request": "Ask for its quality certificate before aerospace or medical work. Ask for the largest part the VF4 takes in 5-axis.",
+      "features": [
+        "5-axis milling on Haas VF2 and VF4",
+        "Swiss-type turning"
+      ],
+      "links": [
+        "https://tnmachining.com/facilities/",
+        "https://tnmachining.com/facilities/"
+      ],
+      "scale": "Machining, deburring and tooling services",
+      "work": "Aerospace components, medical devices and tools",
+      "standards": [],
+      "tolerance": "",
+      "lead": "",
+      "images": [],
+      "fact_file": "knowledge/competitors/sl-tnmachining.md",
+      "lack": "certificates and part-size limits",
+      "specs": [
+        [
+          "Mitutoyo CMM",
+          "https://tnmachining.com/facilities/"
+        ],
+        [
+          "Doosan Puma lathes",
+          "https://tnmachining.com/facilities/"
+        ],
+        [
+          "five SMEC lathes",
+          "https://tnmachining.com/facilities/"
+        ]
+      ],
+      "noshot": "Its site sits behind a browser check that blocks automated visits, so no photo could be taken on 31 Dec 2026"
+    },
+    {
+      "name": "Liberty Precision Works",
+      "city": "Tempe",
+      "fit": "5-axis prototypes and short runs from a small certified shop",
+      "request": "Ask how it inspects 5-axis features without a listed CMM. With three machines, ask what happens to your due date if one goes down.",
+      "features": [
+        "5-axis milling on a Haas UMC400SS",
+        "prototypes to runs in the thousands"
+      ],
+      "links": [
+        "https://www.libertyprecisionworks.com/cnc-machining",
+        "https://www.libertyprecisionworks.com/cnc-machining"
+      ],
+      "scale": "Three machining centers",
+      "work": "Prototypes and production parts",
+      "standards": [
+        "ISO 9001:2015",
+        "AS9100D"
+      ],
+      "tolerance": "",
+      "lead": "",
+      "images": [
+        {
+          "file": "sl-phx-lpw-part-31dec.jpg",
+          "width": 1600,
+          "height": 1692,
+          "kind": "in-use",
+          "source": "https://www.libertyprecisionworks.com/equipment",
+          "caption": "A pocketed aluminum part machined by Liberty Precision Works, from its equipment page",
+          "captured": "2026-12-31"
+        }
+      ],
+      "fact_file": "knowledge/competitors/sl-libertyprecisionworks.md",
+      "lack": "turning, inspection equipment and named customers",
+      "specs": [
+        [
+          "three machining centers incl. a Kitamura 4XV",
+          "https://www.libertyprecisionworks.com/cnc-machining"
+        ],
+        [
+          "high-temperature alloys and composites",
+          "https://www.libertyprecisionworks.com/cnc-machining"
+        ]
+      ]
     }
-   ],
-   "fact_file": "knowledge/competitors/sl-mesacustom.md",
-   "lack": "a certificate or a tolerance figure",
-   "specs": [
-    [
-     "Swiss capacity 20 to 32 mm, up to 320 mm long",
-     "https://mesacustom.com/"
-    ],
-    [
-     "DMG Mori mill-turn with live tooling",
-     "https://mesacustom.com/"
-    ],
-    [
-     "machining of castings",
-     "https://mesacustom.com/"
-    ]
-   ]
-  },
-  {
-   "name": "Powill Manufacturing & Engineering",
-   "city": "Phoenix",
-   "fit": "hardened shafts and bores that need grinding, honing or hard turning",
-   "request": "Ask for the AS9100 certificate with its expiry date. Ask whether grinding and honing run in the same climate-controlled room as final inspection.",
-   "features": [
-    "hard turning of steels over 45 HRc",
-    "cylindrical grinding to .0001 in"
-   ],
-   "links": [
-    "https://www.powill.com/about/",
-    "https://www.powill.com/about/"
-   ],
-   "scale": "43,000 sq ft, making parts since 1959",
-   "work": "Parts for F-22, F-35, Apache and Virginia class programs",
-   "standards": [
-    "AS9100"
-   ],
-   "tolerance": ".0001 in (grinding)",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-powill.md",
-   "lack": "a machine count and the revision and date of its AS9100 certificate",
-   "specs": [
-    [
-     "5-axis milling on a Mori Seiki NMV5000",
-     "https://www.powill.com/about/"
-    ],
-    [
-     "honing to .0002 in",
-     "https://www.powill.com/about/"
-    ],
-    [
-     "gun drilling and wire EDM",
-     "https://www.powill.com/about/"
-    ]
-   ]
-  },
-  {
-   "name": "Precision Aero",
-   "city": "Phoenix",
-   "fit": "high-mix prismatic parts on pallet-fed horizontals, plus exotic materials such as sapphire",
-   "request": "Ask for its quality certificate and a first-article report format. Ask which cell your part would run in and whether it runs unattended.",
-   "features": [
-    "horizontal machining with 60 pallets and 840 tools",
-    "5-axis milling"
-   ],
-   "links": [
-    "https://www.paeroco.com/manufacturing-capabilities/",
-    "https://www.paeroco.com/manufacturing-capabilities/"
-   ],
-   "scale": "50,000 sq ft in Phoenix",
-   "work": "Sub-assemblies built in house",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-paeroco.md",
-   "lack": "certificates and the industries it serves on its capability page",
-   "specs": [
-    [
-     "wire EDM",
-     "https://www.paeroco.com/manufacturing-capabilities/"
-    ],
-    [
-     "jig grinding and jig boring",
-     "https://www.paeroco.com/manufacturing-capabilities/"
-    ],
-    [
-     "CNC CMM up to 39.4 x 25.6 x 25.6 in",
-     "https://www.paeroco.com/manufacturing-capabilities/"
-    ],
-    [
-     "sapphire and other exotic materials",
-     "https://www.paeroco.com/manufacturing-capabilities/"
-    ]
-   ]
-  },
-  {
-   "name": "Falcon CNC",
-   "city": "Mesa",
-   "fit": "flight-critical rocket engine parts in Inconel, Monel and titanium",
-   "request": "Ask for the machine your part would run on and its last capability study in the same alloy. Ask for the certificate's issuer and expiry date.",
-   "features": [
-    "rocket engine parts in Inconel, Monel and titanium",
-    "injector parts with dense hole patterns"
-   ],
-   "links": [
-    "https://falconcncllc.com/",
-    "https://falconcncllc.com/"
-   ],
-   "scale": "50,000 sq ft in Mesa",
-   "work": "Combustion chamber, injector and turbomachinery parts",
-   "standards": [
-    "AS9100D",
-    "ISO 9001:2015"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-falconcncllc.md",
-   "lack": "a machine list or a tolerance figure",
-   "specs": [
-    [
-     "Inconel 625 and 718",
-     "https://falconcncllc.com/"
-    ],
-    [
-     "turning and mill-turn",
-     "https://falconcncllc.com/"
-    ],
-    [
-     "in-house CMM inspection",
-     "https://falconcncllc.com/"
-    ],
-    [
-     "ITAR registered",
-     "https://falconcncllc.com/"
-    ]
-   ]
-  },
-  {
-   "name": "Flathers Precision Phoenix",
-   "city": "Chandler",
-   "fit": "small milled parts with very tight local tolerances",
-   "request": "Ask for a capability study on a ±.0002 in feature like yours. Ask for its quality certificate and the largest part its mills take.",
-   "features": [
-    "local tolerances to ±.0002 in",
-    "lights-out milling"
-   ],
-   "links": [
-    "https://www.flathersprecisionphoenix.com/cnc-milling-services",
-    "https://www.flathersprecisionphoenix.com/cnc-milling-services"
-   ],
-   "scale": "Prototype and production milling",
-   "work": "Parts in aluminum, copper, stainless and Kovar",
-   "standards": [],
-   "tolerance": "±.0002 in local",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-flathersprecisionphoenix.md",
-   "lack": "certificates, industries served and turning capacity on its milling page",
-   "specs": [
-    [
-     "Kitamura Mycenter Zero milling",
-     "https://www.flathersprecisionphoenix.com/cnc-milling-services"
-    ],
-    [
-     "Brother Speedio high-speed milling",
-     "https://www.flathersprecisionphoenix.com/cnc-milling-services"
-    ],
-    [
-     "Kovar and super alloys",
-     "https://www.flathersprecisionphoenix.com/cnc-milling-services"
-    ]
-   ]
-  },
-  {
-   "name": "Ignova Mechanical",
-   "city": "Glendale",
-   "fit": "aerospace and semiconductor parts with outside special processes managed for you",
-   "request": "Ask which NADCAP vendors finish its parts and how it flows your specs down to them. Ask for the AS9100 certificate and expiry date.",
-   "features": [
-    "3 to 5 axis milling, turning and grinding",
-    "gasket manufacturing"
-   ],
-   "links": [
-    "https://ignovamech.com/precision-machining",
-    "https://ignovamech.com/precision-machining"
-   ],
-   "scale": "NADCAP and RoHS special-process vendor network",
-   "work": "Aerospace, defense, space and semiconductor parts",
-   "standards": [
-    "AS9100"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-ignovamech.md",
-   "lack": "floor area, lead times and its certificate's revision",
-   "specs": [
-    [
-     "Wenzel CMM and Micro-Vu inspection",
-     "https://ignovamech.com/precision-machining"
-    ],
-    [
-     "TRAK DMP SX5P, 40 x 20 x 23.5 in",
-     "https://ignovamech.com/precision-machining"
-    ],
-    [
-     "Haas 5-axis VMC, 24 x 16 x 20 in",
-     "https://ignovamech.com/precision-machining"
-    ]
-   ]
-  },
-  {
-   "name": "Innovia Manufacturing",
-   "city": "Chandler",
-   "fit": "thin-walled turned and milled parts with kitting and assembly",
-   "request": "Ask for its machine list with travels and how it fixtures thin walls. Ask for both certificates with issuer and expiry.",
-   "features": [
-    "thin-walled turned and milled parts",
-    "4-axis horizontal machining"
-   ],
-   "links": [
-    "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining",
-    "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
-   ],
-   "scale": "High-volume and high-mix programs",
-   "work": "Aerospace, defense and medical parts",
-   "standards": [
-    "ISO 9001",
-    "AS9100"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-innoviamanufacturing.md",
-   "lack": "a machine count, machine sizes or a tolerance figure",
-   "specs": [
-    [
-     "5-axis turning centers",
-     "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
-    ],
-    [
-     "kitting and assembly",
-     "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
-    ],
-    [
-     "Inconel and superalloys",
-     "https://innoviamanufacturing.com/cnc-machining-4/multi-axis-machining"
-    ]
-   ]
-  },
-  {
-   "name": "T-N Machining",
-   "city": "Phoenix",
-   "fit": "mixed milling, lathe and Swiss work for small and medium parts",
-   "request": "Ask for its quality certificate before aerospace or medical work. Ask for the largest part the VF4 takes in 5-axis.",
-   "features": [
-    "5-axis milling on Haas VF2 and VF4",
-    "Swiss-type turning"
-   ],
-   "links": [
-    "https://tnmachining.com/facilities/",
-    "https://tnmachining.com/facilities/"
-   ],
-   "scale": "Machining, deburring and tooling services",
-   "work": "Aerospace components, medical devices and tools",
-   "standards": [],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-tnmachining.md",
-   "lack": "certificates and part-size limits",
-   "specs": [
-    [
-     "Mitutoyo CMM",
-     "https://tnmachining.com/facilities/"
-    ],
-    [
-     "Doosan Puma lathes",
-     "https://tnmachining.com/facilities/"
-    ],
-    [
-     "five SMEC lathes",
-     "https://tnmachining.com/facilities/"
-    ]
-   ]
-  },
-  {
-   "name": "Liberty Precision Works",
-   "city": "Tempe",
-   "fit": "5-axis prototypes and short runs from a small certified shop",
-   "request": "Ask how it inspects 5-axis features without a listed CMM. With three machines, ask what happens to your due date if one goes down.",
-   "features": [
-    "5-axis milling on a Haas UMC400SS",
-    "prototypes to runs in the thousands"
-   ],
-   "links": [
-    "https://www.libertyprecisionworks.com/cnc-machining",
-    "https://www.libertyprecisionworks.com/cnc-machining"
-   ],
-   "scale": "Three machining centers",
-   "work": "Prototypes and production parts",
-   "standards": [
-    "ISO 9001:2015",
-    "AS9100D"
-   ],
-   "tolerance": "",
-   "lead": "",
-   "images": [],
-   "fact_file": "knowledge/competitors/sl-libertyprecisionworks.md",
-   "lack": "turning, inspection equipment and named customers",
-   "specs": [
-    [
-     "three machining centers incl. a Kitamura 4XV",
-     "https://www.libertyprecisionworks.com/cnc-machining"
-    ],
-    [
-     "high-temperature alloys and composites",
-     "https://www.libertyprecisionworks.com/cnc-machining"
-    ]
-   ]
-  }
- ],
- "url": "https://suppliers.rankcitations.com/cnc-machine-shops-phoenix/"
+  ],
+  "url": "https://suppliers.rankcitations.com/cnc-machine-shops-phoenix/"
 }

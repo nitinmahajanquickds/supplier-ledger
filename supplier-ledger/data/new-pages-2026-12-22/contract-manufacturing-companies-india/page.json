@@ -112,6 +112,15 @@
           "kind": "source",
           "width": 1250,
           "height": 938
+        },
+        {
+          "file": "sl-cmi-bharatforge-31dec.jpg",
+          "width": 1000,
+          "height": 285,
+          "kind": "in-use",
+          "source": "https://www.bharatforge.com/facilities/forging",
+          "caption": "A closed die forging press line at Bharat Forge, the wide photo in the closed die section of its forging facilities page",
+          "captured": "2026-12-30"
         }
       ],
       "fact_file": "knowledge/competitors/sl-bharatforge.md",
@@ -202,6 +211,15 @@
           "kind": "source",
           "width": 1920,
           "height": 596
+        },
+        {
+          "file": "sl-cmi-sansera-31dec.jpg",
+          "width": 1600,
+          "height": 507,
+          "kind": "in-use",
+          "source": "https://sansera.in/forging",
+          "caption": "Forging presses, a yellow jib crane and guarded press cells on the Sansera Engineering forging floor, from its forging page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-sansera.md",
@@ -235,7 +253,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmi-vvdn-31dec.jpg",
+          "width": 790,
+          "height": 496,
+          "kind": "in-use",
+          "source": "https://www.vvdntech.com/manufacturing/sheet-metal",
+          "caption": "An Amada AE 2510NT turret punch with a sheet on its table at VVDN Technologies, the CNC punching photo on its sheet metal page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-vvdntech.md",
       "lack": "an installed clearance limit at the cable exit",
       "specs": [
@@ -291,7 +319,8 @@
           "die design",
           "https://happyforgingsltd.com/"
         ]
-      ]
+      ],
+      "noshot": "Its site returned 403 Forbidden to us on its metallurgical facility page and its main page on 31 Dec 2026"
     },
     {
       "name": "Azad Engineering",
@@ -314,7 +343,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmi-azad-31dec.jpg",
+          "width": 626,
+          "height": 499,
+          "kind": "in-use",
+          "source": "https://azad.in/manufacturing-capability/",
+          "caption": "An operator at the control pendant of a Mazak Vortex machining center at Azad Engineering, from its manufacturing capability page (face blurred by us)",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturing-companies-india/sl-azad.md",
       "lack": "a balance limit for your rotor at the specified test speed",
       "specs": [
@@ -350,7 +389,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmi-craftsman-31dec.jpg",
+          "width": 1365,
+          "height": 282,
+          "kind": "in-use",
+          "source": "https://www.craftsmanautomation.com/capabilities.html",
+          "caption": "Rows of machining centers and guarded cells on a Craftsman Automation powertrain floor, the banner photo on its capabilities page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturing-companies-india/sl-craftsmanautomation.md",
       "lack": "a separate weight limit for each casting method",
       "specs": [
@@ -389,7 +438,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmi-avalon-31dec.jpg",
+          "width": 1320,
+          "height": 560,
+          "kind": "in-use",
+          "source": "https://www.avalontec.com/",
+          "caption": "An operator in ESD gloves solders a power board mounted on a heat sink at an Avalon Technologies bench, the PCB Assembly panel photo from its site",
+          "captured": "2026-12-30"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-avalontec.md",
       "lack": "a fit report after the cabinet receives its final coating",
       "specs": [

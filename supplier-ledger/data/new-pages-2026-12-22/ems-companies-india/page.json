@@ -112,7 +112,8 @@
           "Three-ton press fit machine",
           "https://www.smileelectronics.com/services/pcb-assembly.html"
         ]
-      ]
+      ],
+      "noshot": "Its PCB assembly, infrastructure and main pages show only stock-style circuit board close-ups and small product thumbnails on 31 Dec 2026, no photo of its own floor"
     },
     {
       "name": "Cyient DLM",
@@ -135,7 +136,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-ems-cyient-31dec.jpg",
+          "width": 1600,
+          "height": 1060,
+          "kind": "in-use",
+          "source": "https://www.cyientdlm.com/capabilities/precision-machining/",
+          "caption": "Machined and 3D printed mold inserts with cooling channels, from the Cyient DLM additive manufacturing page that this address opened on 22 Dec 2026",
+          "captured": "2026-12-22"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-cyientdlm.md",
       "detail": "Cyient DLM describes a potting section for a project that included conformal coating. For your prototype, photograph the board before anything obscures the connections. Compare that image with the electrical test record when deciding which failures are still repairable.",
       "lack": "the rework cutoff after the potting compound is mixed",
@@ -171,7 +182,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-ems-digitalcircuits-31dec.jpg",
+          "width": 1600,
+          "height": 1200,
+          "kind": "in-use",
+          "source": "https://www.digitalcircuits.in/electronics-contract-manufacturing-india",
+          "caption": "A Vitronics Soltec reflow oven with its profile screen on the Digital Circuits assembly floor, from its electronics contract manufacturing page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-digitalcircuits.md",
       "lack": "a serial number link between each harness and its tested board",
       "specs": [
@@ -203,7 +224,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-ems-vvdn-31dec.jpg",
+          "width": 790,
+          "height": 496,
+          "kind": "in-use",
+          "source": "https://www.vvdntech.com/manufacturing/pcb-assembly",
+          "caption": "A Siplace high speed chip placement machine with loaded feeders at VVDN Technologies, from its PCB assembly page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-vvdntech.md",
       "lack": "a revision record pairing enclosure tooling with the board build",
       "specs": [
@@ -235,7 +266,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-ems-syrma-31dec.jpg",
+          "width": 1400,
+          "height": 1275,
+          "kind": "in-use",
+          "source": "https://syrmasgs.com/",
+          "caption": "Four Fuji NXT placement modules with loaded tape feeders on a Syrma SGS SMT line, the World Class Manufacturing Facilities photo from its site",
+          "captured": "2026-12-30"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-syrmasgs.md",
       "lack": "a fixture schedule for testing all firmware variants",
       "specs": [
@@ -277,6 +318,15 @@
           "width": 1250,
           "height": 835,
           "kind": "source"
+        },
+        {
+          "file": "sl-ems-kaynes-31dec.jpg",
+          "width": 1400,
+          "height": 936,
+          "kind": "in-use",
+          "source": "https://www.kaynestechnology.co.in/",
+          "caption": "An SMT line with placement machines and an inspection station down a marked aisle in a Kaynes Technology plant, one of the plant photos from its site",
+          "captured": "2026-12-30"
         }
       ],
       "fact_file": "knowledge/competitors/sl-kaynestechnology.md",
@@ -405,7 +455,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-ems-dcx-31dec.jpg",
+          "width": 1600,
+          "height": 617,
+          "kind": "in-use",
+          "source": "https://dcxindia.com/electronics-manufacturing/",
+          "caption": "Operators in ESD suits at a cleanroom assembly line beside a conveyor oven at DCX Systems, from its electronics manufacturing page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-dcxindia.md",
       "lack": "a contamination limit for the proposed assembly area",
       "specs": [
@@ -447,6 +507,15 @@
           "kind": "source",
           "width": 1000,
           "height": 667
+        },
+        {
+          "file": "sl-ems-pulraj-31dec.jpg",
+          "width": 1600,
+          "height": 900,
+          "kind": "in-use",
+          "source": "https://www.pulraj.com/contract-manufacturing-services-and-complete-turnkey-solutions.php",
+          "caption": "Gloved hands hold an assembled board beside an inspection microscope at Pulraj Electronics, from its contract manufacturing services page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-pulraj.md",

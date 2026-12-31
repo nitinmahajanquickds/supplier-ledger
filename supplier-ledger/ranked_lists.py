@@ -67,7 +67,37 @@ def _d(d):
     return f"{int(d[8:10])} {MONTHS[int(d[5:7]) - 1]} {d[:4]}"
 
 
-def apply_refresh(slug, h):
+FIT_CSS = ("<style>table.fit{display:block;width:100%;border:0}table.fit caption{display:block;text-align:left;margin-bottom:10px}"
+           "table.fit thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}table.fit tbody{display:block}"
+           "table.fit tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;padding:16px 14px;border-bottom:1px solid #d9d4c8}"
+           "table.fit tbody td{display:block;border:0;padding:0;font-size:15px;line-height:1.5;white-space:normal;background:none}"
+           "table.fit tbody td:first-child,table.fit tbody td:last-child{grid-column:1/-1}table.fit tbody td:first-child{font-size:19px;font-weight:700}"
+           "table.fit tbody td::before{content:attr(data-l);display:block;font-size:12px;font-weight:700;color:#4d5c22;margin-bottom:3px}"
+           "table.fit tbody td:first-child::before{display:none}@media(max-width:640px){table.fit tbody tr{grid-template-columns:1fr}}</style>")
+FIT_HEADS = ["Supplier", "Who it's for", "Who it's not for", "What's good", "What's not good", "How it quotes"]
+
+
+def fit_table(data, r, day):
+    """Page standard section 12 honest fit table, built from each supplier's evidence fields in page.json.
+    r["fit"][name] can override any cell (keys: for, not_for, good, not_good, quotes)."""
+    over = r.get("fit", {})
+    rows = []
+    for i, v in enumerate(data["suppliers"], 1):
+        o = over.get(v["name"], {})
+        good = "; ".join(v["features"][:2]) + (f"; {', '.join(v['standards'][:2])} listed" if v.get("standards") else "")
+        cells = [f'<a href="#pick-{i}">{escape(v["name"])}</a>',
+                 escape(o.get("for", v["fit"][:1].upper() + v["fit"][1:])),
+                 escape(o.get("not_for", f"Buyers who need {v['lack']} confirmed before they send a drawing")),
+                 escape(o.get("good", good[:1].upper() + good[1:])),
+                 escape(o.get("not_good", f"Does not publish {v['lack']}")),
+                 escape(o.get("quotes", f"No prices on the pages we read ({day}); expect a quote per drawing"))]
+        rows.append("<tr>" + "".join(f'<td data-l="{FIT_HEADS[j]}">{c}</td>' for j, c in enumerate(cells)) + "</tr>")
+    head = "".join(f"<th>{h}</th>" for h in FIT_HEADS)
+    return (f'<table class="stack picks fit"><caption>Who each supplier suits, from what it publishes ({day})</caption>'
+            f"<thead><tr>{head}</tr></thead><tbody>{''.join(rows)}</tbody></table>")
+
+
+def apply_refresh(slug, h, data=None):
     """Page standard 1.2.105 s11 refresh: best-for lines, AI-answer test, What changed, dates.
     Data in data/refresh/<slug>.json (workfiles/b2bleads/refresh-2026-12-30/sl/refresh_sl.py)."""
     import re
@@ -76,6 +106,20 @@ def apply_refresh(slug, h):
         return h
     r = json.load(open(p))
     h = h.replace("<p><strong>Best for ", '<p class="best-for"><strong>Best for ')
+    if data and r.get("fit_day") and 'table class="stack picks fit"' not in h:
+        i = h.find("</table>")  # after the at-a-glance picks table
+        if i >= 0:
+            i += len("</table>")
+            h = h[:i] + "\n" + fit_table(data, r, _d(r["fit_day"])) + h[i:]
+            h = h.replace("</head>", FIT_CSS + "</head>", 1)
+        for i, v in enumerate(data["suppliers"], 1):
+            if v.get("noshot"):  # S21: one entry may say why it has no photo
+                h = h.replace(f'<section class="entry" id="pick-{i}">', f'<section class="entry" id="pick-{i}" data-noshot="{escape(v["noshot"])}">', 1)
+            for im in v["images"]:
+                if im.get("captured"):  # photo added after the batch day
+                    h = re.sub(r'(src="/ledger-assets/' + re.escape(im["file"]) + r'"[\s\S]*?, captured )[^.<]+', r"\g<1>" + _d(im["captured"]), h, count=1)
+        # in-use captions name the page each photo came from (S6)
+        h = re.sub(r'(<figcaption>[^<]*<a href="[^"]+">)([^<]+?) industrial photography</a>', r"\1Source: \2's own site</a>", h)
     if r.get("ai_html") and 'id="ai-answers"' not in h:
         i = h.find('<details class="sec" id="others"')
         h = h[:i] + r["ai_html"] + "\n     " + h[i:] if i >= 0 else h
@@ -105,8 +149,8 @@ def emit_ranked(out, emit_raw):
         mod = _builder(root)
         from pathlib import Path
         html_ = mod.render(Path(folder)).replace("Draft dated <time", "Published <time")
-        html_ = apply_refresh(slug, html_)
         data = json.load(open(os.path.join(folder, "page.json")))
+        html_ = apply_refresh(slug, html_, data)
         os.makedirs(assets_out, exist_ok=True)
         files = ["nitin.jpg"] + [s["file"] for v in data["suppliers"] for s in v["images"]]
         for f in files:

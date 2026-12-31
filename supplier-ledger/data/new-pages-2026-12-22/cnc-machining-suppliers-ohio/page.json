@@ -101,7 +101,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncoh-ogs-industries-31dec.jpg",
+          "width": 848,
+          "height": 565,
+          "kind": "in-use",
+          "source": "https://www.ogsindustries.com/metal-services/cnc-machining/",
+          "caption": "Small steel and brass parts from CNC milling and Swiss turning at OGS Industries, from its CNC machining page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-ogsindustries.md",
       "lack": "a flatness allowance after the stamping comes out of the die",
       "specs": [
@@ -144,6 +154,15 @@
           "kind": "source",
           "width": 1200,
           "height": 889
+        },
+        {
+          "file": "sl-cncoh-prospect-31dec.jpg",
+          "width": 1200,
+          "height": 889,
+          "kind": "in-use",
+          "source": "https://www.prospectgroup.com/services/parts-machining/",
+          "caption": "A machined aluminum nose cone with cross-drilled ports made by Prospect, from its parts machining page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-prospectgroup.md",
@@ -238,6 +257,15 @@
           "kind": "source",
           "width": 1280,
           "height": 854
+        },
+        {
+          "file": "sl-cncoh-mainstream-31dec.jpg",
+          "width": 960,
+          "height": 650,
+          "kind": "in-use",
+          "source": "https://www.mainstreamwaterjet.com/",
+          "caption": "A waterjet cutting head working close over a plate at Mainstream, from its site",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-mainstreamwaterjet.md",
@@ -273,7 +301,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncoh-ewart-ohlson-31dec.jpg",
+          "width": 1024,
+          "height": 683,
+          "kind": "in-use",
+          "source": "https://www.ewart-ohlson.com/our-equipment/",
+          "caption": "An operator at the controls of a large horizontal boring machine on the Ewart-Ohlson floor in Cuyahoga Falls, from its equipment page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-ewart-ohlson.md",
       "lack": "the supported length at the required bore finish",
       "specs": [
@@ -313,6 +351,15 @@
           "kind": "source",
           "width": 825,
           "height": 350
+        },
+        {
+          "file": "sl-cncoh-lange-grinding-31dec.jpg",
+          "width": 1200,
+          "height": 583,
+          "kind": "in-use",
+          "source": "https://langegrinding.com/equipment/",
+          "caption": "The crosshatch finish Blanchard grinding leaves on a large plate at Lange Grinding and Machining, from its equipment page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-langegrinding.md",
@@ -346,7 +393,17 @@
       "standards": [],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncoh-hh-machine-31dec.jpg",
+          "width": 847,
+          "height": 565,
+          "kind": "in-use",
+          "source": "https://www.hhmachine.com/services",
+          "caption": "A live tool drilling a turned part held in the chuck at H & H Machine Shop of Akron, from its services page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-hhmachine.md",
       "lack": "a probe access plan for intersecting holes",
       "specs": [
@@ -381,7 +438,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncoh-meta-manufacturing-31dec.jpg",
+          "width": 1280,
+          "height": 1024,
+          "kind": "in-use",
+          "source": "https://www.metamfg.com/media",
+          "caption": "Large machined round parts banded on pallets on the Meta Manufacturing floor in Cincinnati, from the photo gallery on its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-metamfg.md",
       "lack": "a sample inspection report tied to the fixture datums",
       "specs": [
@@ -428,7 +495,8 @@
           "titanium",
           "https://srpm.com/"
         ]
-      ]
+      ],
+      "noshot": "Its site answers every page with a CAPTCHA challenge on 31 Dec 2026, so no photo could be taken"
     },
     {
       "name": "Boyce Machine",
@@ -450,7 +518,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cncoh-boyce-machine-31dec.jpg",
+          "width": 800,
+          "height": 502,
+          "kind": "in-use",
+          "source": "https://boycemachine.com/",
+          "caption": "CNC machines and work benches across the Boyce Machine shop floor, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-boycemachine.md",
       "lack": "a runout reading after transfer from lathe to mill",
       "specs": [

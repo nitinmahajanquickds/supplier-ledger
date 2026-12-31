@@ -100,7 +100,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmmx-smtc-31dec.jpg",
+          "width": 1040,
+          "height": 720,
+          "kind": "in-use",
+          "source": "https://www.youtube.com/watch?v=WC-d5R4gIQ4",
+          "caption": "Cut leads beside a LaserWire Mercury wire-stripping machine used for cable assembly, a frame from the SMTC video on its Mexico production plant",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-smtc.md",
       "lack": "renewal evidence covering the full 2027 production year",
       "specs": [
@@ -150,7 +160,17 @@
       "tolerance": "",
       "lack": "a renewal covering the next full year at the new site",
       "request": "Match San Jorge on the order to the site annex. Ask which test development work stays in Mexico and which engineering team owns any changes to the configuration file.",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmmx-benchmark-31dec.jpg",
+          "width": 1024,
+          "height": 768,
+          "kind": "in-use",
+          "source": "https://www.bench.com/expert-manufacturing-services",
+          "caption": "Test fixtures with enclosures lined up on a Benchmark Electronics test floor, from its manufacturing services page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "supplier-ledger/data/new-pages-2026-12-22/contract-manufacturers-mexico/benchmark.md"
     },
     {
@@ -173,7 +193,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmmx-kimball-31dec.jpg",
+          "width": 1270,
+          "height": 609,
+          "kind": "in-use",
+          "source": "https://www.kimballelectronics.com/capabilities/ems",
+          "caption": "A row of Fuji NXT III placement modules with loaded feeders, from the Kimball Electronics EMS capabilities page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-kimballelectronics.md",
       "lack": "a correlation report between the sending and receiving testers",
       "specs": [
@@ -260,7 +290,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmmx-coastline-31dec.jpg",
+          "width": 1046,
+          "height": 466,
+          "kind": "in-use",
+          "source": "https://www.coastlineintl.com/",
+          "caption": "An operator works parts under a magnifier lamp at Coastline International, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-coastlineintl.md",
       "lack": "a validation schedule for the proposed seal geometry",
       "specs": [
@@ -300,6 +340,15 @@
           "width": 888,
           "height": 500,
           "kind": "source"
+        },
+        {
+          "file": "sl-cmmx-gpv-31dec.jpg",
+          "width": 1600,
+          "height": 973,
+          "kind": "in-use",
+          "source": "https://gpv-group.com/locations/electronics-manufacturing-in-the-americas/",
+          "caption": "Assembly benches and test stations across a GPV electronics floor, from its Americas manufacturing page",
+          "captured": "2026-12-31"
         }
       ],
       "fact_file": "knowledge/competitors/sl-gpv-group.md",
@@ -335,7 +384,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmmx-prince-31dec.jpg",
+          "width": 1600,
+          "height": 1067,
+          "kind": "in-use",
+          "source": "https://princemanufacturing.com/contract-assembly/",
+          "caption": "A Prince Manufacturing worker at an assembly table on the plant floor, from its contract assembly page",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-princemanufacturing.md",
       "lack": "a matching Juárez certificate in the material reviewed",
       "specs": [
@@ -455,7 +514,17 @@
       ],
       "tolerance": "",
       "lead": "",
-      "images": [],
+      "images": [
+        {
+          "file": "sl-cmmx-vem-31dec.jpg",
+          "width": 1000,
+          "height": 600,
+          "kind": "in-use",
+          "source": "https://www.vem-tooling.com/",
+          "caption": "Wire EDM machines in a VEM Tooling tool room, from its site",
+          "captured": "2026-12-31"
+        }
+      ],
       "fact_file": "knowledge/competitors/sl-vem-tooling.md",
       "lack": "a Mexican press trial date for an incoming mold",
       "specs": [
