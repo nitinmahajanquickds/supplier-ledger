@@ -40,10 +40,10 @@ GUIDES = [
 <tr><td>6</td><td>California</td><td>3.91 / 12</td><td><a href="/cnc-machining/california/">California CNC shops</a></td></tr>
 <tr><td>7</td><td>Michigan</td><td>3.87 / 12</td><td><a href="/cnc-machining/michigan/">Michigan CNC shops</a></td></tr>
 <tr><td>8</td><td>Pennsylvania</td><td>3.83 / 12</td><td><a href="/cnc-machining/pennsylvania/">Pennsylvania CNC shops</a></td></tr>
-<tr><td>9</td><td>Indiana</td><td>3.78 / 12</td><td><a href="/cnc-machining/indiana/">Indiana CNC shops</a></td></tr>
+<tr><td>9</td><td>Indiana</td><td>3.78 / 12</td><td><a href="/injection-molding/indiana/">Indiana molding shops</a></td></tr>
 <tr><td>10</td><td>New York</td><td>3.77 / 12</td><td><a href="/cnc-machining/new-york/">New York CNC shops</a></td></tr>
-<tr><td>11</td><td>Florida</td><td>3.47 / 12</td><td><a href="/cnc-machining/florida/">Florida CNC shops</a></td></tr>
-<tr><td>12</td><td>Georgia</td><td>3.36 / 12</td><td><a href="/cnc-machining/georgia/">Georgia CNC shops</a></td></tr>
+<tr><td>11</td><td>Florida</td><td>3.47 / 12</td><td><a href="/injection-molding/florida/">Florida molding shops</a></td></tr>
+<tr><td>12</td><td>Georgia</td><td>3.36 / 12</td><td><a href="/metal-fabrication/georgia/">Georgia metal fab shops</a></td></tr>
 </tbody></table></div>
 
 <h2>3. Where AI engines actually pull supplier shortlists</h2>
