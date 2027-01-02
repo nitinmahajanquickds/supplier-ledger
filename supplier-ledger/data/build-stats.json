@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12",
+ "built": "2027-01-01",
  "companies_listed": 5131,
  "profiles": 2512,
  "pages": {
@@ -7,9 +7,10 @@
   "state": 80,
   "state_sub": 32,
   "sub": 31,
-  "profile": 2512
+  "profile": 2512,
+  "guide": 3
  },
- "total_pages": 2673,
+ "total_pages": 2690,
  "categories": {
   "injection-molding": {
    "count": 933,

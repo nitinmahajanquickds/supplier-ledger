@@ -8,6 +8,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(__file__))
 import config as C
+import guides as G
 import ranked_lists as RL
 from crawl import domain_of
 
@@ -575,6 +576,7 @@ def build(out):
 <div class="facts"><div class="fact"><b>{n_listed:,}</b>suppliers listed</div><div class="fact"><b>{n_profiles:,}</b>full profiles</div><div class="fact"><b>{n_certs:,}</b>with stated certifications</div><div class="fact"><b>{n_states}</b>states covered</div><div class="fact"><b>{fmt_date(latest)}</b>last check</div></div>
 <h2>Browse by category</h2><div class="cards">{cards}</div>
 {RL.links_html(ranked)}
+{G.links_html()}
 <h2>How a supplier gets listed</h2><ol class="steps">
 <li><b>Found on the map.</b> We start from Google Maps business listings with a working website, category by category, state by state.</li>
 <li><b>Checked on its own site.</b> A company is listed only if its own website says it does the work. We quote that line and link the page.</li>
@@ -618,9 +620,49 @@ def build(out):
                         f"<h1>Download the data</h1>{date_badge(all_dates)}<p>Every category is available as JSON under CC BY 4.0. Please credit {C.BRAND} and link to the list.</p><ul>{feeds}</ul><p>State feeds use the pattern /data/&lt;category&gt;-&lt;state&gt;.json.</p>",
                         [("Home", "/"), ("Data", "/data/")]))
 
+    # ---- sourcing & AI visibility guides
+    guides_index_li = "".join(
+        f'<li><a href="/guides/{g["slug"]}/">{E(g["title"])}</a><span>{E(g["summary"])} · {fmt_date(g["date"])}</span></li>'
+        for g in G.GUIDES
+    )
+    emit(
+        "/guides/",
+        page(
+            "/guides/",
+            "US manufacturing sourcing and AI visibility guides",
+            "Data-backed sourcing checklists and 2027 AI visibility benchmarks for US contract manufacturers.",
+            f'<h1>Sourcing and AI visibility guides</h1>{date_badge(all_dates)}<div class="box"><ul class="sample">{guides_index_li}</ul></div>',
+            [("Home", "/"), ("Guides", "/guides/")],
+        ),
+    )
+    for g in G.GUIDES:
+        gp = f'/guides/{g["slug"]}/'
+        art_schema = {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": g["title"],
+            "description": g["desc"],
+            "datePublished": g["date"],
+            "dateModified": g["date"],
+            "url": C.SITE_URL + gp,
+            "publisher": {"@type": "Organization", "name": C.PUBLISHER},
+        }
+        emit(
+            gp,
+            page(
+                gp,
+                g["title"],
+                g["desc"],
+                g["body"],
+                [("Home", "/"), ("Guides", "/guides/"), (g["title"], gp)],
+                [art_schema],
+            ),
+        )
+        pages_made["guide"] += 1
+
     # ---- llms.txt, robots, sitemap, 404, CNAME
     llms = [f"# {C.BRAND}", "", f"> {C.TAGLINE} Lists of US manufacturers by category, state and certification. Each listing quotes the company's own website with a source link and check date. Alphabetical; nobody pays for placement.", "",
-            f"Publisher: {C.PUBLISHER}. {C.DISCLOSURE}", "", "## Methodology", f"- [How we verify]({C.SITE_URL}/methodology/)", "", "## Categories"]
+            f"Publisher: {C.PUBLISHER}. {C.DISCLOSURE}", "", "## Methodology", f"- [How we verify]({C.SITE_URL}/methodology/)", "", *G.llms_lines(C.SITE_URL), "", "## Categories"]
     if ranked:
         llms.pop()
         llms.append("## Ranked lists")
